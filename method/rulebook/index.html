@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fat-tail fund selection rulebook (v1.2.1)</title>
+<meta name="description" content="Fat-tail fund selection rulebook, v1.2.1. Research only, not investment advice.">
+<link rel="canonical" href="https://mf.vipulanand.in/method/rulebook/">
+
+<style>
+:root{--ink:#1d2330;--mute:#5d6678;--line:#e3e6ec;--bg:#f7f8fa;--star:#009E73;--keep:#0072B2;--watch:#E69F00;--drop:#D55E00;--hold:#CC79A7;--low:#7a4450}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}
+main{max-width:1120px;margin:auto;padding:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:0 0 14px}
+.site-header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;padding:4px 0 12px}
+.site-header a{color:inherit;text-decoration:none}
+.site-header .brand{font-weight:700;letter-spacing:.01em}
+.site-header nav{display:flex;gap:14px;font-size:.9rem}
+.site-header nav a{color:var(--mute,#5d6678)}
+.site-header nav a:hover{color:var(--ink,#1d2330)}
+.site-header nav a[aria-current="page"]{color:var(--ink,#1d2330);font-weight:600}
+.disclaimer{background:#fff6e8;border:1px solid #ecd9b5;border-radius:10px;padding:10px 14px;margin:0 0 14px;font-size:.95rem}
+.edition-meta{color:var(--mute,#5d6678);font-size:.9rem;margin:0 0 12px}
+.lede{margin:0 0 1rem}
+.toc{display:flex;flex-wrap:wrap;gap:8px 16px;margin:0 0 16px;font-size:.9rem}
+.toc a{color:#005a8c}
+.report p,.report li{line-height:1.55}
+.report h1{font-size:1.35rem;line-height:1.3;margin:0 0 .5rem}
+.report h2,.report h3{font-size:1rem;margin:1.1rem 0 .5rem}
+.report h2:first-child{margin-top:.2rem}
+.report ul,.report ol{margin:.2rem 0 .8rem;padding-left:1.2rem}
+.report li{margin:.25rem 0}
+.archive-list{list-style:none;margin:0;padding:0}
+.archive-list li{border-bottom:1px solid var(--line,#e3e6ec);padding:10px 0}
+.archive-list a{color:#005a8c;font-weight:600;text-decoration:none}
+.archive-list a:hover{text-decoration:underline}
+.archive-list .meta{display:block;color:var(--mute,#5d6678);font-size:.85rem;margin-top:2px}
+.tbl{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+.scrollhint{display:none;color:var(--mute);font-size:.8rem;margin:0 0 6px}
+table{width:100%;font-size:.82rem}
+.tbl table{border-collapse:separate;border-spacing:0;width:100%;font-size:.82rem}
+th,td{padding:6px 7px;border-bottom:1px solid var(--line);text-align:left}
+th{color:var(--mute);font-weight:600}
+.tbl th:first-child,.tbl td:first-child{
+position:sticky;left:0;z-index:2;background:#fff;text-align:left;white-space:normal;
+border-right:1px solid var(--line);box-shadow:2px 0 4px -2px rgba(29,35,48,.12)}
+.tbl thead th:first-child{z-index:3;background:#fff}
+.tbl table.has-rank th:first-child,.tbl table.has-rank td:first-child{
+width:2.1rem;min-width:2.1rem;max-width:2.1rem;padding:6px 4px;text-align:center;
+left:0;border-right:none;box-shadow:none}
+.tbl table.has-rank th:nth-child(2),.tbl table.has-rank td:nth-child(2){
+position:sticky;left:2.1rem;z-index:2;background:#fff;text-align:left;white-space:normal;
+border-right:1px solid var(--line);box-shadow:2px 0 4px -2px rgba(29,35,48,.12)}
+.tbl table.has-rank thead th:first-child,.tbl table.has-rank thead th:nth-child(2){z-index:3;background:#fff}
+.card{max-width:100%;min-width:0}
+.report p,.report li,.report code,.disclaimer,.edition-meta,footer,blockquote,.lede,.archive-list .meta{
+overflow-wrap:anywhere;word-break:break-word}
+@media (max-width:720px){
+.scrollhint{display:block}
+.tbl th:first-child,.tbl td:first-child{min-width:7rem;max-width:9.5rem;white-space:normal}
+.tbl table.has-rank th:first-child,.tbl table.has-rank td:first-child{
+width:2.1rem;min-width:2.1rem;max-width:2.1rem}
+.tbl table.has-rank th:nth-child(2),.tbl table.has-rank td:nth-child(2){
+min-width:6.5rem;max-width:8.5rem;white-space:normal}
+}
+footer{color:var(--mute);font-size:.8rem;text-align:center;padding:8px 8px 20px}
+a{color:#005a8c}
+</style>
+</head>
+<body>
+<main>
+<header class="site-header">
+  <a class="brand" href="/">mutual-funds</a>
+  <nav>
+    <a href="/reports/">Daily reports</a>
+    <a href="/reports/latest/">Latest</a>
+    <a href="/method/" aria-current="page">Method</a>
+    <a href="/research/fund-manager-baseline/">Research</a>
+  </nav>
+</header>
+
+<p class="disclaimer"><strong>Research only, not investment advice.</strong></p>
+<nav class="toc" aria-label="On this page">
+  <a href="#north-star-never-changes">North Star (never changes)</a>
+  <a href="#data-hygiene-gate">Data hygiene (gate)</a>
+  <a href="#hard-gate-survival-relative-not-absolute">Hard gate — Survival (relative, not absolute)</a>
+  <a href="#fat-tail-marks-v1-1-pass-on-3-of-4">Fat-tail marks v1.1 (pass on 3 of 4)</a>
+  <a href="#ranking-four-separate-pillars-each-counted-once">Ranking — four separate pillars (each counted once)</a>
+  <a href="#confidence-tier-high-medium-low">Confidence tier (High / Medium / Low)</a>
+  <a href="#driver-map-what-moves-it">Driver map ("what moves it")</a>
+  <a href="#scorecard-and-governance">Scorecard and governance</a>
+  <a href="#self-confidence-in-this-system-vipul-asked-18-nov-2026-judgement-not-measured">Self-confidence in this system (Vipul asked, 18 Nov 2026; judgement, not measured)</a>
+  <a href="#report-format-requirements-agreed-with-research-docs-lead-18-nov-2026">Report format requirements (agreed with Research &amp; Docs Lead, 18 Nov 2026)</a>
+  <a href="#v1-2-amendment-adopted-by-vipul-2-dec-2026-10-11-pm-ist">v1.2 amendment (adopted by Vipul, 2 Dec 2026, 10:11 PM IST)</a>
+  <a href="#v1-2-1-clarification-adopted-by-vipul-3-dec-2026-9-09-am-ist">v1.2.1 clarification (adopted by Vipul, 3 Dec 2026, 9:09 AM IST)</a>
+</nav>
+<article class="report">
+<section class="card">
+<h1>Fat-tail fund selection rulebook — v1.0 (18 Nov 2026)</h1>
+<p class="lede">Agreed by Vipul, 18 Nov 2026 (after two external review rounds). Research only. Every nightly run follows this file.</p>
+<h2 id="north-star-never-changes">North Star (never changes)</h2>
+<p>Find direct-plan growth equity funds that can multiply capital through rare big winning years, without ever taking a loss that knocks us out. Every rule change must serve this sentence.</p>
+<h2 id="data-hygiene-gate">Data hygiene (gate)</h2>
+<ul>
+<li>Direct Plan – Growth NAVs only (AMFI / mfapi.in). Direct plans began Jan 2013: never penalise older funds for that start date.</li>
+<li>Mark each fund's "matched-mandate" history: the part that matches its current mandate (post-2018 SEBI recategorisation, scheme mergers) and current manager. Judge tails on full history, but flag where older history belongs to a different strategy or manager.</li>
+</ul>
+<h2 id="hard-gate-survival-relative-not-absolute">Hard gate — Survival (relative, not absolute)</h2>
+<ul>
+<li>Max drawdown, recovery time and worst rolling 12 months judged against BOTH the Nifty 50 and the fund's own category median (small caps vs small caps). No flat drawdown ceiling.</li>
+<li>Working line: more than 15 points worse than the Nifty 50 on drawdown or worst 12 months = survival risk flag; severe failure = drop regardless of upside.</li>
+<li><strong>Unproven-stress rule:</strong> if matched-mandate history does not span at least one significant category drawdown (category index peak-to-trough fall of 10%+), Tail Protection = Unverified (not a pass) and confidence is capped at Low until it survives its first real stress event.</li>
+</ul>
+<h2 id="fat-tail-marks-v1-1-pass-on-3-of-4">Fat-tail marks v1.1 (pass on 3 of 4)</h2>
+<ol>
+<li>Skew of monthly returns above category median.</li>
+<li>Best-10% ÷ worst-10% months above the Nifty 50's 1.25 (UTI Nifty 50 Index Direct, 120716).</li>
+<li>Upside capture &gt; downside capture vs Nifty 50 and vs category median.</li>
+<li>Ulcer Index below category median.</li>
+</ol>
+<h2 id="ranking-four-separate-pillars-each-counted-once">Ranking — four separate pillars (each counted once)</h2>
+<ul>
+<li>A. Tail protection: worst drawdown and recovery speed vs peers (Unverified if unstressed).</li>
+<li>B. Rolling consistency: % of 3y/5y rolling windows beating category median / benchmark (a scoring weight, not a gate; lumpy winners allowed).</li>
+<li>C. Right-tail convexity: size of the best 12-month periods, upside capture in strong rallies, skew, tail ratio.</li>
+<li>D. Structural stability: manager tenure, AUM bloat (critical for small/mid caps), turnover, governance.
+Metrics driven by the same single crash count once, inside one pillar.</li>
+</ul>
+<h2 id="confidence-tier-high-medium-low">Confidence tier (High / Medium / Low)</h2>
+<ul>
+<li>Set by agreement across pillars A–D, length of matched-mandate history, and stress exposure.</li>
+<li>Under 5 years of matched-mandate history: max Medium.</li>
+<li>Never stress-tested (unproven-stress rule): max Low.</li>
+<li>Any driver-map red flag (single cyclical sector concentration, valuation stretch, governance/regulatory issue): step down one tier. The driver map never changes rank.</li>
+</ul>
+<h2 id="driver-map-what-moves-it">Driver map ("what moves it")</h2>
+<p>Per fund in data/drivers/&lt;slug&gt;.md: exposures (rates/RBI, crude, rupee, capex/budget, FII/DII flows, sector cycle, global, regulatory), back-checked against the fund's big rises and falls, each link labelled strong / some / weak with sources. Big-player signals tracked: bulk/block deals, flow swings, promoter pledges, SEBI actions, crowded holdings. Shows tendencies, not predictions.</p>
+<h2 id="scorecard-and-governance">Scorecard and governance</h2>
+<ul>
+<li>Every run appends to data/ledger.csv: date | scheme_code | fund | verdict | rank | confidence | marks passed | gate results | driver flags.</li>
+<li>Short-term (weekly/bi-weekly) review checks process and risk breaches only: survival breach, manager or mandate change, style drift, governance.</li>
+<li>Return performance (keeps vs drops vs Nifty 50) judged only on 1-year and 3-year forward cohorts from the pick date.</li>
+<li>Any rule change gets a version number (v1.x) and a written diff in changes.md. Changes tested only on history are tagged <strong>provisional</strong> until 12+ months of forward data exist.</li>
+</ul>
+<h2 id="self-confidence-in-this-system-vipul-asked-18-nov-2026-judgement-not-measured">Self-confidence in this system (Vipul asked, 18 Nov 2026; judgement, not measured)</h2>
+<p>Goal 95% · Survival 85% · Repeat evidence 75% · Pillars 70% · Driver map 60% · Scorecard 80% · Overall ~70–75% for beating the Nifty 50 over 3+ years.</p>
+<h2 id="report-format-requirements-agreed-with-research-docs-lead-18-nov-2026">Report format requirements (agreed with Research &amp; Docs Lead, 18 Nov 2026)</h2>
+<ul>
+<li>For every fund, state its confidence tier AND the reason in plain words (e.g. "Medium: under 5 years of history"; "Low: never tested by a real fall"; "Stepped down a tier: driver flag on sector concentration").</li>
+<li>Give the as-of NAV date for the growth-vs-fall and calendar-year figures (e.g. "as of NAV 17 Nov 2026").</li>
+<li>Open each report with a one-line key takeaway.</li>
+</ul>
+<h2 id="v1-2-amendment-adopted-by-vipul-2-dec-2026-10-11-pm-ist">v1.2 amendment (adopted by Vipul, 2 Dec 2026, 10:11 PM IST)</h2>
+<ul>
+<li>Mark 2 (tail ratio): the threshold is now the Nifty 50 proxy's (AMFI 120716) own live tail ratio on the same window, recomputed every run, replacing the fixed 1.25. Buffer: a fund's mark-2 result flips only when it is beyond the live line by more than 0.01; within ±0.01 it keeps its previous result and is labelled "on the line".</li>
+<li>"On the line" label: any fund within 0.015 of any mark, or one thin flip from a different pass count, is labelled in the verdict table with its recent margin range, especially beside drop calls.</li>
+<li>Shadow columns (unscored, for a few months): Martin ratio and Omega ratio (5 years, 6.5% a year threshold). They never change a mark, rank, tier or verdict.</li>
+<li>ICICI Pru Value Fund (120323) is kept as a "looked at" note only; it isn't on the watchlist.</li>
+<li>Everything else stays frozen until Question A is settled.</li>
+</ul>
+<h2 id="v1-2-1-clarification-adopted-by-vipul-3-dec-2026-9-09-am-ist">v1.2.1 clarification (adopted by Vipul, 3 Dec 2026, 9:09 AM IST)</h2>
+<ul>
+<li>"Same window" for the mark-2 live line means one common line for all funds: the Nifty 50 proxy UTI Nifty 50 Index Fund Direct (AMFI 120716) tail ratio over the common window, recomputed every run (1.280 on 2 and 3 Dec). There are no per-fund lines.</li>
+<li>Invesco India Mid Cap Fund Direct-Growth (AMFI 120403) is added to the watchlist with its own clock from 3 Dec 2026: 3-week drop review 24 Dec 2026, 4-week handoff readiness 31 Dec 2026.</li>
+</ul>
+</section>
+</article>
+
+<footer>Research only, not investment advice.</footer>
+</main>
+</body>
+</html>
