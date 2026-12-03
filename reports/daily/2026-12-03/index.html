@@ -7,7 +7,7 @@
 <meta name="description" content="Daily fat-tail mutual-fund research. Research only, not investment advice.">
 <link rel="canonical" href="https://mf.vipulanand.in/reports/daily/2026-12-03/">
 <meta name="edition-date" content="2026-12-03">
-<meta name="edition-label" content="08:00">
+<meta name="edition-label" content="09:00">
 
 <style>
 :root{--ink:#1d2330;--mute:#5d6678;--line:#e3e6ec;--bg:#f7f8fa;--star:#009E73;--keep:#0072B2;--watch:#E69F00;--drop:#D55E00;--hold:#CC79A7;--low:#7a4450}
@@ -81,7 +81,7 @@ a{color:#005a8c}
   </nav>
 </header>
 <p class="disclaimer"><strong>Research only, not investment advice.</strong></p>
-<p class="edition-meta">3 Dec 2026 · Edition: 08:00</p>
+<p class="edition-meta">3 Dec 2026 · Edition: 09:00</p>
 <nav class="toc" aria-label="On this page"><a href="#allocation">Research allocation</a><a href="#report">Full report</a></nav>
 <section class="card alloc" id="allocation">
 <h2>Research allocation (₹10 lakh model)</h2>
@@ -253,9 +253,18 @@ a{color:#005a8c}
 </tbody>
 </table></div></section>
 <section class="card report" id="report">
-<h2>MF fat-tail report — Thu 3 Dec 2026 (Day 17) — 2 AM run, refined 7 AM</h2>
+<h2>MF fat-tail report — Thu 3 Dec 2026 (Day 17) — 2 AM run, refined 7 AM; decisions recorded 9:09 AM</h2>
 <p>Research only. No purchases. Past returns, not a forecast. Figures as of <strong>NAV 2 Dec 2026 (Wed) for 12 of 14 funds</strong> and the Nifty 50 proxy (UTI Nifty 50 Index Direct, 120716). <strong>SBI Focused and DSP Value lag at NAV 1 Dec 2026</strong> (their 2 Dec NAVs were not on AMFI NAVAll.txt at about 2:12 AM IST). NAV source: api.mfapi.in (downloaded about 2:12–2:20 AM IST, 3 Dec) patched with 2 Dec NAVs from AMFI NAVAll.txt (portal.amfiindia.com, about 2:12 AM IST) by data/patch_amfi_1203.py. <strong>Rulebook v1.0 with the v1.2 amendment (first run under it)</strong>: mark 2 against the Nifty's live tail ratio with a ±0.01 buffer; everything else frozen as of 19 Nov 2026.</p>
 <p><strong>Key takeaway:</strong> The new live line for mark 2 is <strong>1.280</strong> tonight (Nifty proxy's own tail ratio, same as on 2 Dec). Two funds are below it by more than the 0.01 buffer, so mark 2 fails. <strong>ICICI Pru Mid Cap drops to 2/4 and becomes a Drop candidate</strong> (it was Watch at 3/4). <strong>BOI Small Cap drops to 3/4</strong>: it still passes and stays Star (emerging), but falls from rank 2 to rank 5. Neither fund changed; the line did. The buffer kept the mark-2 pass for SBI Focused (+0.010) and BOI Mfg &amp; Infra (+0.003), and both are now <strong>on the line</strong>. ICICI Pru Mid Cap's skew margin is also down to <strong>+0.003</strong>, the thinnest on the list. Markets fell for a second day (Nifty 50 −0.86%) ahead of the <strong>RBI decision on 4 Dec</strong>. One reading of the rule needs Vipul's call (see "Live line"). Nothing needs an urgent call tonight.</p>
+<h3>Decisions today (9:09 AM)</h3>
+<p>Vipul answered the two open calls from this report.
+- <strong>Same window for the live line:</strong> option (a), one common line for all funds. The mark-2 threshold is the Nifty proxy's (AMFI 120716) own tail ratio over the common window (1.280 on 2 and 3 Dec). Per-fund lines are not used. This is rulebook v1.2.1.
+- <strong>Invesco India Mid Cap (120403):</strong> added to the watchlist from 3 Dec 2026 with its own clock (3-week drop review 24 Dec 2026, 4-week handoff readiness 31 Dec 2026). Lead manager recorded as Aditya Khemani since 9 Nov 2023 (web summary of Invesco's Oct 2026 factsheet; the PDF itself was not readable, so not yet confirmed from the factsheet).</p>
+<p><strong>Day-1 figures already computed</strong> in tonight's screen (NAV <strong>2 Dec 2026</strong>; data/2026-12-03-metrics.json). These are not a full first score: pillars, rank, tier and a ledger row wait for the 4 Dec 2 AM run.
+- Marks v1.2: <strong>3/4</strong> (4/4 at the fixed 1.25). Skew −0.69 vs mid-cap median −0.85 ✅; tail ratio 1.255, margin −0.025 to the live line 1.280 ❌; capture vs the Nifty 1.19 up / 0.77 down ✅; Ulcer 7.4 vs 8.7 ✅. No survival flag.
+- Growth and falls (same NAV date): 1-year +12.6%, 3-year +23.0%, 5-year +20.3% a year; since launch (2 Jan 2013) +21.1% a year. Worst fall −34.1% (20 Feb 2020 → 23 Mar 2020, recovered 6 Nov 2020; 260 days under water) against the Nifty's −38.4%. Worst 12 months −19.2%. Best 12 months +100%.
+- Shadow only: Martin 3.16, Omega 1.78 (window 2021-12 to 2026-11).
+- Driver map: stub only, data/drivers/invesco-india-mid-cap.md.</p>
 <h3>What changed since 2 Dec (2 AM run, latest printed)</h3>
 <ul>
 <li><strong>New NAV date for 12 funds and the proxy: 2 Dec</strong> (AMFI NAVAll.txt). Moves 1 → 2 Dec (Direct NAV): SBI Healthcare +0.12%, BOI Small Cap −0.05%, Bandhan Small Cap −0.47%, ICICI Pru Focused −0.55%, Quant Large &amp; Mid −0.66%, BOI Mfg &amp; Infra −0.71%, SBI PSU −0.77%, ICICI Pru Mid Cap −0.78%, ABSL PSU Equity −0.81%, Canara Robeco Infra −0.81%, Quant Infra −0.84%, Invesco India Infra −0.92%. Nifty proxy −0.86%.</li>
@@ -277,6 +286,7 @@ a{color:#005a8c}
 <li>Fund managers: no change since 2 AM (scrapbook checked; nothing material).</li>
 <li>Report delivered to Vipul with the live line, on-the-line labels, shadow columns and the first-v1.2-day pass-count changes (BOI Small Cap 4 → 3, ICICI Pru Mid Cap 3 → 2).</li>
 <li>8 AM recheck (about 8:10 AM IST): SBI Focused and DSP Value still NAV 1 Dec on AMFI and mfapi. Nothing changed.</li>
+<li>9 AM recheck (about 9:05 AM IST): still NAV 1 Dec for SBI Focused and DSP Value on AMFI and mfapi. Nothing changed.</li>
 </ul>
 <h3>In one minute</h3>
 <ul>
@@ -2173,7 +2183,7 @@ a{color:#005a8c}
 <h3>New candidates and emerging stars</h3>
 <ul>
 <li><strong>Screen (181 funds, same gates, v1.2 marks):</strong> 23 pass 4/4 (27 at the fixed line). Ten screen funds carry a survival flag; none is on the watchlist.</li>
-<li><strong>Invesco India Mid Cap (120403), open decision for Vipul:</strong> now <strong>3/4</strong> under v1.2 (tail ratio 1.255, margin −0.025 to the live line). Skew −0.69 vs median −0.85, Ulcer 7.4 vs 8.7, no survival flag; Martin 3.16, Omega 1.78 (shadow). It still passes, but no longer at 4/4, which weakens option (b) "hold 4/4 for a week". Options unchanged: (a) add with its own clock; (b) keep as a note until it holds 4/4 for a week; (c) leave out until the freeze ends. <strong>Not added.</strong></li>
+<li><strong>Invesco India Mid Cap (120403):</strong> at the 2 AM run this was an open decision, then <strong>3/4</strong> under v1.2 (tail ratio 1.255, margin −0.025 to the live line). Skew −0.69 vs median −0.85, Ulcer 7.4 vs 8.7, no survival flag; Martin 3.16, Omega 1.78 (shadow). <strong>Added at 9:09 AM</strong> with its own clock (see "Decisions today").</li>
 <li><strong>ICICI Pru Value Fund (120323):</strong> "looked at" note only, not scored. Tonight 4/4 under v1.2 (tail ratio 1.463, +0.183 over the live line); Martin 3.11, Omega 1.74 (shadow). See learnings/2026-12-02-followup.md.</li>
 <li><strong>Emerging-star bench (not on the clock), data/bench_1203.py (NAV to 2 Dec):</strong> all four still clear marks 1, 2 (live line 1.280) and 4, with up-capture above down-capture vs the Nifty. ICICI Pru Energy Opps (152728): skew +0.69, tail ratio 1.41, Ulcer 6.1. ICICI Pru PSU Equity (150539): +0.13, 1.62, 6.9. HSBC Infrastructure (151040): +0.04, 1.38, 7.7. BOI Flexi Cap (148404): −0.10, 1.59, 6.5. Bench unchanged.</li>
 </ul>
@@ -2188,14 +2198,14 @@ a{color:#005a8c}
 <p>All 14 driver maps are complete. The clean rerun waits only on <strong>manager-history question A</strong>. The 2 Dec 10:15 PM entry in changes.md records Vipul's v1.2 approval, which left everything else frozen "until Question A is settled", so A is still open. <strong>Pending on question A.</strong></p>
 <h3>Rule-change proposals (for Vipul; the rulebook is not edited; all provisional, tested on history only)</h3>
 <ul>
-<li><strong>New, from tonight's clash check: what "same window" means for the live line.</strong> Options (a) one line for all (tonight), (b) per-fund line, (c) one line plus per-fund note. Only BOI Small Cap's count differs today (3/4 under a, 4/4 under b).</li>
+<li><strong>Settled at 9:09 AM: what "same window" means for the live line.</strong> Vipul chose (a) one common line for all funds (tonight's reading, 1.280). Options at 2 AM were (a) one line for all, (b) per-fund line, (c) one line plus per-fund note. Only BOI Small Cap's count differs today (3/4 under a, 4/4 under b). See "Decisions today" and rulebook v1.2.1.</li>
 <li><strong>Proposal D (open): multi-sector "theme" as single-sector concentration?</strong> Tonight kept reading (a).</li>
 <li>(a) Keep this reading. ABSL PSU, Invesco Infra, Canara Infra flagged (one tier down); SBI PSU and Quant Infra already at Low.</li>
 <li>(b) Flag only true single-sector funds (e.g. SBI Healthcare). ABSL PSU and Invesco Infra back to Medium, Canara Infra to High.</li>
 <li>(c) Flag a theme only when it is also stretched on valuation (Proposal C). Effect tonight: as (b).</li>
 <li><strong>Question A (open): what "current manager" means.</strong> Blocks the clean rerun.</li>
 <li><strong>Still open:</strong> Proposal B (numeric pillar thresholds), Proposal C (valuation red flag), post-2020 window bias, risk-free rate for Sortino (a sourced 5.77% exists), month-so-far counting (options listed on 2 Dec).</li>
-<li><strong>Invesco India Mid Cap (120403):</strong> decision still open (see "New candidates").</li>
+<li><strong>Invesco India Mid Cap (120403):</strong> settled at 9:09 AM — added with its own clock (see "Decisions today").</li>
 </ul>
 <h3>Changes vs 2 Dec (2 AM run, latest printed)</h3>
 <ul>
