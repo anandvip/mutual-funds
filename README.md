@@ -13,6 +13,13 @@ Published research editions, newest first in the [archive](reports/). Each editi
 - [Latest edition](reports/latest/)
 - [Archive](reports/)
 
+## Method
+
+The selection rulebook, the current watchlist, and driver-map notes. Research only, not investment advice.
+
+- [Rulebook (v1.2.1)](method/rulebook/)
+- [Watchlist](method/watchlist/)
+- [Driver map: Invesco India Mid Cap](method/drivers/invesco-india-mid-cap/)
 
 ## Research
 
