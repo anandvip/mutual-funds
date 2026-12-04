@@ -13,6 +13,15 @@ Published research editions, newest first in the [archive](reports/). Each editi
 - [Latest edition](reports/latest/)
 - [Archive](reports/)
 
+## Daily cards
+
+Short same-day study cards that sit beside the daily reports. Research only, not investment advice.
+
+- [Cards archive](cards/)
+- [4 Dec 2026](cards/2026-12-04/)
+- [3 Dec 2026](cards/2026-12-03/)
+- [2 Dec 2026](cards/2026-12-02/)
+
 ## Method
 
 The selection rulebook, the current watchlist, and driver-map notes. Research only, not investment advice.
