@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Driver map: Invesco India Mid Cap Fund</title>
-<meta name="description" content="Driver-map stub for Invesco India Mid Cap Fund Direct Growth. Research only, not investment advice.">
+<meta name="description" content="Driver map v1 for Invesco India Mid Cap Fund Direct Growth. Research only, not investment advice.">
 <link rel="canonical" href="https://mf.vipulanand.in/method/drivers/invesco-india-mid-cap/">
 
 <style>
@@ -83,35 +83,96 @@ a{color:#005a8c}
 
 <p class="disclaimer"><strong>Research only, not investment advice.</strong></p>
 <nav class="toc" aria-label="On this page">
-  <a href="#what-is-known">What is known</a>
-  <a href="#not-yet-done">Not yet done</a>
+  <a href="#portfolio-facts-31-oct-2026">Portfolio facts (31 Oct 2026)</a>
+  <a href="#exposure-table-tendencies">Exposure table (tendencies)</a>
+  <a href="#back-check-data-drivers-backcheck-1204-py-nav-to-3-dec-2026">Back-check (data/drivers_backcheck_1204.py, NAV to 3 Dec 2026)</a>
+  <a href="#marks-4-dec-2026-nav-3-dec">Marks (4 Dec 2026, NAV 3 Dec)</a>
+  <a href="#what-to-watch-now">What to watch now</a>
   <a href="#sources">Sources</a>
+  <a href="#update-5-dec-2026-6-am-run">Update 5 Dec 2026 (6 AM run)</a>
 </nav>
 <article class="report">
 <section class="card">
 <h1>Driver map: Invesco India Mid Cap Fund, Direct Growth (AMFI 120403)</h1>
-<p class="lede">Status: <strong>stub</strong>, 3 Dec 2026 (added to the watchlist at 9:09 AM IST). Not a complete map. Tendencies, not predictions.
-Red flag for the tier: <strong>not yet judged</strong> (no sector or portfolio map confirmed from the factsheet).</p>
-<h2 id="what-is-known">What is known</h2>
+<p class="lede">Status: <strong>v1</strong>, 4 Dec 2026 (stub of 3 Dec replaced). Tendencies, not predictions. On the watchlist since 3 Dec 2026 (drop review 24 Dec, handoff readiness 31 Dec).
+Red flag for the tier: <strong>no</strong> (not a single-sector or single-theme fund). Amber notes: size (₹15,831.37 Cr) for a mid-cap fund; healthcare 24.61% with three hospital chains in the top 10; concentrated book (41 stocks, top 10 = 50.95%).</p>
+<h2 id="portfolio-facts-31-oct-2026">Portfolio facts (31 Oct 2026)</h2>
 <ul>
-<li>Category: Mid Cap. Direct Growth history starts 2 Jan 2013 (data/2026-12-03-metrics.json). The record spans the 2020 fall, so history is long enough to have been tested by a real stress event.</li>
-<li>Lead manager: Aditya Khemani since 9 Nov 2023 (about 3 years; under the 5-year matched-history cap, confidence would be capped at Medium). Invesco added Deepak Gupta on 1 Oct 2026 for arbitrage and derivatives only.</li>
-<li>Size: ₹15,831 Cr on 31 Oct 2026, large for a mid-cap fund (noted as a weak spot in the 2 Dec backlog review).</li>
-<li><strong>Source caveat for the manager and size lines:</strong> both come from a web summary of Invesco's October 2026 factsheet, as logged in learnings/2026-12-02-backlog-review.md (section 4a) and learnings/2026-12-02-followup.md. The factsheet PDF itself returned a 403 error, so these facts are <strong>not yet confirmed from the factsheet</strong>.</li>
-<li>Day-1 marks already computed (NAV 2 Dec 2026, data/2026-12-03-metrics.json): 3/4 under rulebook v1.2 (tail ratio 1.255, margin −0.025 to the live line 1.280; 4/4 at the fixed 1.25). Skew −0.69 vs mid-cap median −0.85; Ulcer 7.4 vs 8.7; capture vs the Nifty 1.19 up and 0.77 down; no survival flag. 5-year growth +20.3% a year. Worst fall −34.1% (20 Feb 2020 → 23 Mar 2020, recovered 6 Nov 2020; 260 days under water) against the Nifty's −38.4%. Shadow only: Martin 3.16, Omega 1.78.</li>
-<li>Clock (Vipul, 3 Dec 2026, 9:09 AM IST): added from 3 Dec 2026; 3-week drop review 24 Dec 2026; 4-week handoff readiness 31 Dec 2026.</li>
+<li>Lead manager <strong>Aditya Khemani, managing since 9 Nov 2023</strong> — confirmed from the text of Invesco's own October 2026 factsheet as indexed by web search ("Invesco India Mid Cap Fund - Aditya Khemani managing since November 9, 2023"); the PDF itself still returns 403 to our download tool. The factsheet's Deepak Gupta (arbitrage and derivatives, from 1 Oct 2026) line sits beside the Large &amp; Mid Cap fund's table in that text, so his role on this fund is <strong>not confirmed</strong>; not shown as a co-manager.</li>
+<li>Fund size ₹15,831.37 Cr (31 Oct 2026; Wealth Gamma and Investguru, both citing the fund house's monthly data; ET Money ₹15,831 Cr).</li>
+<li>Top 10 (Invesco Oct 2026 factsheet text): Max Healthcare 7.86%, Prestige Estates 7.65%, Federal Bank 6.08%, Meesho 5.28%, Eternal 4.42%, Manipal Health 4.18%, L&amp;T Finance 4.15%, AU Small Finance Bank 3.95%, Sai Life Sciences 3.71%, Global Health 3.67%. Top stock: Max Healthcare 7.86%.</li>
+<li>Sectors (ET Money, Oct): healthcare 24.61%, services 22.29%, financial 21.63%, construction 9.27%, automobile 4.95%. Market-cap mix: large 15.86%, mid 64.94%, small 18.81%; equity 99.61%.</li>
+<li>Exit load: 1% on redemption above 10% of units within 1 year; nil after 1 year (Invesco factsheet text). No lock-in. Direct expense ratio 0.74% (Wealth Gamma, from the scheme summary dated 16 Nov 2026).</li>
 </ul>
-<h2 id="not-yet-done">Not yet done</h2>
+<h2 id="exposure-table-tendencies">Exposure table (tendencies)</h2>
+<p class="scrollhint">Swipe to see more columns.</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Driver</th>
+<th>Direction</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rates / RBI</td>
+<td>− on hikes</td>
+<td>Realty (Prestige 7.65%), small-finance and mid banks (AU, Federal, IndusInd), NBFC (L&amp;T Finance)</td>
+</tr>
+<tr>
+<td>Healthcare cycle</td>
+<td>±</td>
+<td>24.61%: hospitals (Max, Manipal, Global Health = 15.71% of top 10) plus CDMO (Sai Life)</td>
+</tr>
+<tr>
+<td>New-age consumer platforms</td>
+<td>± high beta</td>
+<td>Meesho 5.28%, Eternal 4.42% (services 22.29%)</td>
+</tr>
+<tr>
+<td>Mid-cap valuation / flows</td>
+<td>±</td>
+<td>65% mid caps; its Jan 2025 month (−10.2% vs Nifty −0.5%) was a mid-cap de-rating</td>
+</tr>
+<tr>
+<td>Crude, rupee, global</td>
+<td>low–moderate</td>
+<td>Interglobe Aviation 2.84% is the main crude-sensitive name</td>
+</tr>
+<tr>
+<td>Regulatory</td>
+<td>low</td>
+<td>No AMC governance action found</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="back-check-data-drivers-backcheck-1204-py-nav-to-3-dec-2026">Back-check (data/drivers_backcheck_1204.py, NAV to 3 Dec 2026)</h2>
 <ul>
-<li>Sector mix, top holding and other portfolio facts: not listed here until they can be read from Invesco's own factsheet or an AMFI scheme summary.</li>
-<li>Exposure table (rates/RBI, crude, rupee, capex, flows, sector cycle, global, regulatory) and back-check against the fund's big rises and falls: pending the first full map, aimed for the 4 Dec 2 AM run or as soon as the factsheet can be read.</li>
-<li>Big-player signals: not yet checked for this fund.</li>
+<li>Worst months: Mar 2020 −25.0% (Nifty −23.3%), Mar 2026 −11.7% (−11.3%), Feb 2016 −10.9% (−7.5%), Sep 2018 −10.8% (−6.4%), Jan 2025 −10.2% (−0.5%).</li>
+<li>Best months: May 2014 +16.3% (Nifty +8.1%), Nov 2026 +15.1% (+13.5%), Apr 2026 +14.5% (+7.5%), Apr 2020 +12.3% (+14.7%).</li>
+<li>Falls of 15% or more (month-end): 2013 −18.1%, 2015–16 −17.6%, 2020 −25.8%, Dec 2024–Feb 2025 −18.0%, Nov 2025–Mar 2026 −16.4%; each recovered within about 3–6 months.</li>
+<li>Under this manager (from 9 Nov 2023) the category fell −20.1% at worst, so the manager has been tested by a real fall (stressed = yes).</li>
+</ul>
+<h2 id="marks-4-dec-2026-nav-3-dec">Marks (4 Dec 2026, NAV 3 Dec)</h2>
+<p>3/4 under rulebook v1.2: skew -0.694 vs mid-cap median -0.846 (pass); tail ratio 1.255, margin -0.025 to the live line 1.280 (fail; 4/4 at the fixed 1.25); capture vs Nifty 1.19 up / 0.77 down and vs category 1.08 / 1.00 (pass); Ulcer 7.36 vs 8.65 (pass). Pillars A Strong, B Strong, C Strong, D Mixed → High, capped Medium (3.1 years matched history).</p>
+<h2 id="what-to-watch-now">What to watch now</h2>
+<ul>
+<li>One day 2 → 3 Dec: fund +0.89% vs Nifty Midcap 100 −0.04%; 0.8% below its 30 Nov all-time high (NAV 257.71).</li>
+<li>RBI decision today (4 Dec): realty, small-finance-bank and NBFC names make it rate-sensitive; hospital stocks are the largest single cluster.</li>
 </ul>
 <h2 id="sources">Sources</h2>
 <ul>
-<li>Marks, falls and growth: data/2026-12-03-metrics.json (NAV 2 Dec 2026; api.mfapi.in and AMFI NAVAll.txt, 3 Dec 2 AM run). Also printed in <a href="/reports/daily/2026-12-03/">daily/2026-12-03.md</a>.</li>
-<li>Manager start, co-manager role and fund size: learnings/2026-12-02-backlog-review.md section 4a, citing a web summary of Invesco's Oct 2026 factsheet (PDF not readable; 403 error). Follow-up note: learnings/2026-12-02-followup.md (factsheet still 403 as of 2 Dec).</li>
-<li>Chart of the 2 Dec look: learnings/charts/05-new-fund-invesco-india-mid-cap.png.</li>
+<li>Invesco MF factsheet, October 2026 (text as indexed by web search; PDF 403 from the box): <a href="https://www.invescomutualfund.com/docs/default-source/fact-sheet/invesco-mf-factsheet-october-2026.pdf">https://www.invescomutualfund.com/docs/default-source/fact-sheet/invesco-mf-factsheet-october-2026.pdf</a></li>
+<li>ET Money fund and portfolio pages (Oct 2026 data): <a href="https://www.etmoney.com/mutual-funds/invesco-india-mid-cap-fund/portfolio-details/4087">https://www.etmoney.com/mutual-funds/invesco-india-mid-cap-fund/portfolio-details/4087</a></li>
+<li>Wealth Gamma fund page (scheme summary 16 Nov 2026): <a href="https://wealthgamma.com/mutual-funds/invesco-india-mid-cap-fund/">https://wealthgamma.com/mutual-funds/invesco-india-mid-cap-fund/</a></li>
+<li>Marks and back-check: data/2026-12-04-metrics.json; data/drivers_backcheck_1204.py.</li>
+</ul>
+<h2 id="update-5-dec-2026-6-am-run">Update 5 Dec 2026 (6 AM run)</h2>
+<p>Market day 4 Dec 2026: RBI MPC raised the repo rate 50 bps to 6.00%, stance 'calibrated tightening'; CPI 6.1% in October (RBI press release, rbi.org.in, 4 Dec). Nifty 50 +0.20% to 25,698.90, Sensex +0.52% to 83,796.94, ending a three-day fall; banks and IT led after an early dip (The Hindu BusinessLine, thehindubusinessline.com, 4 Dec; Hindustan Times, hindustantimes.com, 4 Dec). Nifty Bank +1.33%, Nifty PSU Bank +1.94%, Nifty IT +1.94%, Nifty Pharma −0.17%, Nifty Infra −0.44%, Nifty Energy −0.61%, Nifty Midcap 100 −0.02%, Nifty Smallcap 100 −0.20%, India VIX −1.63% to 15.06 (Screener Charts market wrap, screenercharts.com, 4 Dec). Flows (provisional, NSE via the same wrap and The Economic Times, economictimes.indiatimes.com, 4 Dec): FIIs −₹456 Cr (second day of selling), DIIs +₹743 Cr. Fund move: Direct-Growth NAV 3 → 4 Dec (portal.amfiindia.com NAVAll.txt, about 5:49 AM IST 5 Dec) unless stated. No stock-level or bulk/block check tonight. Back-check script: data/drivers_backcheck_1205.py.</p>
+<ul>
+<li>One day: fund +0.06%. Marks 3/4 (skew −0.695 vs median −0.846; tail ratio 1.255, margin −0.025 to the live line 1.280).</li>
+<li>Mid caps −0.02%; fund edged up. Invesco's own October factsheet PDF now read: Aditya Khemani sole manager since 9 Nov 2023, AUM ₹15,831.37 Cr (31 Oct); the Deepak Gupta (arbitrage) line belongs to other Invesco schemes, not this one. Watch: realty and small-finance-bank names under a tightening RBI.</li>
 </ul>
 </section>
 </article>
