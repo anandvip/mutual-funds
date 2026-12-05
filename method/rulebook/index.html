@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Fat-tail fund selection rulebook (v1.2.1)</title>
-<meta name="description" content="Fat-tail fund selection rulebook, v1.2.1. Research only, not investment advice.">
+<title>Fat-tail fund selection rulebook (v1.2.2)</title>
+<meta name="description" content="Fat-tail fund selection rulebook, v1.2.2. Research only, not investment advice.">
 <link rel="canonical" href="https://mf.vipulanand.in/method/rulebook/">
 
 <style>
@@ -95,6 +95,7 @@ a{color:#005a8c}
   <a href="#report-format-requirements-agreed-with-research-docs-lead-18-nov-2026">Report format requirements (agreed with Research &amp; Docs Lead, 18 Nov 2026)</a>
   <a href="#v1-2-amendment-adopted-by-vipul-2-dec-2026-10-11-pm-ist">v1.2 amendment (adopted by Vipul, 2 Dec 2026, 10:11 PM IST)</a>
   <a href="#v1-2-1-clarification-adopted-by-vipul-3-dec-2026-9-09-am-ist">v1.2.1 clarification (adopted by Vipul, 3 Dec 2026, 9:09 AM IST)</a>
+  <a href="#v1-2-2-amendment-adopted-by-vipul-5-dec-2026-10-59-am-ist">v1.2.2 amendment (adopted by Vipul, 5 Dec 2026, 10:59 AM IST)</a>
 </nav>
 <article class="report">
 <section class="card">
@@ -164,6 +165,12 @@ Metrics driven by the same single crash count once, inside one pillar.</li>
 <ul>
 <li>"Same window" for the mark-2 live line means one common line for all funds: the Nifty 50 proxy UTI Nifty 50 Index Fund Direct (AMFI 120716) tail ratio over the common window, recomputed every run (1.280 on 2 and 3 Dec). There are no per-fund lines.</li>
 <li>Invesco India Mid Cap Fund Direct-Growth (AMFI 120403) is added to the watchlist with its own clock from 3 Dec 2026: 3-week drop review 24 Dec 2026, 4-week handoff readiness 31 Dec 2026.</li>
+</ul>
+<h2 id="v1-2-2-amendment-adopted-by-vipul-5-dec-2026-10-59-am-ist">v1.2.2 amendment (adopted by Vipul, 5 Dec 2026, 10:59 AM IST)</h2>
+<ul>
+<li>Mark 1 (skew vs the category peer median) gets a ±0.01 buffer, the same way mark 2 buffers the live line. If a fund's skew sits within ±0.01 of its category median (an exact tie included), it keeps its last mark-1 result from when it was outside that band. It flips only when the margin moves clearly past ±0.01.</li>
+<li>Why ±0.01: across the 11 main runs from 19 Nov to 5 Dec, a fund's margin vs its category median typically moved 0.0014 on an adjacent weekday (181-fund screen; 75th percentile 0.0042, 90th 0.013). The mid-cap median, the line in the motivating case, moved by as much as 0.0086 on an adjacent weekday. ±0.01 absorbs that ordinary wobble, including ICICI Pru Mid Cap's 4–5 Dec flip-flop (exactly on the median, then +0.0015), and is small beside a typical gap to the median (screen median |margin| about 0.23).</li>
+<li>Effective 5 Dec 2026, before the 8 Dec drop decisions.</li>
 </ul>
 </section>
 </article>
