@@ -26,7 +26,7 @@ Short same-day study cards that sit beside the daily reports. Research only, not
 
 The selection rulebook, the current watchlist, and driver-map notes. Research only, not investment advice.
 
-- [Rulebook (v1.2.1)](method/rulebook/)
+- [Rulebook (v1.2.2)](method/rulebook/)
 - [Watchlist](method/watchlist/)
 - [Driver map: Invesco India Mid Cap](method/drivers/invesco-india-mid-cap/)
 
