@@ -4,6 +4,8 @@ Notable changes to the published site at [mf.vipulanand.in](https://mf.vipulanan
 
 ## 8 Dec 2026
 
+- Added a one-sentence "why" anchor to the top of the [Coffee page](decide/), above the recall question, so each morning's call ties back to it.
+
 - Updated the [decision page](decide/ncd-2030/) with Round 1 of 3: Round 1 questions marked sent (8 Dec 2026, 12:22 PM IST) with the InvIT/hybrid question and Vipul's conditions; Karan's (advisor's) WhatsApp answers (12:53–12:58 PM IST); a Grokcos reading of Round 1; a check of public sources on the issuer's name, its A+ rating and the 2024 RBI action; Round 2 questions; and new log entries. Status stays open.
 
 - Added a living [decision page](decide/ncd-2030/) on Karan's (advisor) option 2, a 43-month cumulative NCD to June 2030 (status: open), with the offer as written, the concern, a reading, the cost of investment as an open question, questions to the advisor and an append-only conversation log. Linked from this README.
