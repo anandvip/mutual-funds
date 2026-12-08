@@ -27,6 +27,7 @@
   · Dark #2E2C27 background with terracotta #C6613F accent; Fraunces embedded in this file (SIL Open Font License 1.1).
   · Public repo, chosen knowingly by Vipul. Keep out: account numbers, DP/Client IDs, email addresses, phone numbers,
     and the offer-sheet PDF itself. The advisor is named by first name only: "Karan (advisor)".
+  · Rounds: Vipul wants at least three rounds of questions and answers before any go-ahead. Mark the current round in the rounds strip.
   · Conversation log is append-only: add new <li> entries at the bottom of #log-list; never rewrite earlier entries.
   · Update the decision box, the "Last updated" line and the JSON-LD dateModified together.
 -->
@@ -104,6 +105,14 @@ li{margin-bottom:.35rem}
 .p-grok{background:var(--clay);color:#fff}
 .p-draft{background:var(--bg3);color:var(--warn);border:1px solid var(--warn)}
 .p-confirm{background:var(--bg3);color:var(--warn)}
+.p-sent{background:var(--bg3);color:var(--ok);border:1px solid var(--ok)}
+.p-next{background:var(--bg3);color:var(--muted);border:1px dashed var(--line)}
+.rounds{display:flex;gap:.5rem;flex-wrap:wrap;margin:.2rem 0 1rem;padding:0;list-style:none}
+.rounds li{margin:0;padding:.15rem .8rem;border-radius:999px;border:1px solid var(--line);color:var(--muted);font-size:.88rem}
+.rounds li[aria-current="step"]{border-color:var(--clay);background:var(--clay);color:#fff;font-weight:700}
+.cond{border:1px solid var(--line);border-radius:.6rem;padding:.7rem 1rem;margin:.8rem 0 1rem;background:var(--bg2)}
+.qa td:first-child{font-weight:600}
+.timeline li.next::before{background:var(--bg);border:2px solid var(--clay);left:-.5rem}
 aside{border-left:3px solid var(--clay);background:var(--bg2);padding:.7rem 1rem;margin:1rem 0 1.2rem;font-size:.95rem;border-radius:0 .4rem .4rem 0}
 aside .lbl{display:block;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--clay2);font-weight:700;margin-bottom:.2rem}
 blockquote{margin:1rem 0 1.2rem;padding:.8rem 1.1rem;border-left:3px solid var(--line);background:var(--bg2);border-radius:0 .4rem .4rem 0;font-family:var(--serif);font-size:1.05rem}
@@ -169,13 +178,13 @@ abbr.ab:hover,abbr.ab:focus-visible,abbr.ab.on{background:var(--bg3)}
 </header>
 
 <main id="main">
-<p class="kicker">Living decision page · started Tue 8 Dec 2026 (<abbr class="ab" title="Indian Standard Time (UTC+5:30)" tabindex="0">IST</abbr>) · <span class="status">Status: Open</span></p>
+<p class="kicker">Living decision page · started Tue 8 Dec 2026 (<abbr class="ab" title="Indian Standard Time (UTC+5:30)" tabindex="0">IST</abbr>) · <span class="status">Status: Open</span> · <span class="status">Round 1 of 3</span></p>
 <h1>Decision: Karan's option 2, a 43-month cumulative <abbr class="ab" title="Non-Convertible Debenture (a company bond that cannot be converted into shares)" tabindex="0">NCD</abbr> to June 2030</h1>
 <p class="lede">Karan (advisor) offered a choice: keep ₹12 lakh aside and put the remaining ₹58 lakh into an “EFCL 43M Cumulative” <abbr class="ab" title="Non-Convertible Debenture (a company bond that cannot be converted into shares)" tabindex="0">NCD</abbr> this December, with ₹79.42 lakh coming back on 28 June 2030. This page keeps the offer as written, the unease it raised, a calm reading of it, and the questions still to ask, and it will grow as the conversation goes on. Good thing? Bad thing? Not known yet. The point is to decide slowly and with the facts in view.</p>
 <p class="meta">Personal decision notes. Not investment advice. The offer sheet itself is private and is not published here.</p>
 
 <nav class="toc" aria-label="On this page"><b>On this page:</b>
-  <a href="#decision">Decision</a> · <a href="#offer">1 The offer</a> · <a href="#concern">2 The concern</a> · <a href="#cost">3 Cost of investment</a> · <a href="#reading">4 A reading</a> · <a href="#questions">5 Questions to Karan</a> · <a href="#log">6 Conversation log</a> · <a href="#sources">7 Sources</a> · <a href="#glossary">Glossary</a>
+  <a href="#decision">Decision</a> · <a href="#offer">1 The offer</a> · <a href="#concern">2 The concern</a> · <a href="#cost">3 Cost of investment</a> · <a href="#reading">4 A reading</a> · <a href="#questions">5 Questions to Karan (Round 1)</a> · <a href="#answers">6 Karan's answers (Round 1)</a> · <a href="#reading-r1">7 Reading of Round 1</a> · <a href="#checks">8 Verification</a> · <a href="#round2">9 Questions for Round 2</a> · <a href="#log">10 Conversation log</a> · <a href="#sources">11 Sources</a> · <a href="#glossary">Glossary</a>
 </nav>
 
 <!-- DECISION BOX: change the aria-current marker, the date and the reason when the status moves. -->
@@ -186,8 +195,13 @@ abbr.ab:hover,abbr.ab:focus-visible,abbr.ab.on{background:var(--bg3)}
     <li>Leaning</li>
     <li>Decided</li>
   </ul>
-  <p><b>As of 8 Dec 2026:</b> Open. Nothing has been committed, and the questions below have not yet been sent to Karan (advisor).</p>
-  <p><b>Reason:</b> the headline figure is fixed by contract, but who the issuer is, its rating, the offer document, the total cost of the investment, the tax on the payout and the exit route are all still unanswered.</p>
+  <ul class="rounds" aria-label="Rounds of questions before any go-ahead">
+    <li aria-current="step">Round 1 of 3 · done</li>
+    <li>Round 2</li>
+    <li>Round 3</li>
+  </ul>
+  <p><b>As of 8 Dec 2026, 1:34 PM <abbr class="ab" title="Indian Standard Time (UTC+5:30)" tabindex="0">IST</abbr>:</b> Open, Round 1 of 3. Nothing has been committed. I want at least three rounds of questions and answers before any go-ahead.</p>
+  <p><b>Reason:</b> Round 1 is answered (section 6), but the rating agency, the offer document and <abbr class="ab" title="International Securities Identification Number" tabindex="0">ISIN</abbr> (expected 11 Dec), the <abbr class="ab" title="Tax Deducted at Source" tabindex="0">TDS</abbr> explanation, the exit price risk, who pays the distributor, and the <abbr class="ab" title="Infrastructure Investment Trust" tabindex="0">InvIT</abbr> or hybrid option are still open. My conditions are in section 5.</p>
 </section>
 
 <section id="offer">
@@ -202,7 +216,7 @@ abbr.ab:hover,abbr.ab:focus-visible,abbr.ab.on{background:var(--bg3)}
     <tbody>
       <tr><td>Option</td><td>Option 2: keep ₹12 lakh aside in advance; invest the remaining ₹58 lakh in Dec 2026</td><td>The ₹12 lakh set-aside is described in the message, not on the sheet.</td></tr>
       <tr><td>Instrument</td><td>EFCL 43M Cumulative <abbr class="ab" title="Non-Convertible Debenture (a company bond that cannot be converted into shares)" tabindex="0">NCD</abbr></td><td>“Cumulative”: no interest is paid along the way; it all comes at maturity.</td></tr>
-      <tr><td><abbr class="ab" title="International Securities Identification Number" tabindex="0">ISIN</abbr></td><td><abbr class="ab" title="To be decided or determined (as printed on the sheet)" tabindex="0">TBD</abbr></td><td>The bond's identity code is not yet filled in.</td></tr>
+      <tr><td><abbr class="ab" title="International Securities Identification Number" tabindex="0">ISIN</abbr></td><td><abbr class="ab" title="To be decided or determined (as printed on the sheet)" tabindex="0">TBD</abbr></td><td>The bond's identity code is not yet filled in. <b>Round 1:</b> Karan (advisor) says the <abbr class="ab" title="International Securities Identification Number" tabindex="0">ISIN</abbr> will be disclosed on 11 Dec 2026.</td></tr>
       <tr><td>Date of issuance</td><td>09-Dec-26</td><td></td></tr>
       <tr><td>Transaction (trade) date</td><td>03-Dec-26</td><td>Earlier than the issue date. See open checks in section 4.</td></tr>
       <tr><td>Maturity date</td><td>28-Jun-30</td><td></td></tr>
@@ -232,7 +246,7 @@ abbr.ab:hover,abbr.ab:focus-visible,abbr.ab.on{background:var(--bg3)}
 </section>
 
 <section class="cost" id="cost" aria-labelledby="cost-h">
-  <h2 id="cost-h"><span class="n">3</span>Open question: the cost of investment <span class="pill p-draft" title="Not yet sent to Karan as of 8 Dec 2026">Not yet asked</span></h2>
+  <h2 id="cost-h"><span class="n">3</span>Open question: the cost of investment <span class="pill p-sent" title="Asked in Round 1, sent 8 Dec 2026">Asked · Round 1</span></h2>
   <p><b>What does this investment cost me in total?</b> The sheet shows a price and a yield, but not what is earned along the way by anyone between the issuer and me.</p>
   <ul>
     <li><b>Karan's (advisor's) earnings:</b> a commission, or a <b>spread built into the price</b> (buying the bond at a higher yield and selling it on to the client at 9.25%)?</li>
@@ -240,7 +254,8 @@ abbr.ab:hover,abbr.ab:focus-visible,abbr.ab.on{background:var(--bg3)}
     <li><b>Stamp duty</b> and <b>demat charges</b> on buying and holding the bond.</li>
     <li><b>The comparison:</b> what yield would I get buying the same bond <b>directly at issue</b>?</li>
   </ul>
-  <p class="meta">Answers will be recorded here when they come.</p>
+  <p><b>Round 1 answer (8 Dec 2026, 12:55 PM <abbr class="ab" title="Indian Standard Time (UTC+5:30)" tabindex="0">IST</abbr>):</b> “We don't charge commissions to the clients”; upfront or trail fee: “NIL”; stamp duty and other charges: “NIL”. The yield from buying directly at issue was not answered.</p>
+  <p class="meta">Still open: whether the issuer pays the distributor or arranger to place the bond, and whether 9.25% matches the yield at issue. See sections 7 and 9.</p>
 </section>
 
 <section id="reading">
@@ -273,9 +288,9 @@ abbr.ab:hover,abbr.ab:focus-visible,abbr.ab.on{background:var(--bg3)}
   <div class="tw"><table>
     <thead><tr><th scope="col">Check</th><th scope="col">Where it stands (8 Dec 2026)</th></tr></thead>
     <tbody>
-      <tr><td>Who is EFCL?</td><td><span class="pill p-confirm">To confirm with Karan</span> The sheet gives only “EFCL”. It may be an Edelweiss group entity; not assumed here.</td></tr>
-      <tr><td>Credit rating</td><td><span class="pill p-confirm">To confirm</span> No rating is on the sheet. Ask for the rating, the agency (for example <abbr class="ab" title="CRISIL Ratings (a credit rating agency registered with the Securities and Exchange Board of India)" tabindex="0">CRISIL</abbr>) and the date.</td></tr>
-      <tr><td>Offer document</td><td><span class="pill p-confirm">To confirm</span> <abbr class="ab" title="International Securities Identification Number" tabindex="0">ISIN</abbr> is “TBD”, so the bond may not be issued yet. The offer document would show the issuer, security, rating, listing and terms.</td></tr>
+      <tr><td>Who is EFCL?</td><td><span class="pill p-sent">Answered · Round 1</span> Karan (advisor): “EFCL - Edel Finance Corporate Ltd”. Rating documents and the company's own filings use the name <b>Edel Finance Company Limited (EFCL)</b>, a wholly owned subsidiary of Edelweiss Financial Services Limited and an <abbr class="ab" title="Reserve Bank of India" tabindex="0">RBI</abbr>-registered core investment company. No source found for the name “Edel Finance Corporate Ltd”; see section 8.</td></tr>
+      <tr><td>Credit rating</td><td><span class="pill p-confirm">Partly answered · agency unknown</span> Karan (advisor): “Rating - A+”. Several agencies rate Edel Finance Company Limited's <abbr class="ab" title="Non-Convertible Debenture (a company bond that cannot be converted into shares)" tabindex="0">NCD</abbr>s A+: <abbr class="ab" title="CRISIL Ratings (a credit rating agency registered with the Securities and Exchange Board of India)" tabindex="0">CRISIL</abbr> A+/Stable (reaffirmed 7 Oct 2026), Acuité A+/Stable (19 Feb 2026) and Brickwork A+/Positive (3 Jun 2026). Which agency's rating Karan meant is not stated. See section 8.</td></tr>
+      <tr><td>Offer document</td><td><span class="pill p-confirm">To confirm</span> <abbr class="ab" title="International Securities Identification Number" tabindex="0">ISIN</abbr> is “TBD” on the sheet; Karan (advisor) says it will be disclosed on 11 Dec 2026. The offer document would show the issuer, security, rating, listing and terms.</td></tr>
       <tr><td>Trade date before issue date</td><td><span class="pill p-confirm">To confirm</span> The trade date (3 Dec 2026) is six days before the issue date (9 Dec 2026). Ask which date the money actually leaves the account.</td></tr>
       <tr><td><abbr class="ab" title="Tax Deducted at Source" tabindex="0">TDS</abbr> on the payout</td><td><span class="pill p-confirm">To confirm</span> All the interest, about ₹21.5 lakh, arrives in one go in 2030. Since 1 April 2023, interest on listed debentures is again subject to <abbr class="ab" title="Tax Deducted at Source" tabindex="0">TDS</abbr>. There is an ongoing <abbr class="ab" title="Tax Deducted at Source" tabindex="0">TDS</abbr> matter on an Edelweiss <abbr class="ab" title="Non-Convertible Debenture (a company bond that cannot be converted into shares)" tabindex="0">NCD</abbr>, where <abbr class="ab" title="Tax Deducted at Source" tabindex="0">TDS</abbr> was deducted despite a Form 121 declaration, so this deserves a clear written answer. Tax on the interest itself is separate from <abbr class="ab" title="Tax Deducted at Source" tabindex="0">TDS</abbr>; worth checking with the <abbr class="ab" title="Chartered Accountant" tabindex="0">CA</abbr>.</td></tr>
       <tr><td>Concentration</td><td>₹58 lakh in one issuer's bond is a large share in one basket, compared with the spread across funds in the mutual-fund system.</td></tr>
@@ -285,7 +300,8 @@ abbr.ab:hover,abbr.ab:focus-visible,abbr.ab.on{background:var(--bg3)}
 </section>
 
 <section id="questions">
-  <h2><span class="n">5</span>Questions put to Karan (advisor) <span class="pill p-draft" title="Drafted on 8 Dec 2026; not yet sent">Draft · not yet sent</span></h2>
+  <h2><span class="n">5</span>Questions put to Karan (advisor) · Round 1 <span class="pill p-sent" title="Sent by me on 8 Dec 2026, 12:22 PM IST, with the link to this page">Sent · 8 Dec 2026, 12:22 PM IST</span></h2>
+  <p class="meta">Sent by me with the link to this page. Karan's (advisor's) answers came on WhatsApp between 12:53 and 12:58 PM <abbr class="ab" title="Indian Standard Time (UTC+5:30)" tabindex="0">IST</abbr> (section 6).</p>
   <ol>
     <li>Is ₹79.42 lakh a guaranteed payout, or does it depend on the issuer?</li>
     <li>Who exactly is EFCL, and what is its credit rating (agency and date)?</li>
@@ -295,11 +311,91 @@ abbr.ab:hover,abbr.ab:focus-visible,abbr.ab.on{background:var(--bg3)}
     <li>Would you suggest putting all ₹58 lakh with one issuer, or spreading it out?</li>
     <li>What does this investment cost me in total (your commission or price spread, any fees, stamp duty, other charges)?</li>
     <li>What yield would I get buying the same bond directly at issue?</li>
+    <li>At our last office meeting you mentioned an <abbr class="ab" title="Infrastructure Investment Trust" tabindex="0">InvIT</abbr> or hybrid option. What exactly did you have in mind? <span class="pill p-confirm">Not answered in Round 1</span></li>
   </ol>
+  <div class="cond">
+    <p style="margin:0 0 .3rem"><b>My conditions for any go-ahead</b></p>
+    <ul style="margin:0">
+      <li>No risk of wiping out capital.</li>
+      <li>Stay invested.</li>
+      <li>Liquidity without haircuts.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="answers">
+  <h2><span class="n">6</span>Karan's (advisor's) answers · Round 1 <span class="pill p-sent">WhatsApp · 8 Dec 2026, 12:53–12:58 PM IST</span></h2>
+  <p class="meta">Quoted as written, spelling included. Times are from the WhatsApp messages.</p>
+  <div class="tw"><table class="qa">
+    <thead><tr><th scope="col">Question (Round 1)</th><th scope="col">Karan's (advisor's) answer</th><th scope="col">Where it stands</th></tr></thead>
+    <tbody>
+      <tr><td>Who exactly is EFCL, and what is its credit rating?</td><td>“EFCL - Edel Finance Corporate Ltd<br>Rating - A+<br>ISIN will be disclosed on 11th Dec”</td><td>Name and rating given. Agency not stated. <abbr class="ab" title="International Securities Identification Number" tabindex="0">ISIN</abbr> due 11 Dec.</td></tr>
+      <tr><td>Is ₹79.42 lakh a guaranteed payout, or does it depend on the issuer?</td><td>“79.42 Lacs is a guaranteed payout.”</td><td>Said, not shown in a document. See the reading in section 7.</td></tr>
+      <tr><td>The price below face value (not a question of mine, added by Karan)</td><td>“If you check this amount, we are paying 57.91 Lacs against 58 Lacs, as of now interest has not been accumulated, so we are getting this in discount”<br>“This discounted amount will be narrow down, as the time passes, the more we delay the less will be the discount, since interest accumulation will start in this”</td><td>Explains the negative accrued interest of −₹145.45 per unit on the sheet.</td></tr>
+      <tr><td>What does this investment cost me in total (commission or price spread, any fees, stamp duty, other charges)?</td><td>“commission or the spread in the price- We don't charge commissions to the clients<br>any upfront or trail fee- NIL<br>stamp duty and other charges- NIL”</td><td>Answered for what the client is charged. Who pays the distributor, if anyone, is not covered.</td></tr>
+      <tr><td>What yield would I get buying the same bond directly at issue?</td><td>No answer in Round 1.</td><td>Carried to Round 2.</td></tr>
+      <tr><td>Is there any way to exit before June 2030 if I need the money, and at what cost?</td><td>“Yes, all bonds are tradeable; we can take an exit.”<br>“This depend upon the market rate at the time of sell”</td><td>Exit is possible, but at the market price on the day.</td></tr>
+      <tr><td>How will <abbr class="ab" title="Tax Deducted at Source" tabindex="0">TDS</abbr> work on a one-time payout of about ₹21.5 lakh in 2030?</td><td>“This i will explain you in 1-2-1 meeting”</td><td>To be explained in a one-to-one meeting. Nothing in writing yet.</td></tr>
+      <tr><td>₹58 lakh with one issuer, or spreading it out?</td><td>“We can split this into 2, its not an issue”</td><td>Split offered, but not said into what.</td></tr>
+      <tr><td>The <abbr class="ab" title="Infrastructure Investment Trust" tabindex="0">InvIT</abbr> or hybrid option from our last office meeting: what exactly did you have in mind?</td><td>No answer in Round 1.</td><td>Carried to Round 2.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="reading-r1">
+  <h2><span class="n">7</span>A reading of Round 1 <span class="pill p-grok" title="Independent analysis written by Grok Bot, for comparison with other views">Grokcos</span></h2>
+
+  <h3>“Guaranteed” is a promise from the issuer</h3>
+  <p>“79.42 Lacs is a guaranteed payout” means the bond's terms fix the amount. It does not mean a bank or the government stands behind it. The promise is only as good as the issuer. A+ is an investment-grade rating, but it sits below AA and AAA, and rating agencies describe it as an adequate degree of safety. There is also no deposit insurance for bonds (section 4). So the word “guaranteed” should be read as “contracted with this issuer”, and my condition of <b>no risk of wiping out capital</b> depends on the issuer's strength, its security (whether the bond is secured) and the trustee.</p>
+
+  <h3>The “discount” is the days before issue</h3>
+  <div class="calc">58 × ₹1,00,000.00 − ₹57,91,563.84 = ₹8,436.16
+₹8,436.16 ÷ 58 units = ₹145.45 per unit (the sheet's accrued interest of −₹145.45)</div>
+  <p>This matches Karan's (advisor's) explanation: interest has not started to build up because the bond is not issued yet. The trade date on the sheet is 3 Dec 2026 and the issue date is 9 Dec 2026, six days later. Discounting the ₹1,36,939 maturity amount at 9.25% over those six days gives a price of ₹99,999.87 per unit on 9 Dec, against ₹99,854.55 on 3 Dec. So the lower price is the time value of paying before issue. It is not a bargain on top of 9.25%, because the 9.25% already counts from 3 Dec.</p>
+  <p>Karan (advisor) is right that the discount shrinks with delay. Holding 9.25%, the same 58 units would cost about ₹11,241 more if paid for on 11 Dec instead of 3 Dec: about ₹1,406 a day. That is about 0.19% of the amount, so <b>waiting until 11 Dec for the <abbr class="ab" title="International Securities Identification Number" tabindex="0">ISIN</abbr> is a small price for knowing exactly which bond it is</b>.</p>
+
+  <h3>“We don't charge commissions to the clients”</h3>
+  <p>This answers what I am charged directly. It does not rule out the issuer paying the distributor or arranger to place the bond, which is common, and that cost can still be built into the yield offered. The Round 2 question asks whether Edel Finance pays Nuvama or the arranger, and whether 9.25% is the same as the yield at public issue.</p>
+  <p><b>Stamp duty “NIL”:</b> on an issue of debentures through a stock exchange's electronic book platform, <abbr class="ab" title="Bombay Stock Exchange" tabindex="0">BSE</abbr>'s own note says the <b>issuer</b> pays the stamp duty (0.005%). So “NIL” for me is plausible for a fresh issue. I could not confirm this for this particular bond, or for demat charges, so it stays a question.</p>
+
+  <h3>Exit “at the market rate”</h3>
+  <p>“All bonds are tradeable” means a sale is possible, not that the price will be fair. Selling depends on finding a buyer, and the price is whatever the market pays that day. If interest rates have risen, or buyers are few, the sale can be below the bond's value: a <b>haircut</b>. My condition of <b>liquidity without haircuts</b> is not met by this answer alone. Round 2 asks for the secondary-market trading history of earlier Edel Finance bonds.</p>
+
+  <h3><abbr class="ab" title="Tax Deducted at Source" tabindex="0">TDS</abbr></h3>
+  <p>The <abbr class="ab" title="Tax Deducted at Source" tabindex="0">TDS</abbr> question is deferred to a one-to-one meeting. With an ongoing <abbr class="ab" title="Tax Deducted at Source" tabindex="0">TDS</abbr> matter on an Edelweiss <abbr class="ab" title="Non-Convertible Debenture (a company bond that cannot be converted into shares)" tabindex="0">NCD</abbr>, it is worth asking for the explanation <b>in writing after the meeting</b>, so it can be checked with the <abbr class="ab" title="Chartered Accountant" tabindex="0">CA</abbr>.</p>
+
+  <h3>Splitting into two</h3>
+  <p>“We can split this into 2” does not say into what. If both halves are the same issuer, the risk is unchanged: one company would still owe all of it. Splitting only diversifies if the second part is a <b>different issuer</b>. Round 2 asks for that.</p>
+</section>
+
+<section id="checks">
+  <h2><span class="n">8</span>Verification against public sources <span class="pill p-grok" title="Independent analysis written by Grok Bot, for comparison with other views">Grokcos</span></h2>
+  <div class="tw"><table>
+    <thead><tr><th scope="col">Point</th><th scope="col">What the sources show (checked 8 Dec 2026)</th></tr></thead>
+    <tbody>
+      <tr><td>(a) Issuer name</td><td>Rating rationales from <abbr class="ab" title="CRISIL Ratings (a credit rating agency registered with the Securities and Exchange Board of India)" tabindex="0">CRISIL</abbr>, Acuité and Brickwork, and the company's own annual report, use <b>Edel Finance Company Limited (EFCL)</b>. It is a wholly owned subsidiary of Edelweiss Financial Services Limited and an <abbr class="ab" title="Reserve Bank of India" tabindex="0">RBI</abbr>-registered core investment company. <b>Not confirmed:</b> the name “Edel Finance Corporate Ltd” given by Karan (advisor). It may be a slip, but it should be confirmed.</td></tr>
+      <tr><td>(a) Credit rating</td><td><b>Confirmed A+ from three agencies:</b> Crisil A+/Stable, reaffirmed 7 Oct 2026 (<a href="https://www.crisilratings.com/mnt/winshare/Ratings/RatingList/RatingDocs/EdelFinanceCompanyLimited_October%2007_%202026_RR_406185.html" target="_blank" rel="noopener">CRISIL rationale</a>); ACUITE A+/Stable, reaffirmed 19 Feb 2026 (<a href="https://connect.acuite.in/fcompany-details/EDEL_FINANCE_COMPANY_LIMITED/19th_Feb_26" target="_blank" rel="noopener">Acuité press release</a>); BWR A+/Positive, 3 Jun 2026 (<a href="https://www.brickworkratings.com/Admin/PressRelease/X-Edel-Finance-Company-3June2026%20%20(1).pdf" target="_blank" rel="noopener">Brickwork rationale</a>). A BSE intimation dated 17 Nov 2026 reporting a CARE upgrade of the <abbr class="ab" title="Non-Convertible Debenture (a company bond that cannot be converted into shares)" tabindex="0">NCD</abbr>s to CARE A+/Stable appeared in search results, but the file did not open when checked, so CARE is not confirmed here. <b>Which agency Karan (advisor) meant: not stated.</b></td></tr>
+      <tr><td>(b) <abbr class="ab" title="Reserve Bank of India" tabindex="0">RBI</abbr> action in 2024</td><td><b>Confirmed, and it was later lifted.</b> On 29 May 2024 the <abbr class="ab" title="Reserve Bank of India" tabindex="0">RBI</abbr> imposed business restrictions on <b>ECL Finance Ltd</b> (no structured transactions in its wholesale exposures) and <b>Edelweiss Asset Reconstruction Company Limited</b> (no acquisition of financial assets including security receipts). On 17 Dec 2024 the <abbr class="ab" title="Reserve Bank of India" tabindex="0">RBI</abbr> lifted both, with immediate effect (<a href="https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=59321" target="_blank" rel="noopener">RBI press release, 17 Dec 2024</a>). The release names those two companies, <b>not Edel Finance Company Limited</b>. They are sister companies in the Edelweiss group.</td></tr>
+      <tr><td>(c) A public <abbr class="ab" title="Non-Convertible Debenture (a company bond that cannot be converted into shares)" tabindex="0">NCD</abbr> issue in Dec 2026</td><td><b>Partly found.</b> Edelweiss Financial Services Limited (the parent, not EFCL) filed a draft prospectus dated 4 Dec 2026 for a public issue of secured <abbr class="ab" title="Non-Convertible Debenture (a company bond that cannot be converted into shares)" tabindex="0">NCD</abbr>s of up to ₹300 crore. The draft says the opening and closing dates and the coupon are “as specified in the Prospectus”, so <b>no coupon or yield for it was found</b> (<a href="https://www.bseindia.com/corporates/download/9576/IPO/EFSL%20Draft%20Prospectus_20261204215202.pdf" target="_blank" rel="noopener">draft prospectus, 4 Dec 2026</a>). No public issue by Edel Finance Company Limited itself was found.<br><b>Nearest comparison:</b> the parent's previous public issue, allotted 1 Oct 2026, had cumulative series with effective yields of 8.65% (24 months), 9.15% (36 months) and 9.60% (60 months), rated Crisil A+/Stable (<a href="https://www.bseindia.com/downloads/UploadDocs/Notices/Attach/Annexure%242a4ad479-c0d0-4323-9430-b4fc0a09ac83.pdf" target="_blank" rel="noopener">BSE series annexure</a>). A 43-month bond at 9.25% sits between the 36-month and 60-month figures. It is a different issuer within the group, so this is a rough comparison only.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="round2">
+  <h2><span class="n">9</span>Questions for Round 2 <span class="pill p-draft" title="Drafted 8 Dec 2026; not yet sent">Draft · not yet sent</span></h2>
+  <ol>
+    <li>Which rating agency gave the A+ rating, and on what date? And is the issuer's legal name Edel Finance Company Limited or Edel Finance Corporate Ltd?</li>
+    <li>Does Edel Finance pay Nuvama or the arranger to place this bond? Is 9.25% the same yield an investor would get in the public issue?</li>
+    <li>What is the secondary-market trading history of earlier Edel Finance bonds: how often do they trade, and at what yields?</li>
+    <li>After our one-to-one meeting, can you send the <abbr class="ab" title="Tax Deducted at Source" tabindex="0">TDS</abbr> explanation in writing?</li>
+    <li>For the split into two, can the second part be a <b>different issuer</b>?</li>
+    <li>What was the <abbr class="ab" title="Infrastructure Investment Trust" tabindex="0">InvIT</abbr> or hybrid option you mentioned at our last office meeting?</li>
+  </ol>
+  <aside><span class="lbl">Against my conditions</span>Round 2 is where the answers should be tested against my three conditions: no risk of wiping out capital, stay invested, and liquidity without haircuts.</aside>
 </section>
 
 <section id="log">
-  <h2><span class="n">6</span>Conversation log</h2>
+  <h2><span class="n">10</span>Conversation log</h2>
   <p class="meta">Append-only. New entries go at the bottom, with the date. Earlier entries are not rewritten; a later entry can correct an earlier one.</p>
   <!--
     LOG TEMPLATE (append at the bottom of #log-list):
@@ -310,22 +406,38 @@ abbr.ab:hover,abbr.ab:focus-visible,abbr.ab.on{background:var(--bg3)}
     <li><time datetime="2026-12-08">8 Dec 2026</time><p>Concern noted: does “can get” mean “will get”, and does this step leave no liquidity and end capital growth? “Scary to think.”</p></li>
     <li><time datetime="2026-12-08">8 Dec 2026</time><p>Questions to Karan (advisor) drafted, including the cost of investment and the yield at direct issue. Not yet sent.</p></li>
     <li><time datetime="2026-12-08">8 Dec 2026</time><p>This decision page started, status Open.</p></li>
+    <li><time datetime="2026-12-08T12:22:00+05:30">8 Dec 2026, 12:22 PM IST</time><p>Round 1 questions sent to Karan (advisor), with the link to this page. Added: the <abbr class="ab" title="Infrastructure Investment Trust" tabindex="0">InvIT</abbr> or hybrid option from our last office meeting.</p></li>
+    <li><time datetime="2026-12-08T12:53:00+05:30">8 Dec 2026, 12:53–12:58 PM IST</time><p>Karan's (advisor's) answers on WhatsApp: EFCL named, rating A+, <abbr class="ab" title="International Securities Identification Number" tabindex="0">ISIN</abbr> on 11 Dec; “guaranteed payout”; the price below face value explained as interest not yet accumulated; no commission, fees or stamp duty to the client; exit at the market rate; <abbr class="ab" title="Tax Deducted at Source" tabindex="0">TDS</abbr> to be explained in a one-to-one meeting; “split this into 2”. No answer on the <abbr class="ab" title="Infrastructure Investment Trust" tabindex="0">InvIT</abbr> or hybrid option or on the yield at direct issue.</p></li>
+    <li class="next"><time datetime="2026-12-11">Next · 11 Dec 2026</time><p><abbr class="ab" title="International Securities Identification Number" tabindex="0">ISIN</abbr> to be disclosed, as Karan (advisor) said. Round 2 questions drafted (section 9), not yet sent. Status stays Open, Round 1 of 3.</p></li>
   </ol>
 </section>
 
 <section id="sources">
-  <h2><span class="n">7</span>Sources</h2>
+  <h2><span class="n">11</span>Sources</h2>
   <h3>Sources that yielded information</h3>
   <ul>
     <li><b>Karan's offer sheet</b> (private, not published), received 8 Dec 2026: every figure in section 1.</li>
     <li><b>Karan's (advisor's) message</b> with the sheet, and my unsent reply, 8 Dec 2026: the option 2 wording and the concern in section 2.</li>
     <li><a href="https://www.dicgc.org.in/guide-to-deposit-insurance" target="_blank" rel="noopener">DICGC, A Guide to Deposit Insurance</a>: ₹5 lakh cover per depositor per bank; “stocks and bonds” listed under what is not covered.</li>
     <li><a href="https://www.ccilindia.com/tr-stamp-duty" target="_blank" rel="noopener">CCIL stamp duty FAQ</a> (rates under the amended Indian Stamp Act, 1899): transfer of debentures 0.0001%; issue of debentures 0.005%.</li>
+    <li><b>Karan's (advisor's) WhatsApp answers</b>, 8 Dec 2026, 12:53–12:58 PM <abbr class="ab" title="Indian Standard Time (UTC+5:30)" tabindex="0">IST</abbr>: section 6, quoted as written.</li>
+    <li><a href="https://www.crisilratings.com/mnt/winshare/Ratings/RatingList/RatingDocs/EdelFinanceCompanyLimited_October%2007_%202026_RR_406185.html" target="_blank" rel="noopener">CRISIL Ratings rationale, Edel Finance Company Limited, 7 Oct 2026</a>: Crisil A+/Stable reaffirmed on its <abbr class="ab" title="Non-Convertible Debenture (a company bond that cannot be converted into shares)" tabindex="0">NCD</abbr>s; “EFCL; part of the Edelweiss group”.</li>
+    <li><a href="https://connect.acuite.in/fcompany-details/EDEL_FINANCE_COMPANY_LIMITED/19th_Feb_26" target="_blank" rel="noopener">Acuité press release, Edel Finance Company Limited, 19 Feb 2026</a>: ACUITE A+/Stable reaffirmed on ₹700 crore of <abbr class="ab" title="Non-Convertible Debenture (a company bond that cannot be converted into shares)" tabindex="0">NCD</abbr>s.</li>
+    <li><a href="https://www.brickworkratings.com/Admin/PressRelease/X-Edel-Finance-Company-3June2026%20%20(1).pdf" target="_blank" rel="noopener">Brickwork Ratings rationale, Edel Finance Company Limited, 3 Jun 2026</a>: BWR A+/Positive on its <abbr class="ab" title="Non-Convertible Debenture (a company bond that cannot be converted into shares)" tabindex="0">NCD</abbr>s.</li>
+    <li><a href="https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=59321" target="_blank" rel="noopener">RBI press release, 17 Dec 2024: removal of supervisory restrictions on ECL Finance Limited and Edelweiss Asset Reconstruction Company Limited</a>: restrictions imposed 29 May 2024, lifted 17 Dec 2024.</li>
+    <li><a href="https://www.bseindia.com/downloads/UploadDocs/Notices/Attach/Annexure%242a4ad479-c0d0-4323-9430-b4fc0a09ac83.pdf" target="_blank" rel="noopener">BSE series annexure, Edelweiss Financial Services Limited NCDs allotted 1 Oct 2026</a>: cumulative series effective yields 8.65% (24 months), 9.15% (36 months), 9.60% (60 months); Crisil A+/Stable.</li>
+    <li><a href="https://www.bseindia.com/corporates/download/9576/IPO/EFSL%20Draft%20Prospectus_20261204215202.pdf" target="_blank" rel="noopener">Draft prospectus, Edelweiss Financial Services Limited, 4 Dec 2026</a>: public <abbr class="ab" title="Non-Convertible Debenture (a company bond that cannot be converted into shares)" tabindex="0">NCD</abbr> issue of up to ₹300 crore; dates and coupon “as specified in the Prospectus”.</li>
+    <li><a href="https://www.bseindia.com/markets/MarketInfo/DownloadAttach.aspx?attachedId=9e322bd7-44b9-426a-b98a-0bfd4527f69e&amp;id=20200106-39" target="_blank" rel="noopener">BSE, Annexure 9: stamp duty on the electronic book provider platform</a>: on an issue of debentures (0.005%), “Issuer shall be required to pay the stamp duty”.</li>
     <li><a href="https://www.muthoothomefin.com/public/uploads/report/_1681883874_tds-on-ncd-interest---comunication-to-investors.pdf" target="_blank" rel="noopener">Muthoot Homefin, communication to debenture holders on TDS on listed debentures (17 Apr 2023)</a>: the exemption for listed debentures was removed from 1 April 2023 by the Finance Act 2023.</li>
   </ul>
   <h3>Sources that did not yield information</h3>
   <ul>
-    <li>Web search for “EFCL” debentures: found Edelweiss group prospectuses that define “EFCL” as an Edelweiss group company, but nothing tying that to this particular sheet. Left as <b>to confirm with Karan</b>.</li>
+    <li>Web search for “EFCL” debentures (earlier on 8 Dec): found Edelweiss group prospectuses that define “EFCL” as an Edelweiss group company. <b>Updated in Round 1:</b> Karan (advisor) named EFCL as “Edel Finance Corporate Ltd”, and public sources name Edel Finance Company Limited (EFCL).</li>
+    <li>Search for “Edel Finance Corporate Ltd”: no source found using that name. The exact legal name is to be confirmed.</li>
+    <li>CARE Ratings: a BSE intimation of 17 Nov 2026 reporting an upgrade to CARE A+/Stable for Edel Finance Company Limited appeared in search results, but the file returned “not found” when opened. Not confirmed.</li>
+    <li>Edel Finance Company Limited investor-relations page (lists ratings by agency): access denied when checked.</li>
+    <li>Coupon or yield of the December 2026 Edelweiss public <abbr class="ab" title="Non-Convertible Debenture (a company bond that cannot be converted into shares)" tabindex="0">NCD</abbr> issue: not in the draft prospectus. No public issue by Edel Finance Company Limited itself found for December 2026.</li>
+    <li>Secondary-market trading volumes of earlier Edel Finance bonds: not found in the sources checked.</li>
     <li>Two source links tried on 8 Dec 2026 did not load when checked from my side: an India Code copy of the Stamp Act amendment and a Central Bank of India letter on <abbr class="ab" title="Tax Deducted at Source" tabindex="0">TDS</abbr>. Replaced above by the Clearing Corporation of India Limited (CCIL) and Muthoot Homefin pages, which say the same.</li>
     <li>The offer sheet itself: no issuer full name, no credit rating, no <abbr class="ab" title="International Securities Identification Number" tabindex="0">ISIN</abbr>, no fee or commission line.</li>
   </ul>
@@ -338,12 +450,15 @@ abbr.ab:hover,abbr.ab:focus-visible,abbr.ab.on{background:var(--bg3)}
   <div class="tw"><table id="abbr-list">
     <thead><tr><th scope="col">Abbreviation</th><th scope="col">Full form</th></tr></thead>
     <tbody>
+      <tr data-k="BSE" data-f="Bombay Stock Exchange"><td><strong>BSE</strong></td><td>Bombay Stock Exchange</td></tr>
       <tr data-k="CA" data-f="Chartered Accountant"><td><strong>CA</strong></td><td>Chartered Accountant</td></tr>
       <tr data-k="CRISIL" data-f="CRISIL Ratings (a credit rating agency registered with the Securities and Exchange Board of India)"><td><strong>CRISIL</strong></td><td>CRISIL Ratings (a credit rating agency registered with the Securities and Exchange Board of India)</td></tr>
       <tr data-k="DICGC" data-f="Deposit Insurance and Credit Guarantee Corporation (the RBI subsidiary that insures bank deposits)"><td><strong>DICGC</strong></td><td>Deposit Insurance and Credit Guarantee Corporation (the RBI subsidiary that insures bank deposits)</td></tr>
       <tr data-k="ISIN" data-f="International Securities Identification Number"><td><strong>ISIN</strong></td><td>International Securities Identification Number</td></tr>
       <tr data-k="IST" data-f="Indian Standard Time (UTC+5:30)"><td><strong>IST</strong></td><td>Indian Standard Time (UTC+5:30)</td></tr>
+      <tr data-k="InvIT" data-f="Infrastructure Investment Trust"><td><strong>InvIT</strong></td><td>Infrastructure Investment Trust</td></tr>
       <tr data-k="NCD" data-f="Non-Convertible Debenture (a company bond that cannot be converted into shares)"><td><strong>NCD</strong></td><td>Non-Convertible Debenture (a company bond that cannot be converted into shares)</td></tr>
+      <tr data-k="RBI" data-f="Reserve Bank of India"><td><strong>RBI</strong></td><td>Reserve Bank of India</td></tr>
       <tr data-k="TBD" data-f="To be decided or determined (as printed on the sheet)"><td><strong>TBD</strong></td><td>To be decided or determined (as printed on the sheet)</td></tr>
       <tr data-k="TDS" data-f="Tax Deducted at Source"><td><strong>TDS</strong></td><td>Tax Deducted at Source</td></tr>
       <tr data-k="YTM" data-f="Yield to Maturity (the annualised return if the bond is held to maturity)"><td><strong>YTM</strong></td><td>Yield to Maturity (the annualised return if the bond is held to maturity)</td></tr>
@@ -353,7 +468,7 @@ abbr.ab:hover,abbr.ab:focus-visible,abbr.ab.on{background:var(--bg3)}
 </main>
 
 <footer class="foot">
-  <p>Living decision page · Vipul Anand · started 8 Dec 2026 · last updated 8 Dec 2026 (<abbr class="ab" title="Indian Standard Time (UTC+5:30)" tabindex="0">IST</abbr>). Sections marked <span class="pill p-grok" title="Independent analysis written by Grok Bot, for comparison with other views">Grokcos</span> are independent analysis.</p>
+  <p>Living decision page · Vipul Anand · started 8 Dec 2026 · last updated 8 Dec 2026, Round 1 of 3 (<abbr class="ab" title="Indian Standard Time (UTC+5:30)" tabindex="0">IST</abbr>). Sections marked <span class="pill p-grok" title="Independent analysis written by Grok Bot, for comparison with other views">Grokcos</span> are independent analysis.</p>
   <p>Personal decision notes, not investment advice. Part of <a href="/" target="_blank" rel="noopener">mf.vipulanand.in</a>; see also the <a href="/decide/" target="_blank" rel="noopener">Coffee page</a>.</p>
 </footer>
 

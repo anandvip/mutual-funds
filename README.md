@@ -21,7 +21,7 @@ A 20-minute plain-words layer over the daily report: a recall question, what cha
 
 ## Decision page
 
-A living page on one personal decision: Karan's (advisor) option 2, a 43-month cumulative NCD to June 2030. The offer as written, the concern, a reading, the cost of investment, questions to the advisor and a dated conversation log. Status: open. Personal decision notes, not investment advice.
+A living page on one personal decision: Karan's (advisor) option 2, a 43-month cumulative NCD to June 2030. The offer as written, the concern, a reading, the cost of investment, questions to the advisor and a dated conversation log. Status: open, Round 1 of 3 (at least three rounds before any go-ahead). Personal decision notes, not investment advice.
 
 - [Decision: Karan's option 2, a 43-month cumulative NCD to June 2030](decide/ncd-2030/)
 
