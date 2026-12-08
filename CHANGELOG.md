@@ -2,6 +2,10 @@
 
 Notable changes to the published site at [mf.vipulanand.in](https://mf.vipulanand.in). Newest first. Dates are India Standard Time (Asia/Calcutta).
 
+## 8 Dec 2026
+
+- Added the [Coffee page](decide/), a 20-minute plain-words page over the [8 Dec 2026 edition](reports/daily/2026-12-08/): recall question, what changed, one idea, the three open decisions (ICICI Pru Mid Cap, Proposal D, Question A) and a card per fund. Shortlist ticks and notes stay in the reader's own browser.
+
 ## 5 Dec 2026
 
 - Gave daily editions from 19 Nov to 2 Dec the same full site menu as later editions: Daily reports, Latest, Daily cards, Method and Research (5f142d2).

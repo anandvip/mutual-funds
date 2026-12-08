@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Coffee page: fund decisions in 20 minutes · 8 Dec 2026</title>
+<meta name="description" content="A 20-minute plain-words layer over the daily fat-tail report. Research only, not investment advice.">
+<link rel="canonical" href="https://mf.vipulanand.in/decide/">
+<style>
+:root{--ink:#1d2330;--mute:#5d6678;--line:#e3e6ec;--bg:#f7f8fa;--star:#009E73;--keep:#0072B2;--watch:#E69F00;--drop:#D55E00;--hold:#CC79A7}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}
+main{max-width:900px;margin:auto;padding:16px}
+.site-header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;padding:4px 0 12px}
+.site-header a{color:inherit;text-decoration:none}
+.site-header .brand{font-weight:700}
+.site-header nav{display:flex;gap:14px;flex-wrap:wrap;font-size:.9rem}
+.site-header nav a{color:var(--mute)}
+.site-header nav a[aria-current="page"]{color:var(--ink);font-weight:600}
+.disclaimer{background:#fff6e8;border:1px solid #ecd9b5;border-radius:10px;padding:10px 14px;margin:0 0 14px;font-size:.95rem}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:0 0 14px}
+h1{font-size:1.35rem;line-height:1.3;margin:0 0 .3rem}
+h2{font-size:1.05rem;margin:0 0 .6rem}
+h3{font-size:.98rem;margin:.2rem 0 .4rem}
+.meta{color:var(--mute);font-size:.88rem;margin:0}
+.clock{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0 0}
+.clock a{display:block;background:#eef3f8;border-radius:8px;padding:8px;text-decoration:none;color:var(--ink);font-size:.85rem}
+.clock b{display:block;font-size:.8rem;color:var(--mute);font-weight:600}
+ul{margin:.2rem 0 .6rem;padding-left:1.2rem}
+li{margin:.25rem 0}
+table{border-collapse:collapse;width:100%;font-size:.88rem}
+th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--mute);font-weight:600}
+.tbl{overflow-x:auto}
+details{background:#f3f5f9;border-radius:8px;padding:8px 12px;margin:.5rem 0}
+summary{cursor:pointer;font-weight:600}
+.takeaway{border-left:4px solid var(--keep);padding:4px 12px;margin:.6rem 0;background:#f3f8fc}
+.decision{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:0 0 12px}
+.decision ol{padding-left:1.4rem}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;color:#fff;border-radius:999px;padding:1px 9px;margin-right:6px;vertical-align:1px}
+.t-star{background:var(--star)}.t-keep{background:var(--keep)}.t-watch{background:var(--watch)}.t-hold{background:var(--hold)}.t-drop{background:var(--drop)}
+.funds{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.fund{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:#fff}
+.fund h3{margin:0 0 .3rem}
+.fund p{margin:.25rem 0;font-size:.88rem}
+.fund .k{color:var(--mute);font-weight:600}
+.fund label{display:block;margin-top:.4rem;font-size:.85rem}
+.group{margin:1rem 0 .4rem;font-weight:700}
+textarea{width:100%;min-height:56px;font:inherit;font-size:.88rem;border:1px solid var(--line);border-radius:8px;padding:6px 8px;margin-top:4px}
+.private{font-size:.8rem;color:var(--mute)}
+.note{font-size:.85rem;color:var(--mute)}
+@media(max-width:560px){.clock{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<main>
+<header class="site-header">
+  <a class="brand" href="/">mutual-funds</a>
+  <nav>
+    <a href="/reports/">Daily reports</a>
+    <a href="/reports/latest/">Latest</a>
+    <a href="/cards/">Daily cards</a>
+    <a href="/decide/" aria-current="page">Coffee page</a>
+    <a href="/method/">Method</a>
+    <a href="/research/fund-manager-baseline/">Research</a>
+  </nav>
+</header>
+
+<div class="disclaimer">Research only, not investment advice. Past returns, not a forecast.</div>
+
+<section class="card">
+  <h1>Coffee page · Tue 8 Dec 2026</h1>
+  <p class="meta">A plain-words layer over the <a href="/reports/daily/2026-12-08/">8 Dec report</a> (08:00 edition; NAV 7 Dec, SBI Focused and DSP Value NAV 4 Dec). Every figure is copied from that report. The plain-words wording and the grouping are a reading of it, not part of the <a href="/method/rulebook/">rulebook</a>.</p>
+  <div class="clock">
+    <a href="#recall"><b>0–3 min</b>Recall</a>
+    <a href="#today"><b>3–8 min</b>What changed</a>
+    <a href="#idea"><b>8–13 min</b>One idea</a>
+    <a href="#decide"><b>13–20 min</b>Decide and shortlist</a>
+  </div>
+</section>
+
+<section class="card" id="recall">
+  <h2>1 · Recall first (before you read on)</h2>
+  <p>How many of the four fat-tail tests must a fund pass to stay on the watchlist past its 3-week check?</p>
+  <details><summary>Answer</summary>3 of 4. A fund below 3 of 4 at its 3-week date is dropped. That is why SBI PSU and ICICI Pru Mid Cap, both at 2 of 4, left the list today.</details>
+</section>
+
+<section class="card" id="today">
+  <h2>2 · What changed, in plain words</h2>
+  <ul>
+    <li><b>Two funds left the list:</b> SBI PSU and ICICI Pru Mid Cap, by the 3-week rule. Both pass only 2 of the 4 tests.</li>
+    <li><b>Nothing else moved:</b> no test result, rank or confidence level changed since 6 Dec.</li>
+    <li><b>Still safe:</b> all 15 funds pass the survival gate. The widest gap is SBI PSU, whose worst fall (−47.1%) is 8.7 points deeper than the Nifty's (−38.4%). The gate trips at 15.</li>
+    <li><b>Next checks:</b> 9 Dec for ABSL PSU Equity (4/4), Invesco India Infra (4/4) and SBI Healthcare (3/4); 10 Dec for ICICI Pru Focused (4/4). All four clear 3 of 4 today.</li>
+    <li><b>Handoff:</b> 15 Dec for the 8 surviving Day-1 funds, 16 Dec and 17 Dec for the later additions, 31 Dec for Invesco India Mid Cap. The report says no fund is ready yet. No fund is at High confidence.</li>
+  </ul>
+
+  <details><summary>The four tests and the gate, in plain words</summary>
+  <div class="tbl"><table>
+    <thead><tr><th>Test</th><th>Plain words</th><th>Today's real example</th></tr></thead>
+    <tbody>
+    <tr><td>1 · Skew</td><td>Its monthly returns lean toward big up-months more than its peers' do.</td><td>SBI Healthcare +0.45 vs the thematic median −0.25: clear pass.</td></tr>
+    <tr><td>2 · Tail ratio</td><td>Its best 10% of months, divided by its worst 10%, beats the Nifty's own ratio (1.280 today).</td><td>DSP Value 1.588 passes; ICICI Pru Mid Cap 1.262 fails.</td></tr>
+    <tr><td>3 · Capture</td><td>It catches more of the market's up-months than its down-months, against both the Nifty and its peers.</td><td>Bandhan Small Cap catches 1.18 of the Nifty's up-months and 0.53 of its down-months.</td></tr>
+    <tr><td>4 · Ulcer</td><td>Its dips are shallower and shorter than its peers'.</td><td>ICICI Pru Focused 6.9 vs the focused median 7.8: pass.</td></tr>
+    <tr><td>Survival gate</td><td>Never more than 15 points worse than the Nifty on worst fall or worst 12 months. Fail it and the fund goes, whatever its upside.</td><td>All 15 pass.</td></tr>
+    <tr><td>Confidence</td><td>High, Medium or Low. Under 5 years with the manager caps it at Medium. Never tested by a real fall caps it at Low. A red flag in "what moves it" steps it down one.</td><td>DSP Value: Low, never tested under its new manager.</td></tr>
+    </tbody>
+  </table></div>
+  </details>
+</section>
+
+<section class="card" id="idea">
+  <h2>3 · One idea today: a thin margin is not a pass</h2>
+  <p>The tail ratio line is the Nifty's own number, 1.280. To stop results flip-flopping on tiny moves, a fund keeps its previous result while it sits within 0.01 of the line. Two funds show what that does:</p>
+  <ul>
+    <li><b>BOI Mfg & Infra:</b> 1.282, just 0.003 above the line. Inside the 0.01 band, so it keeps its pass.</li>
+    <li><b>ICICI Pru Mid Cap:</b> 1.262, 0.017 below the line. Outside the band, so the fail stands, and that fail is one reason it left the list.</li>
+  </ul>
+  <p class="takeaway">The buffer only stops wobble. It never rescues a fund that is clearly below the line. When you see "on the line" next to a fund, treat its pass as fragile.</p>
+</section>
+
+<section class="card" id="decide">
+  <h2>4 · Your decisions</h2>
+  <p class="note">Three calls are waiting on you. Each card says what the call changes. Your notes are saved only in this browser on this device. Nothing is sent anywhere.</p>
+
+  <div class="decision">
+    <h3>ICICI Pru Mid Cap: accept the drop?</h3>
+    <ol type="a">
+      <li>Accept the drop (the report's verdict).</li>
+      <li>Keep watching it until 15 Dec for one more week of numbers.</li>
+      <li>Reopen it later only if a rule change is agreed.</li>
+    </ol>
+    <p><b>What it would take to come back:</b> 3 of 4 tests, so either a tail ratio above 1.290 against today's line (now 1.262) or an Ulcer below the mid-cap median of 8.6 (now 10.0). Its thin skew pass (+0.0034) could also flip to a fail, which would take it to 1 of 4.</p>
+    <label>My view<textarea data-key="d-icici-mid"></textarea></label>
+  </div>
+
+  <div class="decision">
+    <h3>Proposal D: does a multi-sector theme count as one sector?</h3>
+    <ol type="a">
+      <li>Yes, the current reading. ABSL PSU Equity, Invesco India Infra and Canara Robeco Infra each sit one step lower.</li>
+      <li>Only true single-sector funds, such as SBI Healthcare. ABSL PSU and Invesco Infra go back to Medium, and Canara Robeco Infra goes to High.</li>
+      <li>A theme counts only when it is also expensive (Proposal C). Today this has the same effect as (b).</li>
+    </ol>
+    <p><b>Why it matters for planning:</b> under (b) or (c), Canara Robeco Infra becomes the only fund at High confidence.</p>
+    <label>My view<textarea data-key="d-proposal-d"></textarea></label>
+  </div>
+
+  <div class="decision">
+    <h3>Question A: after a manager change, from when do we trust the record?</h3>
+    <ol type="a">
+      <li>From the current lead manager's start date. This is the current setting and the strictest option.</li>
+      <li>From the longest-serving manager still on the team. This is the research bot's own pick.</li>
+      <li>Restart the clock only if the new manager really changed the holdings.</li>
+    </ol>
+    <p><b>Why it matters:</b> it sets the "under 5 years caps at Medium" rule for most funds, and it blocks the clean rerun. One real example: BOI Small Cap has grown +26.8% a year over its whole history, but only +8.0% a year in 2.2 years under its current manager. Options are from the <a href="/research/fund-manager-baseline/">fund manager baseline note</a>. Which funds each option would move is not in the report.</p>
+    <label>My view<textarea data-key="d-question-a"></textarea></label>
+  </div>
+</section>
+
+<section class="card" id="funds">
+  <h2>5 · Fund cards: why it's here, what would break it</h2>
+  <p class="note">Tick "On my planning shortlist" for funds you want to plan around. The tick stays in this browser only.</p>
+  <div id="fundgrid"></div>
+</section>
+
+<section class="card" id="tomorrow">
+  <h2>Tomorrow's recall question</h2>
+  <p>BOI Mfg & Infra's tail ratio is 1.282 and ICICI Pru Mid Cap's is 1.262. The line is 1.280. Why does one keep its pass and the other fail?</p>
+  <details><summary>Answer (try first)</summary>BOI Mfg & Infra is within 0.01 of the line, so it keeps its earlier pass. ICICI Pru Mid Cap is 0.017 below, outside the buffer, so its fail stands.</details>
+</section>
+
+<p class="note">Research only, not investment advice. Figures from the 8 Dec 2026 report, 08:00 edition.</p>
+</main>
+
+<script>
+const F=[
+ ["Star (emerging)","t-star",[
+  ["BOI Small Cap","3/4 · Medium","Strong on protection in falls and on upside; worst 12 months −16.2% vs peers −29.9%.","Manager only 2.2 years (+8.0% a year under him vs +26.8% whole history). Fails the tail ratio by 0.021, so one more failed test drops it to 2/4.","Handoff 15 Dec"],
+  ["SBI Healthcare Opps","3/4 · Low","Highest skew on the list (+0.45 vs −0.25) and a 13.9-year manager.","One sector, with a dated US tariff step-up (Aug 2028). Already fails Ulcer (10.9 vs 10.5).","3-week check 9 Dec · handoff 16 Dec"]]],
+ ["Keep","t-keep",[
+  ["ABSL PSU Equity","4/4 · Low","Best pillar score; all four tests pass with room.","Its flag: one policy-driven theme (Proposal D decides how much that counts). Manager 4.2 years.","3-week check 9 Dec · handoff 16 Dec"],
+  ["Invesco India Infra","4/4 · Low","Good numbers on all four tests; better falls than peers (−36.2% vs −42.1%).","One capex theme with 56% small caps; manager only 1.8 years. Ulcer only 0.5 under the median (10.0 vs 10.5).","3-week check 9 Dec · handoff 16 Dec"],
+  ["BOI Mfg & Infra","3/4 · Medium","Broad portfolio, no red flag.","Two thin tests: skew +0.012 and tail ratio +0.003. Either flipping takes it to 2/4. Deep 2018–20 fall in its history (−43.5%).","Handoff 15 Dec"],
+  ["Canara Robeco Infra","3/4 · Medium","Pillars give High; manager 5.4 years, the only one past 5 years among the Keep funds.","Skew pass is thin (+0.014). Stepped down one for a single capex theme.","Handoff 15 Dec"],
+  ["Bandhan Small Cap","4/4 · Medium","4/4 with room on every test; shallowest falls among the small caps (−24.3%).","Very large for a small cap (₹35,204 Cr at 31 Oct), which can slow a small-cap fund.","Handoff 15 Dec"]]],
+ ["Watch","t-watch",[
+  ["Invesco India Mid Cap","3/4 · Medium","Strong falls vs peers and steady record (91% of rolling windows).","Fails the tail ratio by 0.025. Large for a mid cap (₹15,831 Cr).","3-week check 24 Dec · handoff 31 Dec"],
+  ["SBI Focused","3/4 · Medium","Proven manager since 2009.","Weak right tail: fails skew, and its tail ratio is only 0.010 above the line. NAV still 4 Dec (late).","Handoff 15 Dec"],
+  ["ICICI Pru Focused","4/4 · Medium","4/4; smallest Ulcer of the 15 apart from DSP Value (6.9).","Weak protection in falls (pillar A). Financials 42% of the fund.","3-week check 10 Dec · handoff 17 Dec"],
+  ["DSP Value","4/4 · Low","Best growth-to-fall ratio (0.88) and shallowest worst fall (−16.5%).","Never tested by a real fall under the new manager (since May 2026). NAV still 4 Dec (late).","Handoff 15 Dec"]]],
+ ["Governance hold","t-hold",[
+  ["Quant Large & Mid","3/4 · Low","Passes 3 of 4.","SEBI front-running matter still not settled. Deep history falls (−45.7%).","Handoff 15 Dec"],
+  ["Quant Infra","3/4 · Low","Passes 3 of 4.","Same SEBI matter; Adani group 28% of the fund (top 10, 30 Nov). Deepest infra falls (−46.0%).","Handoff 15 Dec"]]],
+ ["Dropped 8 Dec","t-drop",[
+  ["SBI PSU","2/4 · Low","Was here for skew and tail ratio.","2/4 on every run since 18 Nov; falls harder than peers and fails Ulcer.","Dropped 8 Dec"],
+  ["ICICI Pru Mid Cap","2/4 · Medium","Was here for skew and capture.","Tail ratio 0.017 below the line and Ulcer 10.0 vs 8.6. Your call above.","Dropped 8 Dec"]]]
+];
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const g=document.getElementById('fundgrid');let h='';
+for(const [grp,cls,funds] of F){
+  h+=`<div class="group"><span class="tag ${cls}">${esc(grp)}</span></div><div class="funds">`;
+  for(const [n,v,why,brk,clk] of funds){
+    const id='f-'+n.toLowerCase().replace(/[^a-z0-9]+/g,'-');
+    h+=`<div class="fund"><h3>${esc(n)}</h3><p class="k">${esc(v)} · ${esc(clk)}</p><p><b>Why here:</b> ${esc(why)}</p><p><b>What would break it:</b> ${esc(brk)}</p><label><input type="checkbox" data-key="${id}"> On my planning shortlist</label></div>`;
+  }
+  h+='</div>';
+}
+g.innerHTML=h;
+const P='mfcoffee:';
+document.querySelectorAll('[data-key]').forEach(el=>{
+  const k=P+el.dataset.key;let v=null;try{v=localStorage.getItem(k)}catch(e){}
+  if(el.type==='checkbox'){el.checked=v==='1';el.addEventListener('change',()=>{try{localStorage.setItem(k,el.checked?'1':'0')}catch(e){}})}
+  else{if(v)el.value=v;el.addEventListener('input',()=>{try{localStorage.setItem(k,el.value)}catch(e){}})}
+});
+</script>
+</body>
+</html>

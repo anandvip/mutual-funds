@@ -13,6 +13,12 @@ Published research editions, newest first in the [archive](reports/). Each editi
 - [Latest edition](reports/latest/)
 - [Archive](reports/)
 
+## Coffee page
+
+A 20-minute plain-words layer over the daily report: a recall question, what changed, one idea, the open decisions and a card per fund. Research only, not investment advice.
+
+- [Coffee page](decide/)
+
 ## Daily cards
 
 Short same-day study cards that sit beside the daily reports. Research only, not investment advice.
