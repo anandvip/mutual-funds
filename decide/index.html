@@ -49,6 +49,10 @@ summary{cursor:pointer;font-weight:600}
 textarea{width:100%;min-height:56px;font:inherit;font-size:.88rem;border:1px solid var(--line);border-radius:8px;padding:6px 8px;margin-top:4px}
 .private{font-size:.8rem;color:var(--mute)}
 .note{font-size:.85rem;color:var(--mute)}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin:.6rem 0}
+.btns button{font:inherit;font-size:.9rem;border:1px solid var(--keep);background:#fff;color:var(--keep);border-radius:8px;padding:7px 12px;cursor:pointer}
+.btns button:hover{background:#eef3f8}
+#exportmsg{font-size:.85rem;color:var(--star);min-height:1.2em}
 @media(max-width:560px){.clock{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
@@ -169,6 +173,14 @@ textarea{width:100%;min-height:56px;font:inherit;font-size:.88rem;border:1px sol
   <div id="fundgrid"></div>
 </section>
 
+<section class="card" id="export">
+  <h2>6 · Take your notes to another tool</h2>
+  <p>Packs your "My view" notes and shortlist ticks, with each fund's facts from this page, into plain text you can paste into any tool. It starts with a request to look for gaps in your thinking: steps you skipped, points that clash with the figures, and calls made on feeling rather than evidence.</p>
+  <div class="btns"><button type="button" id="copybtn">Copy for review</button><button type="button" id="dlbtn">Download as a file</button></div>
+  <p id="exportmsg" aria-live="polite"></p>
+  <p class="private">Nothing leaves this browser until you paste or share it yourself.</p>
+</section>
+
 <section class="card" id="tomorrow">
   <h2>Tomorrow's recall question</h2>
   <p>BOI Mfg & Infra's tail ratio is 1.282 and ICICI Pru Mid Cap's is 1.262. The line is 1.280. Why does one keep its pass and the other fail?</p>
@@ -217,6 +229,45 @@ document.querySelectorAll('[data-key]').forEach(el=>{
   const k=P+el.dataset.key;let v=null;try{v=localStorage.getItem(k)}catch(e){}
   if(el.type==='checkbox'){el.checked=v==='1';el.addEventListener('change',()=>{try{localStorage.setItem(k,el.checked?'1':'0')}catch(e){}})}
   else{if(v)el.value=v;el.addEventListener('input',()=>{try{localStorage.setItem(k,el.value)}catch(e){}})}
+});
+
+function buildExport(){
+  const get=k=>{try{return localStorage.getItem(P+k)||''}catch(e){return ''}};
+  const L=[];
+  L.push('Please check my thinking. Below are my notes on three open calls and my fund shortlist, with the facts each fund card showed me (from the 8 Dec 2026 fat-tail research report, NAV 7 Dec). Point out where my reasoning skips a step, contradicts the figures, or rests on feeling rather than evidence. Ask me one question at a time. Research only, not investment advice.');
+  L.push('');L.push('# Coffee page notes, 8 Dec 2026 edition');
+  L.push('Copied: '+new Date().toLocaleString());
+  L.push('');L.push('## My view on the open calls');
+  document.querySelectorAll('.decision').forEach(d=>{
+    const t=d.querySelector('h3').textContent.trim();
+    const opts=[...d.querySelectorAll('ol li')].map((li,i)=>'('+'abc'[i]+') '+li.textContent.trim());
+    const ta=d.querySelector('textarea');const v=ta?ta.value.trim():'';
+    L.push('');L.push('### '+t);opts.forEach(o=>L.push(o));
+    L.push('My view: '+(v||'(not written yet)'));
+  });
+  L.push('');L.push('## My planning shortlist');
+  let n=0;
+  for(const [grp,,funds] of F){for(const [nm,v,why,brk,clk] of funds){
+    const id='f-'+nm.toLowerCase().replace(/[^a-z0-9]+/g,'-');
+    if(get(id)!=='1')continue;n++;
+    L.push('');L.push('- '+nm+' ('+grp+', tests and confidence '+v+'; '+clk+')');
+    L.push('  Why here: '+why);L.push('  What would break it: '+brk);
+  }}
+  if(!n)L.push('(no funds ticked yet)');
+  return L.join('\n');
+}
+const msg=t=>{document.getElementById('exportmsg').textContent=t};
+document.getElementById('copybtn').addEventListener('click',async()=>{
+  const t=buildExport();
+  try{await navigator.clipboard.writeText(t);msg('Copied. Paste it into the tool you want.')}
+  catch(e){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();
+    try{document.execCommand('copy');msg('Copied. Paste it into the tool you want.')}catch(e2){msg('Could not copy here. Use Download instead.')}
+    a.remove()}
+});
+document.getElementById('dlbtn').addEventListener('click',()=>{
+  const b=new Blob([buildExport()],{type:'text/markdown'});const u=URL.createObjectURL(b);
+  const a=document.createElement('a');a.href=u;a.download='coffee-notes-2026-12-08.md';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(u),1000);msg('Downloaded coffee-notes-2026-12-08.md.');
 });
 </script>
 </body>
