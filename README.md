@@ -19,6 +19,12 @@ A 20-minute plain-words layer over the daily report: a recall question, what cha
 
 - [Coffee page](decide/)
 
+## Decision page
+
+A living page on one personal decision: Karan's (advisor) option 2, a 43-month cumulative NCD to June 2030. The offer as written, the concern, a reading, the cost of investment, questions to the advisor and a dated conversation log. Status: open. Personal decision notes, not investment advice.
+
+- [Decision: Karan's option 2, a 43-month cumulative NCD to June 2030](decide/ncd-2030/)
+
 ## Daily cards
 
 Short same-day study cards that sit beside the daily reports. Research only, not investment advice.

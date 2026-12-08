@@ -4,6 +4,8 @@ Notable changes to the published site at [mf.vipulanand.in](https://mf.vipulanan
 
 ## 8 Dec 2026
 
+- Added a living [decision page](decide/ncd-2030/) on Karan's (advisor) option 2, a 43-month cumulative NCD to June 2030 (status: open), with the offer as written, the concern, a reading, the cost of investment as an open question, questions to the advisor and an append-only conversation log. Linked from this README.
+
 - Added the [Coffee page](decide/), a 20-minute plain-words page over the [8 Dec 2026 edition](reports/daily/2026-12-08/): recall question, what changed, one idea, the three open decisions (ICICI Pru Mid Cap, Proposal D, Question A) and a card per fund. Shortlist ticks and notes stay in the reader's own browser.
 
 ## 5 Dec 2026
