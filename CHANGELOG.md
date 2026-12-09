@@ -2,6 +2,10 @@
 
 Notable changes to the published site at [mf.vipulanand.in](https://mf.vipulanand.in). Newest first. Dates are India Standard Time (Asia/Calcutta).
 
+## 9 Dec 2026
+
+- Updated the [decision page](decide/ncd-2030/) with the paper behind Karan's (advisor's) offer, a one-page marketing flyer for "EFCL NCD Sapphire Series V": a new section 9 describing it in my own words (the file itself is not published); a table of the paper against the sheet and Round 1 answers; a list of what a flyer leaves out against what the Key Information Document must show; checks of the "1x cover", parent guarantee and "tax efficient" claims; a note that no public record of Series V exists yet; evidence on exit from BSE trading in other EFCL bonds; Round 2 questions revised; new log entries, sources and glossary terms. Status stays open, Round 1 of 3.
+
 ## 8 Dec 2026
 
 - Added "Copy for review" and "Download as a file" to the [Coffee page](decide/): they pack the reader's own notes and shortlist ticks, with each fund's card facts, into plain text with a request to check the thinking for gaps. Nothing leaves the browser until the reader pastes or shares it.
