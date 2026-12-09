@@ -4,6 +4,8 @@ Notable changes to the published site at [mf.vipulanand.in](https://mf.vipulanan
 
 ## 9 Dec 2026
 
+- Revised the Round 2 questions on the [decision page](decide/ncd-2030/) (section 10; draft, not sent): new first question asking for the pre-tax and post-tax return year by year and the amount on an exit in year 1, 2 or 3; the fee question sharpened to ask who pays the advisor and how much; questions added on yields above 9.25% and on 1.1x versus 1x cover, both from unverified sources; and a "Conditions to proceed" aside listing the answers needed in writing. Status stays open, Round 1 of 3.
+
 - Updated the [decision page](decide/ncd-2030/) with the paper behind Karan's (advisor's) offer, a one-page marketing flyer for "EFCL NCD Sapphire Series V": a new section 9 describing it in my own words (the file itself is not published); a table of the paper against the sheet and Round 1 answers; a list of what a flyer leaves out against what the Key Information Document must show; checks of the "1x cover", parent guarantee and "tax efficient" claims; a note that no public record of Series V exists yet; evidence on exit from BSE trading in other EFCL bonds; Round 2 questions revised; new log entries, sources and glossary terms. Status stays open, Round 1 of 3.
 
 ## 8 Dec 2026
