@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Coffee page: fund decisions in 20 minutes · 8 Dec 2026</title>
+<title>Coffee page: fund decisions in 20 minutes · 10 Dec 2026</title>
 <meta name="description" content="A 20-minute plain-words layer over the daily fat-tail report. Research only, not investment advice.">
 <link rel="canonical" href="https://mf.vipulanand.in/decide/">
 <style>
@@ -52,6 +52,7 @@ textarea{width:100%;min-height:56px;font:inherit;font-size:.88rem;border:1px sol
 .btns{display:flex;gap:8px;flex-wrap:wrap;margin:.6rem 0}
 .btns button{font:inherit;font-size:.9rem;border:1px solid var(--keep);background:#fff;color:var(--keep);border-radius:8px;padding:7px 12px;cursor:pointer}
 .btns button:hover{background:#eef3f8}
+.settled{background:#eef6ee;border-left:3px solid #4a8a4a;padding:.5rem .75rem;border-radius:4px}
 #exportmsg{font-size:.85rem;color:var(--star);min-height:1.2em}
 @media(max-width:560px){.clock{grid-template-columns:repeat(2,1fr)}}
 </style>
@@ -73,8 +74,8 @@ textarea{width:100%;min-height:56px;font:inherit;font-size:.88rem;border:1px sol
 <div class="disclaimer">Research only, not investment advice. Past returns, not a forecast.</div>
 
 <section class="card">
-  <h1>Coffee page · Tue 8 Dec 2026</h1>
-  <p class="meta">A plain-words layer over the <a href="/reports/daily/2026-12-08/">8 Dec report</a> (08:00 edition; NAV 7 Dec, SBI Focused and DSP Value NAV 4 Dec). Every figure is copied from that report. The plain-words wording and the grouping are a reading of it, not part of the <a href="/method/rulebook/">rulebook</a>.</p>
+  <h1>Coffee page · Thu 10 Dec 2026</h1>
+  <p class="meta">A plain-words layer over the <a href="/reports/daily/2026-12-10/">10 Dec report</a> (08:00 edition; NAV 9 Dec, SBI Focused and DSP Value NAV 8 Dec). Every figure is copied from that report. The plain-words wording and the grouping are a reading of it, not part of the <a href="/method/rulebook/">rulebook</a>.</p>
   <div class="clock">
     <a href="#recall"><b>0–3 min</b>Recall</a>
     <a href="#today"><b>3–8 min</b>What changed</a>
@@ -90,18 +91,19 @@ textarea{width:100%;min-height:56px;font:inherit;font-size:.88rem;border:1px sol
 
 <section class="card" id="recall">
   <h2>1 · Recall first (before you read on)</h2>
-  <p>How many of the four fat-tail tests must a fund pass to stay on the watchlist past its 3-week check?</p>
-  <details><summary>Answer</summary>3 of 4. A fund below 3 of 4 at its 3-week date is dropped. That is why SBI PSU and ICICI Pru Mid Cap, both at 2 of 4, left the list today.</details>
+  <p>BOI Mfg &amp; Infra's tail ratio is 1.282 and ICICI Pru Mid Cap's is 1.262. The line is 1.280. Why does one keep its pass and the other fail?</p>
+  <details><summary>Answer</summary>BOI Mfg &amp; Infra is within 0.01 of the line, so it keeps its earlier pass. ICICI Pru Mid Cap is 0.017 below, outside the buffer, so its fail stands. Both figures are the same in the 10 Dec report.</details>
 </section>
 
 <section class="card" id="today">
-  <h2>2 · What changed, in plain words</h2>
+  <h2>2 · What changed since the 8 Dec page, in plain words</h2>
   <ul>
-    <li><b>Two funds left the list:</b> SBI PSU and ICICI Pru Mid Cap, by the 3-week rule. Both pass only 2 of the 4 tests.</li>
-    <li><b>Nothing else moved:</b> no test result, rank or confidence level changed since 6 Dec.</li>
-    <li><b>Still safe:</b> all 15 funds pass the survival gate. The widest gap is SBI PSU, whose worst fall (−47.1%) is 8.7 points deeper than the Nifty's (−38.4%). The gate trips at 15.</li>
-    <li><b>Next checks:</b> 9 Dec for ABSL PSU Equity (4/4), Invesco India Infra (4/4) and SBI Healthcare (3/4); 10 Dec for ICICI Pru Focused (4/4). All four clear 3 of 4 today.</li>
-    <li><b>Handoff:</b> 15 Dec for the 8 surviving Day-1 funds, 16 Dec and 17 Dec for the later additions, 31 Dec for Invesco India Mid Cap. The report says no fund is ready yet. No fund is at High confidence.</li>
+    <li><b>Four funds passed their 3-week check:</b> ABSL PSU Equity (4/4), Invesco India Infra (4/4) and SBI Healthcare (3/4) on 9 Dec, and ICICI Pru Focused (4/4) today. All four stay on the list.</li>
+    <li><b>Nothing else moved:</b> no test result, rank or confidence level changed on 9 or 10 Dec. The tail ratio line stays at 1.280.</li>
+    <li><b>Your call is on record:</b> the report logs your 8 Dec decision to drop ICICI Pru Mid Cap. With SBI PSU, it is not part of any handoff.</li>
+    <li><b>Still safe:</b> all 15 funds pass the survival gate. Among funds still on the list, the widest gap is Quant Infra, whose worst 12 months (−33.6%) were 8.2 points worse than the Nifty's (−25.4%). The gate trips at 15.</li>
+    <li><b>Handoff:</b> 15 Dec for the 8 remaining Day-1 funds, 16 Dec for the three 18 Nov additions, 17 Dec for ICICI Pru Focused, 31 Dec for Invesco India Mid Cap. No fund is at High confidence.</li>
+    <li><b>Next check:</b> Invesco India Mid Cap on 24 Dec (3/4 today).</li>
   </ul>
 
   <details><summary>The four tests and the gate, in plain words</summary>
@@ -120,29 +122,20 @@ textarea{width:100%;min-height:56px;font:inherit;font-size:.88rem;border:1px sol
 </section>
 
 <section class="card" id="idea">
-  <h2>3 · One idea today: a thin margin is not a pass</h2>
-  <p>The tail ratio line is the Nifty's own number, 1.280. To stop results flip-flopping on tiny moves, a fund keeps its previous result while it sits within 0.01 of the line. Two funds show what that does:</p>
+  <h2>3 · One idea today: passing is a sieve, not a buy</h2>
+  <p>The report's own rule says it plainly: a fund that passes 3 of 4 tests is worth studying, never a "buy". Today's check shows why:</p>
   <ul>
-    <li><b>BOI Mfg & Infra:</b> 1.282, just 0.003 above the line. Inside the 0.01 band, so it keeps its pass.</li>
-    <li><b>ICICI Pru Mid Cap:</b> 1.262, 0.017 below the line. Outside the band, so the fail stands, and that fail is one reason it left the list.</li>
+    <li><b>ICICI Pru Focused:</b> passed all 4 tests on all 15 runs since 19 Nov. Yet in its worst 12 months it lost 24.7%, more than its peers' 23.6%, so its protection in falls is rated Weak and its confidence stays Medium.</li>
+    <li><b>ABSL PSU Equity:</b> 4/4 with the best pillar score on the list, yet Low confidence: one policy-driven theme, and under 5 years with its manager.</li>
   </ul>
-  <p class="takeaway">The buffer only stops wobble. It never rescues a fund that is clearly below the line. When you see "on the line" next to a fund, treat its pass as fragile.</p>
+  <p class="takeaway">The pass count tells you a fund is worth a look. The confidence level and "what would break it" tell you how far to trust it.</p>
 </section>
 
 <section class="card" id="decide">
   <h2>4 · Your decisions</h2>
-  <p class="note">Three calls are waiting on you. Each card says what the call changes. Your notes are saved only in this browser on this device. Nothing is sent anywhere.</p>
+  <p class="note">Two calls are waiting on you. Each card says what the call changes. Your notes are saved only in this browser on this device. Nothing is sent anywhere.</p>
 
-  <div class="decision">
-    <h3>ICICI Pru Mid Cap: accept the drop?</h3>
-    <ol type="a">
-      <li>Accept the drop (the report's verdict).</li>
-      <li>Keep watching it until 15 Dec for one more week of numbers.</li>
-      <li>Reopen it later only if a rule change is agreed.</li>
-    </ol>
-    <p><b>What it would take to come back:</b> 3 of 4 tests, so either a tail ratio above 1.290 against today's line (now 1.262) or an Ulcer below the mid-cap median of 8.6 (now 10.0). Its thin skew pass (+0.0034) could also flip to a fail, which would take it to 1 of 4.</p>
-    <label>My view<textarea data-key="d-icici-mid"></textarea></label>
-  </div>
+  <p class="settled"><b>Decided 8 Dec:</b> ICICI Pru Mid Cap stays dropped, as the rule says (your call, logged in the report).</p>
 
   <div class="decision">
     <h3>Proposal D: does a multi-sector theme count as one sector?</h3>
@@ -183,35 +176,35 @@ textarea{width:100%;min-height:56px;font:inherit;font-size:.88rem;border:1px sol
 
 <section class="card" id="tomorrow">
   <h2>Tomorrow's recall question</h2>
-  <p>BOI Mfg & Infra's tail ratio is 1.282 and ICICI Pru Mid Cap's is 1.262. The line is 1.280. Why does one keep its pass and the other fail?</p>
-  <details><summary>Answer (try first)</summary>BOI Mfg & Infra is within 0.01 of the line, so it keeps its earlier pass. ICICI Pru Mid Cap is 0.017 below, outside the buffer, so its fail stands.</details>
+  <p>ICICI Pru Focused passes all four tests. Name one thing that keeps it from being a "buy" on its numbers alone.</p>
+  <details><summary>Answer (try first)</summary>Its protection in falls is Weak: its worst 12 months (−24.7%) were worse than its peers' (−23.6%). Its confidence is Medium, not High. And passing is a sieve, never a buy.</details>
 </section>
 
-<p class="note">Research only, not investment advice. Figures from the 8 Dec 2026 report, 08:00 edition.</p>
+<p class="note">Research only, not investment advice. Figures from the 10 Dec 2026 report, 08:00 edition.</p>
 </main>
 
 <script>
 const F=[
  ["Star (emerging)","t-star",[
   ["BOI Small Cap","3/4 · Medium","Strong on protection in falls and on upside; worst 12 months −16.2% vs peers −29.9%.","Manager only 2.2 years (+8.0% a year under him vs +26.8% whole history). Fails the tail ratio by 0.021, so one more failed test drops it to 2/4.","Handoff 15 Dec"],
-  ["SBI Healthcare Opps","3/4 · Low","Highest skew on the list (+0.45 vs −0.25) and a 13.9-year manager.","One sector, with a dated US tariff step-up (Aug 2028). Already fails Ulcer (10.9 vs 10.5).","3-week check 9 Dec · handoff 16 Dec"]]],
+  ["SBI Healthcare Opps","3/4 · Low","Highest skew on the list (+0.45 vs −0.25) and a 13.9-year manager.","One sector, with a dated US tariff step-up (Aug 2028). Already fails Ulcer (10.9 vs 10.5).","Passed 3-week check 9 Dec · handoff 16 Dec"]]],
  ["Keep","t-keep",[
-  ["ABSL PSU Equity","4/4 · Low","Best pillar score; all four tests pass with room.","Its flag: one policy-driven theme (Proposal D decides how much that counts). Manager 4.2 years.","3-week check 9 Dec · handoff 16 Dec"],
-  ["Invesco India Infra","4/4 · Low","Good numbers on all four tests; better falls than peers (−36.2% vs −42.1%).","One capex theme with 56% small caps; manager only 1.8 years. Ulcer only 0.5 under the median (10.0 vs 10.5).","3-week check 9 Dec · handoff 16 Dec"],
+  ["ABSL PSU Equity","4/4 · Low","Best pillar score; all four tests pass with room.","Its flag: one policy-driven theme (Proposal D decides how much that counts). Manager 4.2 years.","Passed 3-week check 9 Dec · handoff 16 Dec"],
+  ["Invesco India Infra","4/4 · Low","Good numbers on all four tests; better falls than peers (−36.2% vs −42.1%).","One capex theme with 56% small caps; manager only 1.8 years. Ulcer only 0.5 under the median (10.0 vs 10.5).","Passed 3-week check 9 Dec · handoff 16 Dec"],
   ["BOI Mfg & Infra","3/4 · Medium","Broad portfolio, no red flag.","Two thin tests: skew +0.012 and tail ratio +0.003. Either flipping takes it to 2/4. Deep 2018–20 fall in its history (−43.5%).","Handoff 15 Dec"],
-  ["Canara Robeco Infra","3/4 · Medium","Pillars give High; manager 5.4 years, the only one past 5 years among the Keep funds.","Skew pass is thin (+0.014). Stepped down one for a single capex theme.","Handoff 15 Dec"],
+  ["Canara Robeco Infra","3/4 · Medium","Pillars give High; manager 5.5 years, the only one past 5 years among the Keep funds.","Skew pass is thin (+0.014). Stepped down one for a single capex theme.","Handoff 15 Dec"],
   ["Bandhan Small Cap","4/4 · Medium","4/4 with room on every test; shallowest falls among the small caps (−24.3%).","Very large for a small cap (₹35,204 Cr at 31 Oct), which can slow a small-cap fund.","Handoff 15 Dec"]]],
  ["Watch","t-watch",[
   ["Invesco India Mid Cap","3/4 · Medium","Strong falls vs peers and steady record (91% of rolling windows).","Fails the tail ratio by 0.025. Large for a mid cap (₹15,831 Cr).","3-week check 24 Dec · handoff 31 Dec"],
-  ["SBI Focused","3/4 · Medium","Proven manager since 2009.","Weak right tail: fails skew, and its tail ratio is only 0.010 above the line. NAV still 4 Dec (late).","Handoff 15 Dec"],
-  ["ICICI Pru Focused","4/4 · Medium","4/4; smallest Ulcer of the 15 apart from DSP Value (6.9).","Weak protection in falls (pillar A). Financials 42% of the fund.","3-week check 10 Dec · handoff 17 Dec"],
-  ["DSP Value","4/4 · Low","Best growth-to-fall ratio (0.88) and shallowest worst fall (−16.5%).","Never tested by a real fall under the new manager (since May 2026). NAV still 4 Dec (late).","Handoff 15 Dec"]]],
+  ["SBI Focused","3/4 · Medium","Proven manager since 2009.","Weak right tail: fails skew, and its tail ratio is only 0.010 above the line. NAV 8 Dec (late).","Handoff 15 Dec"],
+  ["ICICI Pru Focused","4/4 · Medium","4/4 on every run since 19 Nov; smallest Ulcer of the 15 apart from DSP Value (6.9).","Weak protection in falls (pillar A). Financials 42% of the fund.","Passed 3-week check 10 Dec · handoff 17 Dec"],
+  ["DSP Value","4/4 · Low","Best growth-to-fall ratio (0.87) and shallowest worst fall (−16.5%).","Never tested by a real fall under the new manager (since May 2026). NAV 8 Dec (late).","Handoff 15 Dec"]]],
  ["Governance hold","t-hold",[
   ["Quant Large & Mid","3/4 · Low","Passes 3 of 4.","SEBI front-running matter still not settled. Deep history falls (−45.7%).","Handoff 15 Dec"],
   ["Quant Infra","3/4 · Low","Passes 3 of 4.","Same SEBI matter; Adani group 28% of the fund (top 10, 30 Nov). Deepest infra falls (−46.0%).","Handoff 15 Dec"]]],
  ["Dropped 8 Dec","t-drop",[
   ["SBI PSU","2/4 · Low","Was here for skew and tail ratio.","2/4 on every run since 18 Nov; falls harder than peers and fails Ulcer.","Dropped 8 Dec"],
-  ["ICICI Pru Mid Cap","2/4 · Medium","Was here for skew and capture.","Tail ratio 0.017 below the line and Ulcer 10.0 vs 8.6. Your call above.","Dropped 8 Dec"]]]
+  ["ICICI Pru Mid Cap","2/4 · Medium","Was here for skew and capture.","Tail ratio 0.017 below the line and Ulcer 10.0 vs 8.6. You confirmed the drop on 8 Dec.","Dropped 8 Dec"]]]
 ];
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const g=document.getElementById('fundgrid');let h='';
@@ -234,8 +227,8 @@ document.querySelectorAll('[data-key]').forEach(el=>{
 function buildExport(){
   const get=k=>{try{return localStorage.getItem(P+k)||''}catch(e){return ''}};
   const L=[];
-  L.push('Please check my thinking. Below are my notes on three open calls and my fund shortlist, with the facts each fund card showed me (from the 8 Dec 2026 fat-tail research report, NAV 7 Dec). Point out where my reasoning skips a step, contradicts the figures, or rests on feeling rather than evidence. Ask me one question at a time. Research only, not investment advice.');
-  L.push('');L.push('# Coffee page notes, 8 Dec 2026 edition');
+  L.push('Please check my thinking. Below are my notes on the open calls and my fund shortlist, with the facts each fund card showed me (from the 10 Dec 2026 fat-tail research report, NAV 9 Dec). Point out where my reasoning skips a step, contradicts the figures, or rests on feeling rather than evidence. Ask me one question at a time. Research only, not investment advice.');
+  L.push('');L.push('# Coffee page notes, 10 Dec 2026 edition');
   L.push('Copied: '+new Date().toLocaleString());
   L.push('');L.push('## My view on the open calls');
   document.querySelectorAll('.decision').forEach(d=>{
@@ -266,8 +259,8 @@ document.getElementById('copybtn').addEventListener('click',async()=>{
 });
 document.getElementById('dlbtn').addEventListener('click',()=>{
   const b=new Blob([buildExport()],{type:'text/markdown'});const u=URL.createObjectURL(b);
-  const a=document.createElement('a');a.href=u;a.download='coffee-notes-2026-12-08.md';document.body.appendChild(a);a.click();a.remove();
-  setTimeout(()=>URL.revokeObjectURL(u),1000);msg('Downloaded coffee-notes-2026-12-08.md.');
+  const a=document.createElement('a');a.href=u;a.download='coffee-notes-2026-12-10.md';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(u),1000);msg('Downloaded coffee-notes-2026-12-10.md.');
 });
 </script>
 </body>

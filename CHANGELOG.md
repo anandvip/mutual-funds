@@ -2,6 +2,10 @@
 
 Notable changes to the published site at [mf.vipulanand.in](https://mf.vipulanand.in). Newest first. Dates are India Standard Time (Asia/Calcutta).
 
+## 10 Dec 2026
+
+- Updated the [Coffee page](decide/) to the 10 Dec report (08:00 edition): the ICICI Pru Mid Cap call shown as decided on 8 Dec (drop stands), the four 3-week checks of 9 and 10 Dec marked passed, a new "What changed" list and "One idea" (passing is a sieve, not a buy), yesterday's recall question moved to the top, and fund-card figures refreshed (Canara Robeco Infra manager 5.5 years, DSP Value growth-to-fall 0.87, late NAV dates). Saved ticks and notes carry over.
+
 ## 9 Dec 2026
 
 - Revised the Round 2 questions on the [decision page](decide/ncd-2030/) (section 10; draft, not sent): new first question asking for the pre-tax and post-tax return year by year and the amount on an exit in year 1, 2 or 3; the fee question sharpened to ask who pays the advisor and how much; questions added on yields above 9.25% and on 1.1x versus 1x cover, both from unverified sources; and a "Conditions to proceed" aside listing the answers needed in writing. Status stays open, Round 1 of 3.
