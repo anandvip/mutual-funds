@@ -2,6 +2,10 @@
 
 Notable changes to the published site at [mf.vipulanand.in](https://mf.vipulanand.in). Newest first. Dates are India Standard Time (Asia/Calcutta).
 
+## 11 Dec 2026
+
+- Rewrote the Round 2 questions on the [decision page](decide/ncd-2030/) (section 10; draft, not sent) in short, plain questions after the Key Information Document (EFCL/KID/12/26-27) for INE836K07353 was obtained from BSE: the five most important first (which bond and at what price; who receives the ₹1,75,788 difference between the quote and the ₹96,814 issue price; any share of the up to ₹4.29 crore selling commission or a trail; the signed parent guarantee deed and its ₹200 crore limit; written sell-back prices for years 1, 2 and 3), then nine further questions, each with a small source note citing the KID page. Added a dated aside on the KID's key facts, a log entry and two sources. Status stays open.
+
 ## 10 Dec 2026
 
 - Updated the [Coffee page](decide/) to the 10 Dec report (08:00 edition): the ICICI Pru Mid Cap call shown as decided on 8 Dec (drop stands), the four 3-week checks of 9 and 10 Dec marked passed, a new "What changed" list and "One idea" (passing is a sieve, not a buy), yesterday's recall question moved to the top, and fund-card figures refreshed (Canara Robeco Infra manager 5.5 years, DSP Value growth-to-fall 0.87, late NAV dates). Saved ticks and notes carry over.
