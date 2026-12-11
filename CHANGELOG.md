@@ -4,6 +4,8 @@ Notable changes to the published site at [mf.vipulanand.in](https://mf.vipulanan
 
 ## 11 Dec 2026
 
+- Added a "Pros and cons at a glance" section (section 11) to the [decision page](decide/ncd-2030/), at my request: 8 pros and 12 cons for the ₹58 lakh bond, each with a small source note (KID page, BSE or other public record), unverified items marked, and a one-line neutral reading. The conversation log and sources moved to sections 12 and 13, and the table of contents was updated. A log entry was added.
+
 - Rewrote the Round 2 questions on the [decision page](decide/ncd-2030/) (section 10; draft, not sent) in short, plain questions after the Key Information Document (EFCL/KID/12/26-27) for INE836K07353 was obtained from BSE: the five most important first (which bond and at what price; who receives the ₹1,75,788 difference between the quote and the ₹96,814 issue price; any share of the up to ₹4.29 crore selling commission or a trail; the signed parent guarantee deed and its ₹200 crore limit; written sell-back prices for years 1, 2 and 3), then nine further questions, each with a small source note citing the KID page. Added a dated aside on the KID's key facts, a log entry and two sources. Status stays open.
 
 ## 10 Dec 2026
