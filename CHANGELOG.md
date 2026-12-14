@@ -2,6 +2,10 @@
 
 Notable changes to the published site at [mf.vipulanand.in](https://mf.vipulanand.in). Newest first. Dates are India Standard Time (Asia/Calcutta).
 
+## 14 Dec 2026
+
+- Closed the [decision page](decide/ncd-2030/), recorded from Karan's (advisor's) WhatsApp reply of 11 Dec 2026 that no quantity is left for this bond. The status now reads Closed in the page header, the decision box (a Closed state added), the title, the descriptions and the footer. Added log entries for his reply of 11 Dec 2026, 4:26 PM IST, on the ₹1,75,788 price difference (issue-price yield 10.25% at the first launch; current yield 9.25%; our check: about ₹99,845 to ₹1,36,939.18 on 28 Jun 2030 is roughly 9.3% a year) and his 4:27 PM IST message that the bond is exhausted, plus a log entry for the close.
+
 ## 11 Dec 2026
 
 - Added a "Pros and cons at a glance" section (section 11) to the [decision page](decide/ncd-2030/), at my request: 8 pros and 12 cons for the ₹58 lakh bond, each with a small source note (KID page, BSE or other public record), unverified items marked, and a one-line neutral reading. The conversation log and sources moved to sections 12 and 13, and the table of contents was updated. A log entry was added.
