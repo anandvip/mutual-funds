@@ -47,6 +47,7 @@ The selection rulebook, the current watchlist, and driver-map notes. Research on
 Published baseline notes. Research only, not investment advice.
 
 - [Fund manager role and BOI Small Cap: baseline research](research/fund-manager-baseline/)
+- [Cover document: Rare Big Years, No Knock-out (30-day study, 17 Nov – 16 Dec 2026)](research/cover/)
 
 ## Status
 
