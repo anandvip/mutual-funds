@@ -25,6 +25,12 @@ A living page on one personal decision: Karan's (advisor) option 2, a 43-month c
 
 - [Decision: Karan's option 2, a 43-month cumulative NCD to June 2030](decide/ncd-2030/)
 
+## Choice map
+
+A personal reference note on epistemic closure, expressed as a choice map with the formal principle and its pressure points. Not a research rule.
+
+- [Epistemic closure choice map](decide/epistemic-closure/)
+
 ## Daily cards
 
 Short same-day study cards that sit beside the daily reports. Research only, not investment advice.
