@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edelweiss NCD (Dec 14–23, 2026): Independent Credit &amp; Post-Tax Study</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght,ROND,wdth@1..1000,0..100,25..151&family=Google+Sans+Code:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+<style>
+:root {
+  color-scheme: light dark;
+  --ff-sans: "Google Sans Flex", "Google Sans", -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+  --ff-mono: "Google Sans Code", "Google Sans Mono", ui-monospace, SFMono-Regular, monospace;
+  --sp-xs: 4px; --sp-s: 8px; --sp-m: 12px; --sp-l: 16px; --sp-xl: 20px; --sp-2xl: 24px;
+  --r-sm: 12px; --r-sub: 16px; --r-well: 20px; --r-l: 24px; --r-card: 40px; --r-pill: 9999px;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+  --surface: #faf9f9;
+  --surface-bright: #ffffff;
+  --surface-dim: #f2f0f0;
+  --surface-high: #e6e6e6;
+  --on-surface: #000000;
+  --on-surface-variant: rgba(0, 0, 0, 0.55);
+  --on-surface-low: rgba(0, 0, 0, 0.08);
+  --stroke: rgba(0, 0, 0, 0.12);
+  --accent: #3186ff;     --accent-bg: #f0f5fa;
+  --positive: #008052;   --positive-bg: #eef6f0;
+  --warning: #7a5200;    --warning-bg: #f8f5ec;
+  --error: #c52824;      --error-bg: #faf1f1;
+  --data-1: #000000; --data-2: #6a64fd; --data-3: #3186ff; --data-4: #00bba4; --data-5: #9ce337;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  color-scheme: dark; --surface: #0f0f0f; --surface-bright: #1f1f1f; --surface-dim: #171717; --surface-high: #2a2a2a;
+  --on-surface: #e6e6e6; --on-surface-variant: rgba(255,255,255,0.58); --on-surface-low: rgba(255,255,255,0.12); --stroke: rgba(255,255,255,0.14);
+  --accent: #9dd2ff; --accent-bg: #18202c; --positive: #0ebc5f; --positive-bg: #15241c; --warning: #d9b566; --warning-bg: #221f18; --error: #ff6b66; --error-bg: #29191a;
+  --data-1: #e0e0e0; --data-2: #8b87ff; --data-3: #5ea1ff; --data-4: #2dd4bf; --data-5: #b2f058;
+} }
+[data-theme="dark"] {
+  color-scheme: dark; --surface: #0f0f0f; --surface-bright: #1f1f1f; --surface-dim: #171717; --surface-high: #2a2a2a;
+  --on-surface: #e6e6e6; --on-surface-variant: rgba(255,255,255,0.58); --on-surface-low: rgba(255,255,255,0.12); --stroke: rgba(255,255,255,0.14);
+  --accent: #9dd2ff; --accent-bg: #18202c; --positive: #0ebc5f; --positive-bg: #15241c; --warning: #d9b566; --warning-bg: #221f18; --error: #ff6b66; --error-bg: #29191a;
+  --data-1: #e0e0e0; --data-2: #8b87ff; --data-3: #5ea1ff; --data-4: #2dd4bf; --data-5: #b2f058;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { max-width: 100%; overflow-x: clip; }
+figure { margin: 0; }
+body {
+  margin: 0; background: var(--surface); color: var(--on-surface);
+  font: 400 17px/24px var(--ff-sans); -webkit-font-smoothing: antialiased;
+}
+main.lumi-root {
+  --page-px: 16px;
+  width: 100%; max-width: 680px; margin-inline: auto; padding: 64px var(--page-px) 48px;
+  display: flex; flex-direction: column; align-items: stretch; gap: var(--sp-2xl);
+  container-type: inline-size; container-name: lumi;
+}
+@media (min-width: 560px) {
+  main.lumi-root { --page-px: 24px; padding: 72px var(--page-px) 56px; }
+}
+main.lumi-root > section { width: 100%; }
+main.lumi-root > :not(.pan-container), .lumi-card > *, .item > * { min-width: 0; max-width: 100%; }
+h1 { font-size: 28px; line-height: 36px; font-weight: 350; font-variation-settings: "wght" 350, "ROND" 20; margin: 0 0 8px; text-wrap: balance; }
+.intro { font-size: 16px; line-height: 23px; color: var(--on-surface-variant); margin: 0; }
+h2 { font-size: 22px; line-height: 28px; font-weight: 380; font-variation-settings: "wght" 380, "ROND" 20; margin: 0 0 12px; text-wrap: balance; }
+h3 { font-size: 17px; line-height: 24px; font-weight: 470; margin: 0 0 4px; }
+p, ul, ol { margin: 0 0 12px; }
+p:last-child, ul:last-child, ol:last-child { margin-bottom: 0; }
+li { margin: 0 0 6px; }
+strong, b, .emph { font-weight: 540; font-variation-settings: "wght" 540; }
+.tnum { font-variant-numeric: tabular-nums; }
+a {
+  color: inherit;
+  text-decoration-line: underline;
+  text-decoration-style: dotted;
+  text-decoration-color: currentColor;
+  text-decoration-thickness: 0.08em;
+  text-decoration-skip-ink: none;
+  text-underline-offset: 0.23em;
+}
+summary:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.lumi-card {
+  width: 100%; margin: 0;
+  background: var(--surface-bright); border-radius: var(--r-card); padding: var(--sp-2xl);
+  display: flex; flex-direction: column; gap: var(--sp-xl);
+}
+@container lumi (max-width: 420px) {
+  .lumi-card { border-radius: 28px; padding: 20px 16px; gap: 16px; }
+}
+.callout {
+  width: 100%; margin: 0;
+  background: var(--surface-dim); border-radius: var(--r-well); padding: 14px 16px;
+  font-size: 14px; line-height: 20px; display: flex; flex-direction: column; gap: 4px;
+}
+.callout--warn { background: var(--warning-bg); }
+.callout--warn .callout-title { color: var(--warning); }
+.callout--info { background: var(--accent-bg); }
+.callout--info .callout-title { color: var(--on-surface); }
+.callout-title { font-size: 14px; line-height: 20px; font-weight: 540; }
+.facts { width: 100%; margin: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+@container lumi (max-width: 520px) {
+  .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.fact { background: var(--surface-bright); border-radius: var(--r-l); padding: 14px 16px; min-width: 0; overflow-wrap: anywhere; }
+.fact b { display: block; font-size: 22px; line-height: 28px; font-weight: 340; font-variation-settings: "wght" 340, "ROND" 100; font-variant-numeric: tabular-nums; }
+.fact span { font-size: 13px; line-height: 17px; color: var(--on-surface-variant); }
+@container lumi (max-width: 420px) {
+  .fact { border-radius: 18px; padding: 12px 14px; }
+  .fact b { font-size: 19px; line-height: 24px; }
+}
+.dual { width: 100%; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+@container lumi (max-width: 420px) { .dual { grid-template-columns: 1fr; } }
+.dual > div { background: var(--surface-bright); border-radius: var(--r-l); padding: 16px 18px; min-width: 0; overflow-wrap: anywhere; }
+.dual > div > .tag:first-child { margin-inline-start: -10px; margin-bottom: 8px; }
+.tag {
+  display: inline-flex; align-items: center; gap: 4px; width: fit-content;
+  font-size: 13px; line-height: 17px; font-weight: 540;
+  padding: 2px 10px; border-radius: var(--r-pill); background: var(--surface-dim); color: var(--on-surface);
+}
+.tag--pos { background: var(--positive-bg); color: var(--positive); }
+.tag--warn { background: var(--warning-bg); color: var(--warning); }
+.meta { font-size: 13px; line-height: 18px; color: var(--on-surface-variant); margin: 0; }
+.pan-container {
+  overflow-x: auto; -webkit-overflow-scrolling: touch;
+  margin-inline-start: 0; margin-inline-end: calc(-1 * var(--page-px));
+  width: calc(100% + var(--page-px)); max-width: calc(100% + var(--page-px));
+}
+table { border-collapse: collapse; width: 100%; font-size: 14px; line-height: 20px; }
+th, td { text-align: left; padding: 10px 12px; vertical-align: top; }
+th:first-child, td:first-child { padding-inline-start: 0; }
+th:last-child, td:last-child { padding-inline-end: var(--page-px); }
+th { font-size: 13px; font-weight: 540; color: var(--on-surface-variant); border-bottom: 1px solid var(--stroke); }
+td { border-top: 1px solid var(--on-surface-low); }
+tbody tr:first-child td { border-top: 0; }
+td:first-child { font-weight: 540; }
+td.num { white-space: nowrap; font-variant-numeric: tabular-nums; }
+@container lumi (max-width: 460px) {
+  th:first-child, td:first-child { position: sticky; inset-inline-start: 0; background: var(--surface); }
+}
+.bars { display: flex; flex-direction: column; gap: 12px; }
+.bar-item { display: flex; flex-direction: column; gap: 5px; }
+.bar-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-size: 13px; line-height: 18px; }
+.bar-fill { height: 8px; border-radius: var(--r-pill); background: var(--data-1); }
+.bar-fill--accent { background: var(--data-3); }
+.bar-fill--pos { background: var(--positive); }
+.dense-row { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 10px 0; font-size: 15px; line-height: 21px; }
+.dense-row + .dense-row { border-top: 1px solid var(--on-surface-low); }
+.dense-row .k { font-weight: 540; flex: 0 0 auto; }
+.dense-row .v { text-align: right; color: var(--on-surface-variant); font-size: 14px; }
+.check { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; }
+.check li { display: flex; align-items: flex-start; gap: 10px; padding: 10px 0; margin: 0; }
+.check li + li { border-top: 1px solid var(--on-surface-low); }
+.check-box {
+  width: 20px; height: 20px; margin-top: 2px; border-radius: 50%; flex-shrink: 0;
+  border: 1.5px solid var(--stroke);
+}
+.check-main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.check-title { font-size: 15px; line-height: 20px; font-weight: 540; }
+.check-sub { font-size: 13px; line-height: 18px; color: var(--on-surface-variant); }
+details.lumi-fold { border-top: 1px solid var(--on-surface-low); }
+details.lumi-fold:first-child { border-top: 0; }
+details.lumi-fold > summary {
+  list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between;
+  gap: 8px; min-height: 44px; padding: 8px 0; font-size: 15px; font-weight: 540;
+}
+details.lumi-fold > summary::-webkit-details-marker { display: none; }
+details.lumi-fold .chev { color: var(--on-surface-variant); font-size: 13px; flex-shrink: 0; }
+details.lumi-fold[open] > summary .chev { transform: rotate(180deg); }
+.sources { padding-left: 20px; font-size: 13px; line-height: 19px; color: var(--on-surface-variant); }
+.sources li { margin-bottom: 4px; }
+.note-body { font-size: 15px; line-height: 22px; }
+</style>
+</head>
+<body>
+<main class="lumi-root">
+
+  <header>
+    <h1>Edelweiss NCD (Dec 14–23, 2026): Credit &amp; Post-Tax Study</h1>
+    <p class="intro">Static public-source review of Edelweiss Financial Services Limited’s ₹300 crore secured NCD issue (Prospectus dated Dec 9, 2026), compiled as of Dec 20, 2026. Educational research only—no personal holdings or investment advice.</p>
+  </header>
+
+  <section class="facts" aria-label="Headline issue parameters">
+    <div class="fact">
+      <b>₹300 Cr</b>
+      <span>₹150 Cr base + ₹150 Cr green shoe</span>
+    </div>
+    <div class="fact">
+      <b>9.84–10.25%</b>
+      <span>Effective yield p.a. (5–10 yrs)</span>
+    </div>
+    <div class="fact">
+      <b>A+ / AA-</b>
+      <span>Crisil A+ · IVR AA- (Stable)</span>
+    </div>
+    <div class="fact">
+      <b>Dec 23, 2026</b>
+      <span>Closes 3:00 PM IST (BSE)</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Issue terms across Series I–VII</h2>
+    <p class="note-body">All seven series are <strong>senior, secured, redeemable, listed, demat-only</strong> NCDs of ₹1,000 face value (<a href="https://assets.indiabonds.com/8d7f1936-de1f-4de5-859d-0be23d1e4588.pdf" target="_blank" rel="noopener noreferrer">Prospectus Note</a>). Minimum application is <strong>₹10,000 (10 NCDs)</strong>, then ₹1,000 multiples. There is no put or call option; Series II is the default if no series is selected.</p>
+    <div class="pan-container">
+      <table>
+        <thead>
+          <tr>
+            <th>Series</th>
+            <th>Tenor / Freq.</th>
+            <th>Coupon p.a.</th>
+            <th>Eff. yield p.a.</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Series I</td>
+            <td>60m · Monthly</td>
+            <td class="num">9.44%</td>
+            <td class="num">9.86%</td>
+          </tr>
+          <tr>
+            <td>Series II*</td>
+            <td>60m · Annual</td>
+            <td class="num">9.85%</td>
+            <td class="num">9.84%</td>
+          </tr>
+          <tr>
+            <td>Series III</td>
+            <td>60m · Cumulative</td>
+            <td class="num">NA (₹1,600)</td>
+            <td class="num">9.85%</td>
+          </tr>
+          <tr>
+            <td>Series IV</td>
+            <td>84m · Monthly</td>
+            <td class="num">9.58%</td>
+            <td class="num">10.00%</td>
+          </tr>
+          <tr>
+            <td>Series V</td>
+            <td>84m · Annual</td>
+            <td class="num">10.00%</td>
+            <td class="num">9.99%</td>
+          </tr>
+          <tr>
+            <td>Series VI</td>
+            <td>120m · Monthly</td>
+            <td class="num">9.81%</td>
+            <td class="num">10.25%</td>
+          </tr>
+          <tr>
+            <td>Series VII</td>
+            <td>120m · Annual</td>
+            <td class="num">10.25%</td>
+            <td class="num">10.24%</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="meta">Source: <a href="https://assets.indiabonds.com/8d7f1936-de1f-4de5-859d-0be23d1e4588.pdf" target="_blank" rel="noopener noreferrer">IndiaBonds NCD Note on Prospectus dated Dec 9, 2026</a> &amp; <a href="https://www.bseindia.com/downloads/ipo/prospectus_111220261931.pdf" target="_blank" rel="noopener noreferrer">BSE Prospectus</a>. *Default series. Series III matures at ₹1,600/NCD; all others at ₹1,000/NCD.</p>
+    <div class="lumi-card" style="margin-top: 12px;">
+      <details class="lumi-fold" open>
+        <summary>Structure, security cover &amp; allotment rules <span class="chev" aria-hidden="true">▾</span></summary>
+        <div class="dense-row"><span class="k">Security &amp; cover</span><span class="v">100% (1.0×) principal + interest; trustee: Beacon Trusteeship</span></div>
+        <div class="dense-row"><span class="k">Listing &amp; lot</span><span class="v">BSE Limited (within 3 working days); 1 NCD trading lot</span></div>
+        <div class="dense-row"><span class="k">Quota split</span><span class="v">Inst. 10% · NII 10% · HNI (&gt;₹2L) 60% · Retail (≤₹2L) 20%</span></div>
+        <div class="dense-row"><span class="k">Min. subscription</span><span class="v">₹112.5 Cr (75% of ₹150 Cr base); first-come, first-served</span></div>
+        <div class="dense-row"><span class="k">Live demand (flagged)</span><span class="v">2.09× Day 5 (Dec 18) per secondary tracker; verify on BSE</span></div>
+        <div class="dense-row"><span class="k">Default interest</span><span class="v">At least 2% p.a. over coupon for trust-deed execution delay</span></div>
+      </details>
+    </div>
+    <div class="callout callout--warn" style="margin-top: 12px;">
+      <span class="callout-title">Security-cover caveat from Prospectus</span>
+      <span>While 100% security cover is maintained for principal and interest, recovery in an enforcement event depends on prevalent market conditions (<a href="https://assets.indiabonds.com/8d7f1936-de1f-4de5-859d-0be23d1e4588.pdf" target="_blank" rel="noopener noreferrer">Prospectus Note, p. 4</a>).</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Credit rating split and 2023–26 trajectory</h2>
+    <p class="note-body">The issue carries a <strong>one-notch split</strong>: <a href="https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/EdelweissFinancialServicesLimited_October%2007_%202026_RR_406390.html" target="_blank" rel="noopener noreferrer">Crisil A+/Stable</a> (letter Nov 20, 2026; rationale Oct 7, 2026, ₹1,200 Cr) versus <a href="https://infomericstorage.blob.core.windows.net/uploads/Pr_Edelweiss_Finan_Serv01_Dec26_10eb273098.pdf" target="_blank" rel="noopener noreferrer">IVR AA-/Stable</a> (Infomerics, letter Nov 30, 2026; rationale Dec 1, 2026, ₹300 Cr). Conservative risk meters use the lower Crisil A+ rating.</p>
+    <div class="lumi-card">
+      <div class="dense-row"><span class="k">Dec 18, 2023</span><span class="v">Crisil downgraded AA- → A+ (outlook Negative → Stable) (<a href="https://nsearchives.nseindia.com/content/debt/WDM/EFL676_22082025182922_Prior_Intimation.pdf" target="_blank" rel="noopener noreferrer">NSE filing</a>)</span></div>
+      <div class="dense-row"><span class="k">May–Dec 2024</span><span class="v">RBI cease-and-desist on ECLF &amp; EARC; Watch Negative → lifted Dec 17, 2024 (<a href="https://www.crisilratings.com/mnt/winshare/Ratings/RatingList/RatingDocs/EdelweissRetailFinanceLimited_December%2027_%202024_RR_359859.html" target="_blank" rel="noopener noreferrer">Crisil</a>)</span></div>
+      <div class="dense-row"><span class="k">Jan 2026</span><span class="v">Crisil reaffirmed A+/Stable; flagged corporate debt drag &amp; RoE sensitivity (<a href="https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/EdelweissFinancialServicesLimited_January%2009_%202026_RR_385951.html" target="_blank" rel="noopener noreferrer">Crisil</a>)</span></div>
+      <div class="dense-row"><span class="k">Nov 16, 2026</span><span class="v">CARE upgraded select rated NCDs to CARE A+/Stable (<a href="https://www.bseindia.com/stock-share-price/debt-other/scripcode/938214/disclosures-intermediaries-ratingaction" target="_blank" rel="noopener noreferrer">BSE</a>)</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>EFSL Q2/H1 FY27 health and balance-sheet levers</h2>
+    <p class="note-body">Operating momentum improved in Q2 FY27 (ended Sept 30, 2026): consolidated post-MI PAT rose <strong>50% YoY to ₹193 Cr</strong> (<a href="https://trendlyne.com/latest-news/BSE-Announcements/357/EDELWEISS/edelweiss-financial-services-ltd/" target="_blank" rel="noopener noreferrer">BSE filings</a>), while FY26 consolidated PAT was <strong>₹680.5 Cr</strong> on ₹10,416.9 Cr operating revenue (<a href="https://assets.indiabonds.com/8d7f1936-de1f-4de5-859d-0be23d1e4588.pdf" target="_blank" rel="noopener noreferrer">Prospectus Note</a>). Yet holding-company debt remains central to credit risk.</p>
+    <div class="dual">
+      <div>
+        <span class="tag tag--pos">Stabilising factors</span>
+        <ul style="padding-left: 18px; font-size: 14px; line-height: 20px; margin: 0;">
+          <li><strong>Deleveraging:</strong> Consolidated net debt fell 26% YoY to <strong>₹8,435 Cr</strong>; corporate net debt fell 18% YoY to <strong>₹5,415 Cr</strong> (<a href="https://www.alphainflection.com/results/EDELWEISS/Q2FY27" target="_blank" rel="noopener noreferrer">Q2 FY27</a>).</li>
+          <li><strong>EAAA IPO (Nov 2, 2026):</strong> Listed at ₹1,665; subsidiary ESIPL received <strong>₹1,120.63 Cr</strong> net proceeds; group kept 83.88% (<a href="https://www.multibagg.ai/market-pulse/articles/edelweiss-eaaa-ipo-sale-proceeds-announcement-cmvz08f0p003y2cpcdcrr8d7e" target="_blank" rel="noopener noreferrer">filing</a>).</li>
+          <li><strong>Nido–Carlyle deal:</strong> ~₹602 Cr secondary sale (45% stake) plus ~₹1,400 Cr planned equity infusion; EFSL retains ~26% (<a href="https://cdn1.edelweissfin.com/wp-content/uploads/2026/11/Earnings-Call-Transcripts-Q2FY27.pdf" target="_blank" rel="noopener noreferrer">Q2 Call</a>).</li>
+          <li><strong>Liquidity:</strong> Opening Q2 liquidity <strong>₹7,100 Cr</strong>; projected closing ₹6,100 Cr after ₹10,000 Cr outflows (<a href="https://in.investing.com/news/stock-market-news/edelweiss-q2-fy27-slides-50-profit-surge-zuno-turns-profitable-93CH-5702471" target="_blank" rel="noopener noreferrer">slides</a>).</li>
+        </ul>
+      </div>
+      <div>
+        <span class="tag tag--warn">Ongoing risks</span>
+        <ul style="padding-left: 18px; font-size: 14px; line-height: 20px; margin: 0;">
+          <li><strong>Holdco debt drag:</strong> Corporate entities carried ~59% of gross debt (excl. CBLO) as of Sept 2025, relying on dividends and asset sales (<a href="https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/EdelweissFinancialServicesLimited_January%2009_%202026_RR_385951.html" target="_blank" rel="noopener noreferrer">Crisil</a>).</li>
+          <li><strong>Insurance &amp; credit cycle:</strong> Life insurance remained loss-making (₹52 Cr H1 FY27 loss); NBFC/ARC exposures stay sensitive to wholesale and SR recoveries.</li>
+          <li><strong>Thin interest coverage:</strong> Consolidated metrics showed ~1.32× interest coverage and 10.18% promoter pledge (FY26/Sept 2026 data; <a href="https://finvezto.com/toolkit/stock/EDELWEISS" target="_blank" rel="noopener noreferrer">Finvezto</a>).</li>
+          <li><strong>Litigation (flagged):</strong> The <a href="https://www.bseindia.com/downloads/ipo/prospectus_111220261931.pdf" target="_blank" rel="noopener noreferrer">Dec 9, 2026 Prospectus</a> lists pending criminal, tax, regulatory, and civil suits; exact aggregate rupee counts could not be extracted from the PDF—verify directly before applying.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Post-tax yield reality across Indian tax slabs</h2>
+    <p class="note-body">Under <strong>Finance Act 2023</strong>, listed demat NCDs lost TDS exemption from April 1, 2023. Under the <strong>Income-tax Act, 2025</strong> (w.e.f. April 1, 2026), old Section 193 is renumbered <strong>Section 393(1)</strong>: issuers deduct <strong>10% TDS</strong> (20% without valid/linked PAN) once aggregate interest exceeds <strong>₹10,000/FY</strong>, and interest is taxed at slab rate (<a href="https://www.angelone.in/knowledge-center/income-tax/section-193-of-income-tax-act" target="_blank" rel="noopener noreferrer">Tax guide</a>). Growth-option mutual funds defer tax until redemption.</p>
+    <div class="pan-container">
+      <table>
+        <thead>
+          <tr>
+            <th>Instrument (Dec 2026)</th>
+            <th>Pre-tax</th>
+            <th>20.8% slab</th>
+            <th>31.2% slab</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>EFSL NCD 10Y (Ser. VII)</td>
+            <td class="num">10.25%</td>
+            <td class="num">8.12%</td>
+            <td class="num">7.05%</td>
+          </tr>
+          <tr>
+            <td>EFSL NCD 5Y (Ser. II)</td>
+            <td class="num">9.85%</td>
+            <td class="num">7.80%</td>
+            <td class="num">6.78%</td>
+          </tr>
+          <tr>
+            <td>HDFC Bank 5Y FD</td>
+            <td class="num">6.75%</td>
+            <td class="num">5.35%</td>
+            <td class="num">4.64%</td>
+          </tr>
+          <tr>
+            <td>SBI 5Y FD</td>
+            <td class="num">6.05%</td>
+            <td class="num">4.79%</td>
+            <td class="num">4.16%</td>
+          </tr>
+          <tr>
+            <td>Liquid MF (1Y ~6.15%)</td>
+            <td class="num">6.15%</td>
+            <td class="num">4.87%</td>
+            <td class="num">4.23%</td>
+          </tr>
+          <tr>
+            <td>Arbitrage MF (&gt;12m)*</td>
+            <td class="num">6.50%</td>
+            <td class="num">5.66%</td>
+            <td class="num">5.66%</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="meta">Tax rates include 4% Health &amp; Education Cess (0% slab = pre-tax). *Arbitrage funds (&gt;65% equity) incur 12.5% LTCG + 4% cess = 13.0% beyond the ₹1.25L annual Sec 112A exemption (20% STCG if held ≤12m) (<a href="https://www.valueresearchonline.com/learn/mutual-funds/ltcg-tax-mutual-funds-guide/" target="_blank" rel="noopener noreferrer">VRO</a>). Sources: <a href="https://ratescan.in/compare/hdfc-vs-sbi/" target="_blank" rel="noopener noreferrer">FD rates Dec 2026</a>, <a href="https://groww.in/mutual-funds/category/best-liquid-mutual-funds" target="_blank" rel="noopener noreferrer">Liquid MF</a>, <a href="https://mfanalyser.com/mutual-funds/compare/hdfc-arbitrage-fund-vs-sbi-arbitrage-fund" target="_blank" rel="noopener noreferrer">Arbitrage MF</a>.</p>
+
+    <figure class="lumi-card" style="margin-top: 12px;">
+      <h3>After-tax yield at 30% slab (+4% cess)</h3>
+      <div class="bars" role="img" aria-label="Horizontal bar chart of after-tax annual yields at the 31.2 percent tax slab">
+        <div class="bar-item">
+          <div class="bar-head"><span>EFSL NCD 10Y (Ser. VII · A+/AA-)</span><span class="tnum">7.05%</span></div>
+          <div class="bar-fill" style="width: 100%;"></div>
+        </div>
+        <div class="bar-item">
+          <div class="bar-head"><span>EFSL NCD 5Y (Ser. II · A+/AA-)</span><span class="tnum">6.78%</span></div>
+          <div class="bar-fill" style="width: 96%;"></div>
+        </div>
+        <div class="bar-item">
+          <div class="bar-head"><span>Arbitrage MF (&gt;12m, 13% LTCG)</span><span class="tnum">5.66%</span></div>
+          <div class="bar-fill bar-fill--pos" style="width: 80%;"></div>
+        </div>
+        <div class="bar-item">
+          <div class="bar-head"><span>HDFC Bank 5Y FD (DICGC ₹5L)</span><span class="tnum">4.64%</span></div>
+          <div class="bar-fill bar-fill--accent" style="width: 66%;"></div>
+        </div>
+        <div class="bar-item">
+          <div class="bar-head"><span>Liquid MF (growth, slab on exit)</span><span class="tnum">4.23%</span></div>
+          <div class="bar-fill bar-fill--accent" style="width: 60%;"></div>
+        </div>
+      </div>
+      <figcaption>At the 31.2% slab, the ~340–375 bps headline spread over bank FDs compresses to ~214 bps (5Y) before liquidity, MTM, and single-issuer risk. Short-duration debt funds (~6.3–6.8% 1Y Direct, <a href="https://www.indmoney.com/mutual-funds/debt/short-duration" target="_blank" rel="noopener noreferrer">INDmoney</a>) are also taxed at slab on redemption.</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2>Nuvama associate disclosure (SEBI rules)</h2>
+    <div class="callout callout--info">
+      <span class="callout-title">Regulation 21A — SEBI (Merchant Bankers) Regulations, 1992</span>
+      <span>Per the Dec 9, 2026 Prospectus note (<a href="https://assets.indiabonds.com/8d7f1936-de1f-4de5-859d-0be23d1e4588.pdf" target="_blank" rel="noopener noreferrer">p. 3</a>; mirrored in <a href="https://www.trustgroup.in/assets/pdf/downloads/abridged-app-form/EFSL_PP22_Abridged_Prospectus.pdf" target="_blank" rel="noopener noreferrer">Abridged Prospectus</a>): <em>“Nuvama Wealth Management Limited is deemed to be the associate in accordance with Regulation 21A of the Securities and Exchange Board of India (Merchant Bankers) Regulations, 1992, as amended… Nuvama Wealth Management Limited would be involved only in marketing of the Issue and as per Regulation 25 (3) of SEBI NCS Regulations and shall not issue a due diligence certificate.”</em> Due diligence is instead handled by the independent lead managers (Trust Investment Advisors and Tipsons Consultancy Services).</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Before Dec 23 — and what to watch in 2027–28</h2>
+    <p class="note-body">A quiet checklist for capital-preservation-first investors deciding whether passing beats stretching for ~110–215 bps post-tax over diversified or bank alternatives.</p>
+    <ul class="check">
+      <li>
+        <span class="check-box" aria-hidden="true"></span>
+        <div class="check-main">
+          <span class="check-title">Is the extra ~1.1–2.1% post-tax worth 5–10 years of single-issuer lock-in?</span>
+          <span class="check-sub">Compare against an arbitrage fund (5.66%+ if within ₹1.25L exemption) with T+1 liquidity and zero single-NBFC default risk.</span>
+        </div>
+      </li>
+      <li>
+        <span class="check-box" aria-hidden="true"></span>
+        <div class="check-main">
+          <span class="check-title">Can you hold strictly to maturity without needing BSE secondary exit?</span>
+          <span class="check-sub">Indian retail NCDs trade thinly; early exits often face wide bid-ask spreads and rate-driven MTM discounts.</span>
+        </div>
+      </li>
+      <li>
+        <span class="check-box" aria-hidden="true"></span>
+        <div class="check-main">
+          <span class="check-title">Have you accounted for 10% TDS and annual cash-flow tax drag?</span>
+          <span class="check-sub">Monthly/annual payouts trigger annual tax at slab (unlike growth MFs that compound untaxed until redemption).</span>
+        </div>
+      </li>
+      <li>
+        <span class="check-box" aria-hidden="true"></span>
+        <div class="check-main">
+          <span class="check-title">Watch in 2027–28: Corporate net debt trajectory below ₹4,000 Cr</span>
+          <span class="check-sub">Confirm how EAAA IPO proceeds (₹1,120.6 Cr net) and Nido–Carlyle tranches actually retire parent-level debt.</span>
+        </div>
+      </li>
+      <li>
+        <span class="check-box" aria-hidden="true"></span>
+        <div class="check-main">
+          <span class="check-title">Watch in 2027–28: Life insurance breakeven &amp; Crisil A+ triggers</span>
+          <span class="check-sub">Monitor any gearing drift toward 4.0×, SR/wholesale provisioning spikes, or further regulatory actions post-2024 RBI embargo.</span>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Sources</h2>
+    <ol class="sources">
+      <li><a href="https://www.bseindia.com/downloads/ipo/prospectus_111220261931.pdf" target="_blank" rel="noopener noreferrer">EFSL Prospectus dated Dec 9, 2026 (BSE)</a></li>
+      <li><a href="https://assets.indiabonds.com/8d7f1936-de1f-4de5-859d-0be23d1e4588.pdf" target="_blank" rel="noopener noreferrer">IndiaBonds NCD Note (Prospectus Dec 9, 2026 terms &amp; Nuvama Reg 21A wording)</a></li>
+      <li><a href="https://www.trustgroup.in/assets/pdf/downloads/abridged-app-form/EFSL_PP22_Abridged_Prospectus.pdf" target="_blank" rel="noopener noreferrer">Trust Group — EFSL Abridged Prospectus (Dec 2026)</a></li>
+      <li><a href="https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/EdelweissFinancialServicesLimited_October%2007_%202026_RR_406390.html" target="_blank" rel="noopener noreferrer">Crisil Rating Rationale — EFSL (Oct 7, 2026)</a></li>
+      <li><a href="https://infomericstorage.blob.core.windows.net/uploads/Pr_Edelweiss_Finan_Serv01_Dec26_10eb273098.pdf" target="_blank" rel="noopener noreferrer">Infomerics Rating Rationale — EFSL ₹300 Cr NCD (Dec 1, 2026)</a></li>
+      <li><a href="https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/EdelweissFinancialServicesLimited_January%2009_%202026_RR_385951.html" target="_blank" rel="noopener noreferrer">Crisil Rating Rationale — EFSL (Jan 9, 2026)</a> &amp; <a href="https://www.crisilratings.com/mnt/winshare/Ratings/RatingList/RatingDocs/EdelweissRetailFinanceLimited_December%2027_%202024_RR_359859.html" target="_blank" rel="noopener noreferrer">Dec 27, 2024 RBI embargo lift</a></li>
+      <li><a href="https://cdn1.edelweissfin.com/wp-content/uploads/2026/11/Earnings-Call-Transcripts-Q2FY27.pdf" target="_blank" rel="noopener noreferrer">EFSL Q2 FY27 Earnings Call Transcript</a> &amp; <a href="https://www.alphainflection.com/results/EDELWEISS/Q2FY27" target="_blank" rel="noopener noreferrer">Q2 FY27 Net Debt Summary</a></li>
+      <li><a href="https://www.multibagg.ai/market-pulse/articles/edelweiss-eaaa-ipo-sale-proceeds-announcement-cmvz08f0p003y2cpcdcrr8d7e" target="_blank" rel="noopener noreferrer">EAAA India Alternatives IPO Proceeds Summary (Nov 2, 2026)</a></li>
+      <li><a href="https://www.angelone.in/knowledge-center/income-tax/section-193-of-income-tax-act" target="_blank" rel="noopener noreferrer">TDS on Listed NCD Interest — Sec 393(1), Income-tax Act, 2025</a></li>
+      <li><a href="https://www.valueresearchonline.com/learn/mutual-funds/ltcg-tax-mutual-funds-guide/" target="_blank" rel="noopener noreferrer">Value Research — Mutual Fund Taxation FY 2026–27</a></li>
+      <li><a href="https://ratescan.in/compare/hdfc-vs-sbi/" target="_blank" rel="noopener noreferrer">RateScan — HDFC vs SBI FD Rates (Dec 20, 2026)</a></li>
+      <li><a href="https://groww.in/mutual-funds/category/best-liquid-mutual-funds" target="_blank" rel="noopener noreferrer">Groww — Liquid Mutual Funds</a> &amp; <a href="https://mfanalyser.com/mutual-funds/compare/hdfc-arbitrage-fund-vs-sbi-arbitrage-fund" target="_blank" rel="noopener noreferrer">MFAnalyser — Arbitrage Funds</a></li>
+    </ol>
+  </section>
+
+</main>
+</body>
+</html>

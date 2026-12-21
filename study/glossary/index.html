@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plain-English Mutual Fund Glossary</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght,ROND,wdth@1..1000,0..100,25..151&family=Google+Sans+Code:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+<style>
+:root {
+  color-scheme: light dark;
+  --ff-sans: "Google Sans Flex", "Google Sans", -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+  --ff-mono: "Google Sans Code", "Google Sans Mono", ui-monospace, SFMono-Regular, monospace;
+  --sp-xs: 4px; --sp-s: 8px; --sp-m: 12px; --sp-l: 16px; --sp-xl: 20px; --sp-2xl: 24px;
+  --r-sm: 12px; --r-sub: 16px; --r-well: 20px; --r-l: 24px; --r-card: 40px; --r-pill: 9999px;
+  --surface: #faf9f9;
+  --surface-bright: #ffffff;
+  --surface-dim: #f2f0f0;
+  --on-surface: #000000;
+  --on-surface-variant: rgba(0, 0, 0, 0.58);
+  --on-surface-low: rgba(0, 0, 0, 0.08);
+  --stroke: rgba(0, 0, 0, 0.12);
+  --accent: #3186ff;     --accent-bg: #f0f5fa;
+  --positive: #008052;   --positive-bg: #eef6f0;
+  --warning: #7a5200;    --warning-bg: #f8f5ec;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  color-scheme: dark; --surface: #0f0f0f; --surface-bright: #1f1f1f; --surface-dim: #171717;
+  --on-surface: #e6e6e6; --on-surface-variant: rgba(255,255,255,0.62); --on-surface-low: rgba(255,255,255,0.12); --stroke: rgba(255,255,255,0.14);
+  --accent: #9dd2ff; --accent-bg: #18202c; --positive: #0ebc5f; --positive-bg: #15241c; --warning: #d9b566; --warning-bg: #221f18;
+} }
+*, *::before, *::after { box-sizing: border-box; }
+html, body { max-width: 100%; overflow-x: clip; }
+body {
+  margin: 0; background: var(--surface); color: var(--on-surface);
+  font: 400 17px/24px var(--ff-sans); -webkit-font-smoothing: antialiased;
+}
+main.lumi-root {
+  --page-px: 16px;
+  width: 100%; max-width: 680px; margin-inline: auto; padding: 64px var(--page-px) 48px;
+  display: flex; flex-direction: column; align-items: stretch; gap: var(--sp-2xl);
+}
+@media (min-width: 560px) {
+  main.lumi-root { --page-px: 24px; padding: 72px var(--page-px) 56px; }
+}
+h1 { font-size: 28px; line-height: 36px; font-weight: 350; font-variation-settings: "wght" 350, "ROND" 20; margin: 0 0 8px; text-wrap: balance; }
+.intro { font-size: 16px; line-height: 23px; color: var(--on-surface-variant); margin: 0; }
+h2 { font-size: 22px; line-height: 28px; font-weight: 380; font-variation-settings: "wght" 380, "ROND" 20; margin: 0 0 12px; }
+p { margin: 0; }
+strong, b { font-weight: 540; font-variation-settings: "wght" 540; }
+a {
+  color: inherit; text-decoration-line: underline; text-decoration-style: dotted;
+  text-decoration-thickness: 0.08em; text-underline-offset: 0.23em;
+}
+.lumi-card {
+  width: 100%; margin: 0; background: var(--surface-bright); border-radius: var(--r-card);
+  padding: 16px 24px; display: flex; flex-direction: column;
+}
+@media (max-width: 420px) { .lumi-card { border-radius: 28px; padding: 12px 16px; } }
+.term { padding: 14px 0; font-size: 15px; line-height: 22px; }
+.term + .term { border-top: 1px solid var(--on-surface-low); }
+.term-name { font-size: 16px; line-height: 22px; font-weight: 540; margin: 0 0 4px; color: var(--on-surface); }
+.term-ex {
+  display: block; margin-top: 6px; padding-left: 10px;
+  border-left: 2px solid var(--stroke); font-size: 14px; line-height: 20px; color: var(--on-surface-variant);
+}
+.callout {
+  width: 100%; margin: 0; border-radius: var(--r-well); padding: 14px 16px;
+  font-size: 14px; line-height: 20px; display: flex; flex-direction: column; gap: 4px;
+}
+.callout--info { background: var(--accent-bg); }
+.callout--warn { background: var(--warning-bg); }
+.callout--warn .callout-title { color: var(--warning); }
+.callout-title { font-size: 14px; line-height: 20px; font-weight: 540; }
+.tag {
+  display: inline-flex; width: fit-content; font-size: 13px; line-height: 17px; font-weight: 540;
+  padding: 2px 10px; border-radius: var(--r-pill); background: var(--surface-dim); margin-bottom: 6px;
+}
+</style>
+</head>
+<body>
+<main class="lumi-root">
+
+<header>
+  <h1>Plain-English Mutual Fund Glossary</h1>
+  <p class="intro">Clear, jargon-free definitions with everyday rupee examples for first-time investors and their families.</p>
+</header>
+
+<section>
+  <h2>Core mechanics &amp; safety</h2>
+  <div class="lumi-card">
+    <div class="term">
+      <div class="term-name">Paper Drop (Unrealized Loss) vs. Realized (Permanent) Loss</div>
+      <p>A <b>paper drop</b> happens when the price of your units falls while you still own them—you have not lost cash until you hit sell. A <b>realized loss</b> locks in that lower value permanently when you sell.</p>
+      <span class="term-ex"><b>Example:</b> You invest ₹1,00,000 and buy 1,000 units at ₹100 NAV. In a market dip, NAV falls to ₹80: your account shows ₹80,000 (a ₹20,000 paper drop), yet you still own 1,000 units. If you wait and the market recovers to ₹120 NAV, your units are worth ₹1,20,000. If you panic-sold at ₹80, you permanently locked in a ₹20,000 loss. <b>Important caveat:</b> recovery is typical for broad, diversified funds over time—never guaranteed for a single failing company or issuer.</span>
+    </div>
+    <div class="term">
+      <div class="term-name">NAV (Net Asset Value)</div>
+      <p>The price of one mutual fund unit at the end of each business day: the total market value of all stocks/bonds in the fund minus its daily expenses, divided by total units held by all investors. A lower NAV (₹20 vs. ₹200) does <b>not</b> mean a fund is cheaper or better.</p>
+      <span class="term-ex"><b>Example:</b> Putting ₹10,000 into a fund with ₹50 NAV buys 200 units; putting ₹10,000 into a ₹500 NAV fund buys 20 units. If both gain 10%, both turn into ₹11,000.</span>
+    </div>
+    <div class="term">
+      <div class="term-name">Open-Ended Fund vs. Lock-In Period (ELSS Exception)</div>
+      <p>Most mutual funds are <b>open-ended</b>: you can buy or sell units on any business day at that day’s NAV (money usually reaches your bank in T+2 business days for equity). A <b>lock-in period</b> stops you from selling until a fixed time passes. In India, the main tax-saving mutual fund—<b>ELSS</b> (Equity Linked Savings Scheme)—carries a mandatory <b>3-year lock-in</b> on every instalment.</p>
+      <span class="term-ex"><b>Example:</b> An open-ended Flexi Cap fund lets you withdraw anytime (subject to exit load/tax). An ELSS SIP bought on 1 Jan 2027 cannot be redeemed until 1 Jan 2030.</span>
+    </div>
+    <div class="term">
+      <div class="term-name">Ring-Fenced Trust &amp; Independent Custodian</div>
+      <p>Your money does not sit in the fund manager’s personal or company bank account. Under SEBI rules, Indian mutual funds are structured as a <b>ring-fenced Trust</b>, and an <b>independent Custodian</b> physically/electronically holds the shares and bonds. If the fund company shuts down or faces trouble, those securities still belong solely to the investors.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Fund categories &amp; plans</h2>
+  <div class="lumi-card">
+    <div class="term">
+      <div class="term-name">Flexi Cap vs. Multi Cap</div>
+      <p>Both buy large, mid, and small Indian companies. A <b>Flexi Cap</b> manager can shift freely between sizes (say, 80% large caps when markets look pricey). A <b>Multi Cap</b> fund must always keep at least <b>25% each</b> in large-, mid-, and small-cap stocks—no matter the market mood.</p>
+    </div>
+    <div class="term">
+      <div class="term-name">Direct Plan vs. Regular Plan</div>
+      <p>They are the <b>exact same fund and portfolio</b>. A <b>Direct Plan</b> cuts out distributor commissions (lower annual fee, higher NAV over time). A <b>Regular Plan</b> pays an ongoing commission every year to an advisor, bank, or distributor out of your fund’s value.</p>
+      <span class="term-ex"><b>Example:</b> If Direct charges 0.75% a year and Regular charges 1.60%, that 0.85% yearly gap on ₹1,00,000 is about ₹850 in Year 1—and compounds into a much larger gap over 10–15 years.</span>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Fees &amp; transaction costs</h2>
+  <div class="lumi-card">
+    <div class="term">
+      <div class="term-name">Entry Load</div>
+      <p>An upfront sales fee deducted when buying a fund. In India, SEBI banned entry loads on all mutual funds from <b>1 August 2009</b>—so today it is <b>₹0</b>.</p>
+    </div>
+    <div class="term">
+      <div class="term-name">Stamp Duty (0.005%)</div>
+      <p>A tiny government levy collected whenever you buy units (lump sum, SIP, switch-in, or dividend reinvestment), effective 1 July 2020. There is no stamp duty when you sell.</p>
+      <span class="term-ex"><b>Example:</b> On a ₹10,000 purchase, stamp duty is ₹0.50, so ₹9,999.50 actually buys units.</span>
+    </div>
+    <div class="term">
+      <div class="term-name">TER (Total Expense Ratio)</div>
+      <p>The fund’s annual running cost (research, management, compliance, and—for Regular Plans—distributor commission). You never pay a separate bill; the AMC deducts a tiny slice inside the daily NAV automatically.</p>
+      <span class="term-ex"><b>Example:</b> On a ₹1,00,000 balance, a 0.73% TER costs roughly ₹730 per year (about ₹2 per day) blended into the NAV.</span>
+    </div>
+    <div class="term">
+      <div class="term-name">Exit Load</div>
+      <p>A short-term penalty deducted only if you withdraw too soon—meant to discourage quick trading. Diversified equity funds commonly charge ~1% if you redeem within 1 year, and ₹0 after that (some funds differ, so always check the scheme sheet).</p>
+      <span class="term-ex"><b>Example:</b> Selling ₹50,000 worth of units after 4 months with a 1% exit load deducts ₹500, paying out ₹49,500 before tax.</span>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Taxes (in plain English)</h2>
+  <div class="lumi-card">
+    <div class="term">
+      <div class="term-name">STCG &amp; LTCG (Short-Term &amp; Long-Term Capital Gains)</div>
+      <p>Tax paid only on the <b>profit</b> (not your original money) when you sell units. For qualifying Indian equity funds, selling within <b>12 months</b> is <b>STCG</b> (20% tax + 4% cess); selling after <b>12 months</b> is <b>LTCG</b> (12.5% tax + 4% cess on annual gains above ₹1.25 lakh).</p>
+      <span class="term-ex"><b>Example:</b> You buy equity units for ₹1,00,000 and sell 18 months later for ₹2,50,000 (₹1,50,000 profit). The first ₹1,25,000 is exempt; you pay 12.5% on the remaining ₹25,000 = ₹3,125 (plus 4% cess = ₹3,250).</span>
+    </div>
+    <div class="term">
+      <div class="term-name">FIFO (First-In, First-Out) for SIPs</div>
+      <p>When you redeem part of a monthly SIP, tax rules assume you are selling your <b>oldest units first</b>. Every monthly instalment has its own 12-month (or 24-month) clock.</p>
+      <span class="term-ex"><b>Example:</b> Your January 2026 SIP turns long-term after January 2027, while your November 2026 SIP stays short-term until November 2027.</span>
+    </div>
+    <div class="term">
+      <div class="term-name">Accrual Tax vs. Capital Gains Tax (FD vs. MF)</div>
+      <p>With a <b>Bank Fixed Deposit (FD)</b>, the government taxes your interest <b>every year as it accrues</b> at your income-tax slab rate—even if you leave it locked inside the FD. With a <b>Mutual Fund Growth option</b>, you owe ₹0 tax while holding; capital gains tax triggers only when you redeem.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Risk &amp; decision traps</h2>
+  <div class="lumi-card">
+    <div class="term">
+      <div class="term-name">Drawdown &amp; Recovery Time</div>
+      <p><b>Drawdown</b> is how far a fund falls from a recent peak to its lowest point. <b>Recovery time</b> is how long it takes to climb back to that old high.</p>
+      <span class="term-ex"><b>Example:</b> A fall from ₹1,00,000 to ₹70,000 is a 30% drawdown. Notice the math trap: to get back to ₹1,00,000 from ₹70,000, the fund must gain <b>+42.9%</b>, not just +30%.</span>
+    </div>
+    <div class="term">
+      <div class="term-name">Mandate Drift</div>
+      <p>When a fund quietly stops acting like the label on its box—for example, a “large-cap conservative” fund loading up on risky small caps to chase quick returns. It is a classic reason to review a fund.</p>
+    </div>
+    <div class="term">
+      <div class="term-name">Survivorship Bias</div>
+      <p>Only seeing today’s winning funds while forgetting weak funds that shut down or merged away. It makes past mutual fund averages look smoother and safer than what real investors actually experienced.</p>
+    </div>
+    <div class="term">
+      <div class="term-name">Fat Tail &amp; Black Swan</div>
+      <p>A <b>fat tail</b> means extreme market shocks (crashes or surges) happen more often than a neat textbook bell curve predicts. A <b>black swan</b> is a rare, unexpected shock (like a sudden pandemic or global war) that hits almost every stock at once and tests whether you kept an emergency cash buffer.</p>
+    </div>
+  </div>
+</section>
+
+<div class="callout callout--warn">
+  <span class="callout-title">Verify before you act</span>
+  <span>Tax slabs, expense ratios, exit loads, and fund mandates change over time. Treat this glossary and any AI-generated summary as a learning guide only—always double-check live numbers against the official AMC Scheme Information Document (SID) and monthly factsheet, <a href="https://www.amfiindia.com/" target="_blank" rel="noopener noreferrer">AMFI</a>, and <a href="https://www.sebi.gov.in/" target="_blank" rel="noopener noreferrer">SEBI</a> before moving real money.</span>
+</div>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>India’s Major Mutual Fund Houses Compared (Late 2026)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght,ROND,wdth@1..1000,0..100,25..151&family=Google+Sans+Code:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+<style>
+:root {
+  color-scheme: light dark;
+  --ff-sans: "Google Sans Flex", "Google Sans", -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+  --ff-mono: "Google Sans Code", "Google Sans Mono", ui-monospace, SFMono-Regular, monospace;
+  --sp-xs: 4px; --sp-s: 8px; --sp-m: 12px; --sp-l: 16px; --sp-xl: 20px; --sp-2xl: 24px;
+  --r-sm: 12px; --r-sub: 16px; --r-well: 20px; --r-l: 24px; --r-card: 40px; --r-pill: 9999px;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+  --surface: #faf9f9;
+  --surface-bright: #ffffff;
+  --surface-dim: #f2f0f0;
+  --surface-high: #e6e6e6;
+  --on-surface: #000000;
+  --on-surface-variant: rgba(0, 0, 0, 0.55);
+  --on-surface-low: rgba(0, 0, 0, 0.08);
+  --stroke: rgba(0, 0, 0, 0.12);
+  --accent: #3186ff;     --accent-bg: #f0f5fa;
+  --positive: #008052;   --positive-bg: #eef6f0;
+  --warning: #7a5200;    --warning-bg: #f8f5ec;
+  --error: #c52824;      --error-bg: #faf1f1;
+  --data-1: #000000; --data-2: #6a64fd; --data-3: #3186ff; --data-4: #00bba4; --data-5: #9ce337;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  color-scheme: dark; --surface: #0f0f0f; --surface-bright: #1f1f1f; --surface-dim: #171717; --surface-high: #2a2a2a;
+  --on-surface: #e6e6e6; --on-surface-variant: rgba(255,255,255,0.58); --on-surface-low: rgba(255,255,255,0.12); --stroke: rgba(255,255,255,0.14);
+  --accent: #9dd2ff; --accent-bg: #18202c; --positive: #0ebc5f; --positive-bg: #15241c; --warning: #d9b566; --warning-bg: #221f18; --error: #ff6b66; --error-bg: #29191a;
+  --data-1: #e0e0e0; --data-2: #8b87ff; --data-3: #5ea1ff; --data-4: #2dd4bf; --data-5: #b2f058;
+} }
+[data-theme="dark"] {
+  color-scheme: dark; --surface: #0f0f0f; --surface-bright: #1f1f1f; --surface-dim: #171717; --surface-high: #2a2a2a;
+  --on-surface: #e6e6e6; --on-surface-variant: rgba(255,255,255,0.58); --on-surface-low: rgba(255,255,255,0.12); --stroke: rgba(255,255,255,0.14);
+  --accent: #9dd2ff; --accent-bg: #18202c; --positive: #0ebc5f; --positive-bg: #15241c; --warning: #d9b566; --warning-bg: #221f18; --error: #ff6b66; --error-bg: #29191a;
+  --data-1: #e0e0e0; --data-2: #8b87ff; --data-3: #5ea1ff; --data-4: #2dd4bf; --data-5: #b2f058;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { max-width: 100%; overflow-x: clip; }
+figure { margin: 0; }
+body {
+  margin: 0; background: var(--surface); color: var(--on-surface);
+  font: 400 17px/24px var(--ff-sans); -webkit-font-smoothing: antialiased;
+}
+main.lumi-root {
+  --page-px: 16px;
+  width: 100%; max-width: 680px; margin-inline: auto; padding: 64px var(--page-px) 48px;
+  display: flex; flex-direction: column; align-items: stretch; gap: var(--sp-2xl);
+  container-type: inline-size; container-name: lumi;
+}
+@media (min-width: 560px) {
+  main.lumi-root { --page-px: 24px; padding: 72px var(--page-px) 56px; }
+}
+main.lumi-root > section { width: 100%; }
+main.lumi-root > :not(.pan-container), .lumi-card > *, .item > * { min-width: 0; max-width: 100%; }
+h1 { font-size: 28px; line-height: 36px; font-weight: 350; font-variation-settings: "wght" 350, "ROND" 20; margin: 0 0 8px; text-wrap: balance; }
+.intro { font-size: 16px; line-height: 23px; color: var(--on-surface-variant); margin: 0; }
+h2 { font-size: 22px; line-height: 28px; font-weight: 380; font-variation-settings: "wght" 380, "ROND" 20; margin: 0 0 12px; text-wrap: balance; }
+h3 { font-size: 17px; line-height: 24px; font-weight: 470; margin: 0 0 4px; }
+p, ul, ol { margin: 0 0 12px; }
+p:last-child, ul:last-child, ol:last-child { margin-bottom: 0; }
+li { margin: 0 0 6px; }
+strong, b, .emph { font-weight: 540; font-variation-settings: "wght" 540; }
+.tnum { font-variant-numeric: tabular-nums; }
+a {
+  color: inherit;
+  text-decoration-line: underline;
+  text-decoration-style: dotted;
+  text-decoration-color: currentColor;
+  text-decoration-thickness: 0.08em;
+  text-decoration-skip-ink: none;
+  text-underline-offset: 0.23em;
+}
+summary:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.lumi-card {
+  width: 100%; margin: 0;
+  background: var(--surface-bright); border-radius: var(--r-card); padding: var(--sp-2xl);
+  display: flex; flex-direction: column; gap: var(--sp-xl);
+}
+@container lumi (max-width: 420px) {
+  .lumi-card { border-radius: 28px; padding: 20px 16px; gap: 16px; }
+}
+.meta { font-size: 13px; line-height: 18px; color: var(--on-surface-variant); margin-top: 2px; display: block; }
+.callout {
+  width: 100%; margin: 0;
+  background: var(--surface-dim); border-radius: var(--r-well); padding: 14px 16px;
+  font-size: 14px; line-height: 20px; display: flex; flex-direction: column; gap: 4px;
+}
+.callout--info { background: var(--accent-bg); }
+.callout--info .callout-title { color: var(--on-surface); }
+.check { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; }
+.check li { display: flex; align-items: flex-start; gap: 10px; padding: 10px 0; margin: 0; }
+.check li + li { border-top: 1px solid var(--on-surface-low); }
+.check-box { width: 18px; height: 18px; margin-top: 2px; border-radius: 50%; flex-shrink: 0; border: 1.5px solid var(--stroke); }
+.check-main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.check-title { font-size: 14px; line-height: 20px; font-weight: 540; }
+.check-sub { font-size: 13px; line-height: 18px; color: var(--on-surface-variant); }
+.callout--warn { background: var(--warning-bg); }
+.callout--warn .callout-title { color: var(--warning); }
+.callout-title { font-size: 14px; line-height: 20px; font-weight: 540; }
+.facts { width: 100%; margin: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+@container lumi (max-width: 520px) {
+  .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.fact { background: var(--surface-bright); border-radius: var(--r-l); padding: 14px 16px; min-width: 0; overflow-wrap: anywhere; }
+.fact b { display: block; font-size: 22px; line-height: 28px; font-weight: 340; font-variation-settings: "wght" 340, "ROND" 100; font-variant-numeric: tabular-nums; }
+.fact span { font-size: 13px; line-height: 17px; color: var(--on-surface-variant); }
+@container lumi (max-width: 420px) {
+  .fact { border-radius: 18px; padding: 12px 14px; }
+  .fact b { font-size: 20px; line-height: 26px; }
+}
+.dual { width: 100%; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+@container lumi (max-width: 420px) { .dual { grid-template-columns: 1fr; } }
+.dual > div { background: var(--surface-bright); border-radius: var(--r-l); padding: 16px 18px; min-width: 0; overflow-wrap: anywhere; font-size: 14px; line-height: 20px; }
+.dual > div > .tag:first-child { margin-inline-start: -10px; margin-bottom: 8px; }
+.tag {
+  display: inline-flex; align-items: center; gap: 4px; width: fit-content;
+  font-size: 13px; line-height: 17px; font-weight: 540;
+  padding: 2px 10px; border-radius: var(--r-pill); background: var(--surface-dim); color: var(--on-surface);
+}
+.tag--pos { background: var(--positive-bg); color: var(--positive); }
+.tag--info { background: var(--accent-bg); color: #1957b8; box-shadow: inset 0 0 0 1px rgba(49, 134, 255, 0.2); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .tag--info { color: var(--accent); box-shadow: inset 0 0 0 1px rgba(157, 210, 255, 0.22); }
+}
+[data-theme="dark"] .tag--info { color: var(--accent); box-shadow: inset 0 0 0 1px rgba(157, 210, 255, 0.22); }
+.dense-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: 10px 0; font-size: 14px; line-height: 20px; }
+.dense-row + .dense-row { border-top: 1px solid var(--on-surface-low); }
+.dense-lead { min-width: 0; }
+.dense-stat { flex-shrink: 0; text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.pan-container {
+  overflow-x: auto; -webkit-overflow-scrolling: touch;
+  margin-inline-start: 0; margin-inline-end: calc(-1 * var(--page-px));
+  width: calc(100% + var(--page-px)); max-width: calc(100% + var(--page-px));
+}
+table { border-collapse: collapse; width: 100%; font-size: 13px; line-height: 18px; }
+th, td { text-align: left; padding: 10px 10px; vertical-align: top; }
+th:first-child, td:first-child { padding-inline-start: 0; }
+th:last-child, td:last-child { padding-inline-end: var(--page-px); }
+th { font-size: 13px; font-weight: 540; color: var(--on-surface-variant); border-bottom: 1px solid var(--stroke); white-space: nowrap; }
+td { border-top: 1px solid var(--on-surface-low); }
+tbody tr:first-child td { border-top: 0; }
+td:first-child { font-weight: 540; min-width: 158px; }
+td.num { white-space: nowrap; font-variant-numeric: tabular-nums; }
+@container lumi (max-width: 460px) {
+  th:first-child, td:first-child { position: sticky; inset-inline-start: 0; background: var(--surface); }
+}
+details.lumi-fold { border-top: 1px solid var(--on-surface-low); }
+details.lumi-fold:first-child { border-top: 0; }
+details.lumi-fold > summary {
+  list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between;
+  gap: 8px; min-height: 44px; padding: 8px 0; font-size: 15px; font-weight: 540;
+}
+details.lumi-fold > summary::-webkit-details-marker { display: none; }
+details.lumi-fold .chev { color: var(--on-surface-variant); transition: transform 150ms var(--ease); flex-shrink: 0; }
+details.lumi-fold[open] > summary .chev { transform: rotate(180deg); }
+.fold-body { padding: 4px 0 12px; font-size: 14px; line-height: 20px; }
+.fold-row { padding: 8px 0; border-top: 1px solid var(--on-surface-low); }
+.fold-row:first-child { border-top: 0; }
+.bars { display: flex; flex-direction: column; gap: 10px; }
+.bar-item { display: flex; flex-direction: column; gap: 4px; }
+.bar-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-size: 13px; line-height: 18px; }
+.bar-fill { height: 8px; border-radius: var(--r-pill); background: var(--data-1); }
+.bar-fill--base { background: var(--data-3); }
+.legend { display: flex; flex-wrap: wrap; gap: 12px; font-size: 13px; color: var(--on-surface-variant); }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+figcaption { font-size: 13px; line-height: 18px; color: var(--on-surface-variant); margin-top: 4px; }
+.note-line { font-size: 13px; line-height: 19px; color: var(--on-surface-variant); margin: 0 0 10px; }
+.sources { padding-left: 20px; font-size: 13px; line-height: 19px; color: var(--on-surface-variant); }
+.sources li { margin-bottom: 5px; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main class="lumi-root">
+
+<header>
+  <h1>India’s major mutual fund houses compared</h1>
+  <p class="intro">Flagship diversified equity Direct-Plan Growth returns, expense ratios, small-SIP access, and Q2 FY27 AAUM across 13 AMCs vs. Edelweiss, as of December 2026.</p>
+</header>
+
+<section class="facts" aria-label="Headline figures">
+  <div class="fact"><b>₹87.22 L Cr</b><span>Industry AAUM (Q2 FY27)</span></div>
+  <div class="fact"><b>14 AMCs</b><span>12 peers, Edelweiss &amp; PPFAS</span></div>
+  <div class="fact"><b>19.2%</b><span>Top 5Y Direct CAGR (HDFC)</span></div>
+  <div class="fact"><b>₹25–₹100</b><span>Typical minimum SIP</span></div>
+</section>
+
+<section>
+  <h2>Flagship diversified equity funds ranked by 5Y return</h2>
+  <p class="note-line">No single “AMC return” exists. This table compares each AMC’s core diversified equity Direct-Plan Growth fund as of 17–20 Dec 2026, noting where Nippon India (Multi Cap) and Mirae Asset (Large &amp; Midcap) differ from Flexi Cap.</p>
+  <div class="pan-container">
+    <table>
+      <thead>
+        <tr>
+          <th>AMC &amp; flagship fund</th>
+          <th>5Y CAGR</th>
+          <th>10Y CAGR</th>
+          <th>TER · Min SIP</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1. HDFC Flexi Cap<span class="meta">Flexi Cap · <a href="https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth" target="_blank" rel="noopener noreferrer">Groww</a></span></td>
+          <td class="num">19.2%<span class="meta">Rank #1</span></td>
+          <td class="num">17.4%<span class="meta"><a href="https://www.valueresearchonline.com/funds/16026/hdfc-flexi-cap-fund-direct-plan/" target="_blank" rel="noopener noreferrer">VRO</a></span></td>
+          <td class="num">0.73% · ₹100<span class="meta"><a href="https://www.hdfcfund.com/explore/mutual-funds/hdfc-flexi-cap-fund/direct" target="_blank" rel="noopener noreferrer">AMC</a></span></td>
+        </tr>
+        <tr>
+          <td>2. Nippon India Multi Cap<span class="meta">Multi Cap · <a href="https://groww.in/mutual-funds/nippon-india-multi-cap-fund-direct-growth" target="_blank" rel="noopener noreferrer">Groww</a></span></td>
+          <td class="num">17.3%<span class="meta">Rank #3</span></td>
+          <td class="num">16.6%<span class="meta"><a href="https://www.valueresearchonline.com/funds/16068/nippon-india-multi-cap-fund-direct-plan/" target="_blank" rel="noopener noreferrer">VRO</a></span></td>
+          <td class="num">0.84% · ₹100<span class="meta"><a href="https://m.economictimes.com/nippon-india-multi-cap-fund-direct-plan/mffactsheet/schemeid-16068.cms" target="_blank" rel="noopener noreferrer">ET</a></span></td>
+        </tr>
+        <tr>
+          <td>3. ICICI Pru Flexi Cap<span class="meta">Flexi Cap · Jul 2021</span></td>
+          <td class="num">16.73%<span class="meta"><a href="https://www.valueresearchonline.com/funds/41525/icici-prudential-flexi-cap-fund-direct-plan/" target="_blank" rel="noopener noreferrer">VRO</a></span></td>
+          <td class="num">N/A<span class="meta">&lt;10Y old</span></td>
+          <td class="num">0.86% · ₹100<span class="meta"><a href="https://www.advisorkhoj.com/mutual-funds-research/ICICI-Prudential-Flexi-Cap-Fund-Direct-Plan-Growth" target="_blank" rel="noopener noreferrer">AdvK</a></span></td>
+        </tr>
+        <tr>
+          <td>4. Edelweiss Flexi Cap <span class="tag tag--info">Baseline</span><span class="meta">Flexi Cap · <a href="https://groww.in/mutual-funds/edelweiss-economic-resurgence-fund-direct-growth" target="_blank" rel="noopener noreferrer">Groww</a></span></td>
+          <td class="num">14.4%<span class="meta">Rank #10</span></td>
+          <td class="num">16.8%<span class="meta"><a href="https://www.valueresearchonline.com/funds/29263/edelweiss-flexi-cap-fund-direct-plan/" target="_blank" rel="noopener noreferrer">VRO</a></span></td>
+          <td class="num">0.73% · ₹100<span class="meta"><a href="https://m.economictimes.com/edelweiss-flexi-cap-fund-direct-plan/mffactsheet/schemeid-29263.cms" target="_blank" rel="noopener noreferrer">ET</a></span></td>
+        </tr>
+        <tr>
+          <td>5. ABSL Flexi Cap<span class="meta">Flexi Cap · <a href="https://groww.in/mutual-funds/birla-sun-life-equity-fund-direct-growth" target="_blank" rel="noopener noreferrer">Groww</a></span></td>
+          <td class="num">13.70%<span class="meta"><a href="https://m.economictimes.com/aditya-birla-sun-life-flexi-cap-fund-direct-plan/mffactsheet/schemeid-15741.cms" target="_blank" rel="noopener noreferrer">ET</a></span></td>
+          <td class="num">Unverified<span class="meta">No Direct</span></td>
+          <td class="num">0.88% · ₹100<span class="meta"><a href="https://www.valueresearchonline.com/funds/15741/aditya-birla-sun-life-flexi-cap-fund-direct-plan/" target="_blank" rel="noopener noreferrer">VRO</a></span></td>
+        </tr>
+        <tr>
+          <td>6. Kotak Flexicap<span class="meta">Flexi Cap · <a href="https://dhan.co/mutual-funds/kotak-flexicap-fund-direct-growth/" target="_blank" rel="noopener noreferrer">Dhan</a></span></td>
+          <td class="num">12.89%<span class="meta">18 Dec</span></td>
+          <td class="num">Unverified<span class="meta">No Direct</span></td>
+          <td class="num">0.67% · ₹100<span class="meta"><a href="https://www.valueresearchonline.com/funds/17140/kotak-flexicap-fund-direct-plan/" target="_blank" rel="noopener noreferrer">VRO</a></span></td>
+        </tr>
+        <tr>
+          <td>7. PPFAS Flexi Cap <span class="tag tag--pos">Ref</span><span class="meta">Flexi Cap · <a href="https://www.valueresearchonline.com/funds/19701/parag-parikh-flexi-cap-fund-direct-plan/" target="_blank" rel="noopener noreferrer">VRO</a></span></td>
+          <td class="num">12.51%<span class="meta">20 Dec</span></td>
+          <td class="num">17.9%<span class="meta">Rank #1</span></td>
+          <td class="num">0.68% · ₹1,000<span class="meta"><a href="https://groww.in/mutual-funds/parag-parikh-long-term-value-fund-direct-growth" target="_blank" rel="noopener noreferrer">Groww</a></span></td>
+        </tr>
+        <tr>
+          <td>8. DSP Flexi Cap<span class="meta">Flexi Cap · <a href="https://groww.in/mutual-funds/dsp-blackrock-equity-fund-direct-growth" target="_blank" rel="noopener noreferrer">Groww</a></span></td>
+          <td class="num">11.7%<span class="meta"><a href="https://www.advisorkhoj.com/mutual-funds-research/DSP-Flexi-Cap-Fund-Direct-Plan-Growth" target="_blank" rel="noopener noreferrer">AdvK</a></span></td>
+          <td class="num">15.5%<span class="meta">Rank #5</span></td>
+          <td class="num">0.87% · ₹100<span class="meta"><a href="https://m.economictimes.com/dsp-flexi-cap-fund-direct-plan/mffactsheet/schemeid-16386.cms" target="_blank" rel="noopener noreferrer">ET</a></span></td>
+        </tr>
+        <tr>
+          <td>9. Mirae Large &amp; Midcap<span class="meta">L&amp;M · <a href="https://groww.in/mutual-funds/mirae-asset-large-midcap-fund-direct-growth" target="_blank" rel="noopener noreferrer">Groww</a></span></td>
+          <td class="num">11.60%<span class="meta"><a href="https://m.economictimes.com/mirae-asset-large-midcap-fund-direct-plan/mffactsheet/schemeid-16563.cms" target="_blank" rel="noopener noreferrer">ET</a></span></td>
+          <td class="num">Unverified<span class="meta">No Direct</span></td>
+          <td class="num">0.83% · ₹99<span class="meta"><a href="https://www.miraeassetmf.co.in/mutual-fund-scheme/equity-fund/mirae-asset-large-and-midcap-fund" target="_blank" rel="noopener noreferrer">AMC</a></span></td>
+        </tr>
+        <tr>
+          <td>10. Bandhan Flexi Cap<span class="meta">Flexi Cap · <a href="https://groww.in/mutual-funds/idfc-premier-equity-fund-direct-growth" target="_blank" rel="noopener noreferrer">Groww</a></span></td>
+          <td class="num">11.0%<span class="meta"><a href="https://dhan.co/mutual-funds/bandhan-flexi-cap-fund-direct-growth/" target="_blank" rel="noopener noreferrer">Dhan</a></span></td>
+          <td class="num">12.8%<span class="meta">Rank #20</span></td>
+          <td class="num">1.52% · ₹100<span class="meta"><a href="https://m.economictimes.com/bandhan-flexi-cap-fund-direct-plan/mffactsheet/schemeid-16501.cms" target="_blank" rel="noopener noreferrer">ET</a></span></td>
+        </tr>
+        <tr>
+          <td>11. Axis Flexi Cap<span class="meta">Flexi Cap · Nov 2017</span></td>
+          <td class="num">10.61%<span class="meta"><a href="https://dhan.co/mutual-funds/axis-flexi-cap-fund-direct-growth/" target="_blank" rel="noopener noreferrer">Dhan</a></span></td>
+          <td class="num">N/A<span class="meta">&lt;10Y old</span></td>
+          <td class="num">0.83% · ₹100<span class="meta"><a href="https://www.axismf.com/mutual-funds/equity-funds/axis-flexi-cap-fund/ml-dg/direct" target="_blank" rel="noopener noreferrer">AMC</a></span></td>
+        </tr>
+        <tr>
+          <td>12. Tata Flexi Cap<span class="meta">Flexi Cap · Sep 2018</span></td>
+          <td class="num">10.12%<span class="meta"><a href="https://dhan.co/mutual-funds/tata-flexi-cap-fund-direct-growth/" target="_blank" rel="noopener noreferrer">Dhan</a></span></td>
+          <td class="num">N/A<span class="meta">&lt;10Y old</span></td>
+          <td class="num">0.88% · ₹100<span class="meta"><a href="https://www.tatamutualfund.com/mutual-funds/tata-flexi-cap-fund-direct-growth" target="_blank" rel="noopener noreferrer">AMC</a></span></td>
+        </tr>
+        <tr>
+          <td>13. SBI Flexicap<span class="meta">Flexi Cap · <a href="https://groww.in/mutual-funds/sbi-flexicap-fund-direct-growth" target="_blank" rel="noopener noreferrer">Groww</a></span></td>
+          <td class="num">10.1%<span class="meta">Rank #36</span></td>
+          <td class="num">13.5%<span class="meta"><a href="https://www.valueresearchonline.com/funds/17514/sbi-flexicap-fund-direct-plan/" target="_blank" rel="noopener noreferrer">VRO</a></span></td>
+          <td class="num">1.22% · ₹500<span class="meta"><a href="https://www.policybazaar.com/mutual-funds/sbi-mutual-fund/sbi-flexicap-fund-direct-growth/" target="_blank" rel="noopener noreferrer">PB</a></span></td>
+        </tr>
+        <tr>
+          <td>14. UTI Flexi Cap<span class="meta">Flexi Cap · <a href="https://scripbox.com/mutual-fund/uti-flexi-cap-fund-direct-growth" target="_blank" rel="noopener noreferrer">Scripbox</a></span></td>
+          <td class="num">6.33%<span class="meta"><a href="https://dhan.co/mutual-funds/uti-flexi-cap-fund-direct-growth/" target="_blank" rel="noopener noreferrer">Dhan</a></span></td>
+          <td class="num">13.44%<span class="meta"><a href="https://scripbox.com/mutual-fund/uti-flexi-cap-fund-direct-growth" target="_blank" rel="noopener noreferrer">Scripbox</a></span></td>
+          <td class="num">1.15% · ₹25<span class="meta"><a href="https://www.utimf.com/mutual-funds/uti-flexi-cap-fund-formerly-known-uti-equity-fund" target="_blank" rel="noopener noreferrer">AMC</a></span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <figure class="lumi-card">
+    <div>
+      <h2>Fund-house scale in Q2 FY27 (AAUM)</h2>
+      <div class="legend">
+        <span><span class="dot" style="background:var(--data-1)"></span>Peer / Reference AMC</span>
+        <span><span class="dot" style="background:var(--data-3)"></span>Edelweiss baseline</span>
+      </div>
+    </div>
+    <div class="bars" aria-label="AMFI Q2 FY27 AAUM in lakh crore rupees">
+      <div class="bar-item"><div class="bar-head"><span>SBI Mutual Fund</span><span class="tnum">₹13.10 L Cr</span></div><div class="bar-fill" style="width:100%"></div></div>
+      <div class="bar-item"><div class="bar-head"><span>ICICI Prudential</span><span class="tnum">₹11.56 L Cr</span></div><div class="bar-fill" style="width:88.3%"></div></div>
+      <div class="bar-item"><div class="bar-head"><span>HDFC Mutual Fund</span><span class="tnum">₹9.69 L Cr</span></div><div class="bar-fill" style="width:74.0%"></div></div>
+      <div class="bar-item"><div class="bar-head"><span>Nippon India</span><span class="tnum">₹7.87 L Cr</span></div><div class="bar-fill" style="width:60.1%"></div></div>
+      <div class="bar-item"><div class="bar-head"><span>Kotak Mahindra</span><span class="tnum">₹6.14 L Cr</span></div><div class="bar-fill" style="width:46.9%"></div></div>
+      <div class="bar-item"><div class="bar-head"><span>Aditya Birla Sun Life</span><span class="tnum">₹4.42 L Cr</span></div><div class="bar-fill" style="width:33.7%"></div></div>
+      <div class="bar-item"><div class="bar-head"><span>UTI Mutual Fund</span><span class="tnum">₹4.02 L Cr</span></div><div class="bar-fill" style="width:30.7%"></div></div>
+      <div class="bar-item"><div class="bar-head"><span>Axis Mutual Fund</span><span class="tnum">₹3.83 L Cr</span></div><div class="bar-fill" style="width:29.2%"></div></div>
+      <div class="bar-item"><div class="bar-head"><span>DSP Mutual Fund</span><span class="tnum">₹2.44 L Cr</span></div><div class="bar-fill" style="width:18.6%"></div></div>
+      <div class="bar-item"><div class="bar-head"><span>Mirae Asset</span><span class="tnum">₹2.37 L Cr</span></div><div class="bar-fill" style="width:18.1%"></div></div>
+      <div class="bar-item"><div class="bar-head"><span>Tata Mutual Fund</span><span class="tnum">₹2.36 L Cr</span></div><div class="bar-fill" style="width:18.0%"></div></div>
+      <div class="bar-item"><div class="bar-head"><span>Bandhan Mutual Fund</span><span class="tnum">₹2.18 L Cr</span></div><div class="bar-fill" style="width:16.6%"></div></div>
+      <div class="bar-item"><div class="bar-head"><span>Edelweiss (baseline)</span><span class="tnum">₹1.77 L Cr</span></div><div class="bar-fill bar-fill--base" style="width:13.5%"></div></div>
+      <div class="bar-item"><div class="bar-head"><span>PPFAS (reference)</span><span class="tnum">₹1.69 L Cr</span></div><div class="bar-fill" style="width:12.9%"></div></div>
+    </div>
+    <figcaption>Excludes domestic FoFs; includes overseas FoFs. Source: <a href="https://portal.amfiindia.com/AUMReport_Rpt_Po.aspx?dtAUM=01-Jul-2026&qt=July%20-%20September%202026&rpt=fwise" target="_blank" rel="noopener noreferrer">AMFI Q2 FY27 (Jul–Sep 2026)</a>.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h2>Risk metrics, fees, and entry rules</h2>
+  <div class="lumi-card" style="gap:0;padding-block:10px;">
+    <details class="lumi-fold" open>
+      <summary>3Y risk-adjusted profile (top &amp; baseline funds) <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="fold-body">
+        <div class="fold-row"><b>PPFAS Flexi Cap:</b> Lowest volatility (SD 10.75, Beta 0.62, Sharpe 0.72, Sortino 1.10, Alpha 3.65). <a href="https://groww.in/mutual-funds/parag-parikh-long-term-value-fund-direct-growth" target="_blank" rel="noopener noreferrer">Groww</a></div>
+        <div class="fold-row"><b>HDFC Flexi Cap:</b> Strongest risk-adjusted return (Beta 0.85, Sharpe 0.82, Alpha 6.12, Sortino 1.02). Manager Amit Ganatra since Feb 2026. <a href="https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth" target="_blank" rel="noopener noreferrer">Groww</a></div>
+        <div class="fold-row"><b>Edelweiss Flexi Cap:</b> Market-aligned volatility (SD 16.62, Beta 1.00, Sharpe 0.63, Alpha 3.81). <a href="https://groww.in/mutual-funds/edelweiss-economic-resurgence-fund-direct-growth" target="_blank" rel="noopener noreferrer">Groww</a></div>
+        <div class="fold-row"><b>ICICI Pru Flexi Cap:</b> Beta 0.97, Sharpe 0.67, Alpha 4.68. <b>ABSL:</b> Beta 0.93, Sharpe 0.71, Alpha 4.76. <a href="https://groww.in/mutual-funds/icici-prudential-flexi-cap-fund-direct-growth" target="_blank" rel="noopener noreferrer">Groww</a></div>
+        <div class="fold-row"><b>Lower 3Y Sharpe:</b> Nippon Multi Cap (0.51), Bandhan (0.51), Mirae L&amp;M (0.48), DSP (0.47), Tata (0.37), SBI (0.34).</div>
+      </div>
+    </details>
+    <details class="lumi-fold">
+      <summary>TER vs. BER reporting split &amp; lump-sum minimums <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="fold-body">
+        <div class="fold-row"><b>BER vs. TER:</b> Late-2026 Indian trackers split between Total Expense Ratio (TER, incl. GST) and Base Expense Ratio (BER). Table uses Direct TER; BER examples: Edelweiss 0.43%, Kotak/PPFAS 0.52%, HDFC 0.56%, Tata 0.57%, Nippon 0.58%, DSP/Axis 0.61%, ICICI 0.63%, ABSL 0.68%, SBI 0.71%, UTI 0.94%.</div>
+        <div class="fold-row"><b>Minimum lump sum:</b> ₹100 for HDFC, Nippon, Edelweiss, ABSL, Kotak, DSP, Axis, and UTI (older ET sheets show ₹5,000 for UTI; ICICI shows ₹100 on VRO/Groww vs. ₹5,000 on Advisorkhoj). ₹1,000 for PPFAS, Bandhan, and SBI. ₹5,000 for Mirae L&amp;M and Tata.</div>
+        <div class="fold-row"><b>Exit loads &amp; gaps:</b> Axis charges nil; SBI 0.10% (30d); Tata 0.50% (30d); Edelweiss/ABSL 1% (90d); PPFAS 2% (365d) / 1% (730d). Direct 10Y CAGR could not be verified for Kotak (Regular 10Y: 13.46%), ABSL, or Mirae L&amp;M.</div>
+      </div>
+    </details>
+  </div>
+</section>
+
+<section>
+  <h2>Standout non-Flexi-Cap wealth builders</h2>
+  <div class="lumi-card" style="gap:0;padding-block:12px;">
+    <div class="dense-row">
+      <div class="dense-lead"><b>Bandhan Small Cap</b><span class="meta">AUM ₹38,708 Cr · TER 0.65%–0.69% · Min SIP ₹100 · <a href="https://www.advisorkhoj.com/mutual-funds-research/Bandhan-Small-Cap-Fund-Direct-Plan-Growth" target="_blank" rel="noopener noreferrer">AdvK</a></span></div>
+      <div class="dense-stat">20.17%<span class="meta">5Y CAGR</span></div>
+    </div>
+    <div class="dense-row">
+      <div class="dense-lead"><b>HDFC Mid Cap</b><span class="meta">AUM ₹1,09,848 Cr · TER 0.74% · Min SIP ₹100 · <a href="https://dhan.co/mutual-funds/hdfc-midcap-opportunities-fund-direct-growth/" target="_blank" rel="noopener noreferrer">Dhan</a></span></div>
+      <div class="dense-stat">19.69%<span class="meta">5Y CAGR</span></div>
+    </div>
+    <div class="dense-row">
+      <div class="dense-lead"><b>Edelweiss Mid Cap</b><span class="meta">AUM ₹20,753 Cr · TER 0.69% · Sharpe 0.72 · <a href="https://www.valueresearchonline.com/funds/16586/edelweiss-mid-cap-fund-direct-plan/" target="_blank" rel="noopener noreferrer">VRO</a></span></div>
+      <div class="dense-stat">18.46%<span class="meta">5Y CAGR</span></div>
+    </div>
+    <div class="dense-row">
+      <div class="dense-lead"><b>Nippon India Small Cap</b><span class="meta">AUM ₹76,903 Cr · 10Y 21.16% · <a href="https://www.investt.in/blog/nippon-india-small-cap-vs-bandhan-small-cap/" target="_blank" rel="noopener noreferrer">Investt</a></span></div>
+      <div class="dense-stat">17.86%<span class="meta">5Y CAGR</span></div>
+    </div>
+    <div class="dense-row">
+      <div class="dense-lead"><b>SBI Contra</b><span class="meta">AUM ₹48,040 Cr · TER 0.87% · Min SIP ₹500 · <a href="https://www.livemint.com/market/market-stats/mutual-funds-sbi-contra-fund-direct-growth-mf001389" target="_blank" rel="noopener noreferrer">Mint</a></span></div>
+      <div class="dense-stat">14.76%<span class="meta">5Y CAGR</span></div>
+    </div>
+    <div class="dense-row">
+      <div class="dense-lead"><b>ICICI Pru Balanced Advantage</b><span class="meta">AUM ₹77,495 Cr · TER 1.02% · SD 9.00% · <a href="https://m.economictimes.com/icici-prudential-balanced-advantage-fund-direct-plan/mffactsheet/schemeid-15829.cms" target="_blank" rel="noopener noreferrer">ET</a></span></div>
+      <div class="dense-stat">11.51%<span class="meta">5Y CAGR</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Cost of investing, intermediaries &amp; beginner risk guardrails</h2>
+  <div class="callout callout--info" style="margin-bottom:16px;">
+    <span class="callout-title">Do you need an intermediary? No.</span>
+    <span>Investors can buy <b>Direct Plans</b> directly with zero distributor commission through AMC websites/apps, CAMS or KFintech portals, or <a href="https://www.mfcentral.com/" target="_blank" rel="noopener noreferrer">MFCentral</a> (the unified platform built by CAMS &amp; KFintech with AMFI <a href="https://www.kfintech.com/kfintech-and-cams-launch-new-platform-mf-central-for-mutual-funds-investor/" target="_blank" rel="noopener noreferrer">info</a>). Regular Plans route the same fund through a distributor and charge a higher ongoing TER to fund trail commissions.</span>
+  </div>
+  <div class="pan-container" style="margin-bottom:16px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Cost / tax item</th>
+          <th>Typical rate</th>
+          <th>When it applies</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Entry load</td>
+          <td class="num">Nil</td>
+          <td>Banned on all MF schemes since 1 Aug 2009 (<a href="https://www.sebi.gov.in/legal/circulars/jun-2009/mutual-funds-empowering-investors-through-transparency-in-payment-of-commission-and-load-structure_4626.html" target="_blank" rel="noopener noreferrer">SEBI circular</a>).</td>
+        </tr>
+        <tr>
+          <td>Stamp duty</td>
+          <td class="num">0.005%</td>
+          <td>Deducted on purchases (lump sum, SIP, switch-in) since 1 Jul 2020; none on redemption (<a href="https://groww.in/blog/stamp-duty-on-mutual-fund-investors" target="_blank" rel="noopener noreferrer">details</a>).</td>
+        </tr>
+        <tr>
+          <td>Ongoing TER</td>
+          <td class="num">0.67%–1.52%</td>
+          <td>Direct-plan range above; deducted daily inside NAV. Regular plans add ~0.78%–1.00% on flagged peers.</td>
+        </tr>
+        <tr>
+          <td>Exit load</td>
+          <td class="num">~0%–1%</td>
+          <td>Scheme-specific; commonly 1% within 1 year on equity, nil after (Axis nil; PPFAS 2% / 1% up to 730d).</td>
+        </tr>
+        <tr>
+          <td>Capital gains tax</td>
+          <td class="num">Varies</td>
+          <td>Separate tax on realized gains (or annual interest/IDCW). See the full FY 2026–27 comparison vs. FDs below.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="lumi-card" style="gap:12px;">
+    <p style="font-size:14px;line-height:20px;margin:0;"><b>Temporary drawdowns vs. wiping out capital:</b> Diversified equity funds hold baskets of dozens of regulated businesses, not a single issuer. Broad market falls of 20%–30% feel alarming but are usually temporary mark-to-market swings rather than permanent total loss—the main risk to beginners is panic-selling before recovery.</p>
+    <ul class="check" aria-label="Beginner checklist before scaling up">
+      <li><span class="check-box" aria-hidden="true"></span><span class="check-main"><span class="check-title">Separate your emergency buffer from growth capital</span><span class="check-sub">Keep sleep-well cash and near-term expenses in liquid or bank instruments so you are never forced to redeem equity in a downturn.</span></span></li>
+      <li><span class="check-box" aria-hidden="true"></span><span class="check-main"><span class="check-title">Start with tiny SIPs first</span><span class="check-sub">Test ₹100–₹500 monthly SIPs to experience live NAV swings, stamp duty deductions, and statements before scaling up.</span></span></li>
+      <li><span class="check-box" aria-hidden="true"></span><span class="check-main"><span class="check-title">Pre-commit rules for 20%–30% drops</span><span class="check-sub">Decide in writing now to keep SIPs running during drawdowns and sell only if your goal date arrives or the fund mandate breaks.</span></span></li>
+      <li><span class="check-box" aria-hidden="true"></span><span class="check-main"><span class="check-title">Measure against your own horizon</span><span class="check-sub">Ignore HNI portfolios and 1-year leaderboards; track progress against your personal time horizon and liquidity needs.</span></span></li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>How taxes work: Mutual Funds vs Fixed Deposits (FY 2026–27 / Income-tax Act, 2025)</h2>
+  <p class="note-line">Effective 1 April 2026, the Income-tax Act, 2025 governs Indian taxation. Mutual fund growth options defer tax until sale, while FD interest and IDCW dividends are taxed annually (<a href="https://www.tatamutualfund.com/blogs/equity-mutual-fund-taxation-2026-stcg-ltcg-and-dividend-income-explained" target="_blank" rel="noopener noreferrer">Tata MF</a>).</p>
+  <div class="pan-container" style="margin-bottom:16px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Instrument / payout</th>
+          <th>Short-term / slab</th>
+          <th>Long-term &amp; TDS rule</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Qualifying Equity MFs<span class="meta">&ge;65% Indian equity</span></td>
+          <td class="num">20% (&le;12 mo)<span class="meta">+4% cess</span></td>
+          <td>12.5% LTCG (&gt;12 mo) above ₹1.25 L/yr exemption (+4% cess). No TDS for residents (<a href="https://www.tatamutualfund.com/blogs/equity-mutual-fund-taxation-2026-stcg-ltcg-and-dividend-income-explained" target="_blank" rel="noopener noreferrer">Tata MF</a>).</td>
+        </tr>
+        <tr>
+          <td>Debt / Specified MFs<span class="meta">Bought &ge;1 Apr 2023</span></td>
+          <td class="num">Slab rate<span class="meta">Any tenure</span></td>
+          <td>No LTCG or indexation (<a href="https://www.financialexpress.com/money/budget-2027-will-investors-get-relief-from-12-5-ltcg-and-20-stcg-tax-4413296/" target="_blank" rel="noopener noreferrer">FE</a>). Legacy pre-Apr 2023 units sold &ge;23 Jul 2024: 12.5% LTCG after 24 mo without indexation (<a href="https://www.etmoney.com/learn/mutual-funds/taxation-in-mutual-funds/" target="_blank" rel="noopener noreferrer">ET Money</a>).</td>
+        </tr>
+        <tr>
+          <td>Other Hybrid / Gold / Silver / Int’l MFs<span class="meta">Outside specified rule</span></td>
+          <td class="num">Slab rate<span class="meta">&le;24 mo</span></td>
+          <td>12.5% LTCG without indexation after 24 mo (sales on/after 1 Apr 2025; <a href="https://www.etmoney.com/learn/mutual-funds/taxation-in-mutual-funds/" target="_blank" rel="noopener noreferrer">ET Money</a>).</td>
+        </tr>
+        <tr>
+          <td>Dividends (IDCW)<span class="meta">Any mutual fund</span></td>
+          <td class="num">Slab rate<span class="meta">Year received</span></td>
+          <td>10% TDS if annual payout exceeds ₹10,000/yr per AMC (<a href="https://www.merasip.com/resources/taxation" target="_blank" rel="noopener noreferrer">MeraSIP</a>; <a href="https://www.tatamutualfund.com/blogs/equity-mutual-fund-taxation-2026-stcg-ltcg-and-dividend-income-explained" target="_blank" rel="noopener noreferrer">Tata MF</a>).</td>
+        </tr>
+        <tr>
+          <td>Bank Fixed Deposits<span class="meta">Accrual basis</span></td>
+          <td class="num">Slab rate<span class="meta">Taxed yearly</span></td>
+          <td>No capital-gains deferral. 10% TDS above ₹50,000/yr general (₹1,00,000/yr seniors); file unified <b>Form 121</b> (replaces 15G/15H) under Income-tax Act, 2025 if tax liability is nil (<a href="https://suryoday.bank.in/blogs/tds-on-fixed-deposit-interest/" target="_blank" rel="noopener noreferrer">Suryoday</a>; <a href="https://indianbank.bank.in/en/what-is-form-121-a-simple-guide-to-avoiding-unnecessary-tds" target="_blank" rel="noopener noreferrer">Indian Bank</a>).</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="lumi-card" style="gap:0;padding-block:12px;">
+    <div class="dense-row"><div class="dense-lead"><b>No TDS on resident MF capital gains</b><span class="meta">Advance tax still applies if total net tax payable for the year is &ge;₹10,000. <a href="https://www.merasip.com/resources/taxation" target="_blank" rel="noopener noreferrer">MeraSIP</a></span></div></div>
+    <div class="dense-row"><div class="dense-lead"><b>Growth vs. IDCW</b><span class="meta">Growth compounds untaxed until redemption; IDCW creates annual slab-rate payouts. <a href="https://www.tatamutualfund.com/blogs/equity-mutual-fund-taxation-2026-stcg-ltcg-and-dividend-income-explained" target="_blank" rel="noopener noreferrer">Tata MF</a></span></div></div>
+    <div class="dense-row"><div class="dense-lead"><b>SIP FIFO holding-period rule</b><span class="meta">First-In, First-Out: each monthly SIP instalment is a separate lot with its own 12- or 24-month clock. <a href="https://www.etmoney.com/learn/mutual-funds/taxation-in-mutual-funds/" target="_blank" rel="noopener noreferrer">ET Money</a></span></div></div>
+    <div class="dense-row"><div class="dense-lead"><b>New-regime rebate caveat</b><span class="meta">The rebate (up to ₹60,000 for normal income &le;₹12 L) does <b>not</b> cancel special-rate equity STCG (20%) or LTCG (12.5%), though unused basic exemption may apply. <a href="https://www.livemint.com/money/personal-finance/budget-2026-how-rs-1-25-lakh-ltcg-tax-limit-and-exclusion-from-87a-rebate-hurt-salaried-mutual-fund-investors-11768983651920.html" target="_blank" rel="noopener noreferrer">Mint</a> · <a href="https://taxgarden.in/blog/section-87a-rebate-ay-2026-27-eligibility-limit" target="_blank" rel="noopener noreferrer">Tax Garden</a></span></div></div>
+    <div class="dense-row"><div class="dense-lead"><b>Securities Transaction Tax (STT)</b><span class="meta">~0.001% automatically deducted on equity and equity-oriented hybrid fund redemptions; nil on debt funds. <a href="https://www.axismaxlife.com/blog/tax-savings/tax-on-mutual-fund" target="_blank" rel="noopener noreferrer">Axis Max Life</a></span></div></div>
+  </div>
+</section>
+
+<section>
+  <h2>Practical takeaways for small SIP investors</h2>
+  <div class="dual">
+    <div>
+      <span class="tag tag--pos">Direct vs. Regular</span>
+      <p>Direct plans strip out distributor commissions. Observed TER gaps run <b>0.78%–1.00%</b> per year on flagship funds (Nippon 0.84% vs. 1.62%; Kotak 0.67% vs. 1.45%–1.49%; DSP 0.87% vs. 1.87%), compounding meaningfully over a decade.</p>
+    </div>
+    <div>
+      <span class="tag">Scheme over brand</span>
+      <p>AMC size does not predict equity returns. SBI leads total AAUM yet its Flexicap ranks #36 over 5Y while SBI Contra outperforms it; Bandhan’s Flexi Cap trails peers while its Small Cap leads at 20.17% 5Y CAGR.</p>
+    </div>
+  </div>
+</section>
+
+<div class="callout callout--warn">
+  <span class="callout-title">Past returns do not guarantee future performance</span>
+  <span>Mutual fund investments carry market risk. Verify live TER/BER, scheme mandate changes, and exit loads on official AMC factsheets before investing; unverified 10Y Direct figures are flagged rather than extrapolated.</span>
+</div>
+
+<section>
+  <h2>Sources</h2>
+  <ol class="sources">
+    <li><a href="https://portal.amfiindia.com/AUMReport_Rpt_Po.aspx?dtAUM=01-Jul-2026&qt=July%20-%20September%202026&rpt=fwise" target="_blank" rel="noopener noreferrer">AMFI — Fund-wise Average AUM, Q2 FY27 (Jul–Sep 2026)</a></li>
+    <li><a href="https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth" target="_blank" rel="noopener noreferrer">Groww — HDFC Flexi Cap Fund Direct Plan Growth</a> · <a href="https://www.valueresearchonline.com/funds/16026/hdfc-flexi-cap-fund-direct-plan/" target="_blank" rel="noopener noreferrer">VRO</a> · <a href="https://www.hdfcfund.com/explore/mutual-funds/hdfc-flexi-cap-fund/direct" target="_blank" rel="noopener noreferrer">HDFC MF</a></li>
+    <li><a href="https://groww.in/mutual-funds/nippon-india-multi-cap-fund-direct-growth" target="_blank" rel="noopener noreferrer">Groww — Nippon India Multi Cap Fund Direct</a> · <a href="https://www.valueresearchonline.com/funds/16068/nippon-india-multi-cap-fund-direct-plan/" target="_blank" rel="noopener noreferrer">VRO</a> · <a href="https://m.economictimes.com/nippon-india-multi-cap-fund-direct-plan/mffactsheet/schemeid-16068.cms" target="_blank" rel="noopener noreferrer">Economic Times</a></li>
+    <li><a href="https://www.valueresearchonline.com/funds/41525/icici-prudential-flexi-cap-fund-direct-plan/" target="_blank" rel="noopener noreferrer">VRO — ICICI Prudential Flexi Cap Direct</a> · <a href="https://groww.in/mutual-funds/icici-prudential-flexi-cap-fund-direct-growth" target="_blank" rel="noopener noreferrer">Groww</a> · <a href="https://www.advisorkhoj.com/mutual-funds-research/ICICI-Prudential-Flexi-Cap-Fund-Direct-Plan-Growth" target="_blank" rel="noopener noreferrer">Advisorkhoj</a></li>
+    <li><a href="https://groww.in/mutual-funds/edelweiss-economic-resurgence-fund-direct-growth" target="_blank" rel="noopener noreferrer">Groww — Edelweiss Flexi Cap Fund Direct</a> · <a href="https://www.valueresearchonline.com/funds/29263/edelweiss-flexi-cap-fund-direct-plan/" target="_blank" rel="noopener noreferrer">VRO</a> · <a href="https://m.economictimes.com/edelweiss-flexi-cap-fund-direct-plan/mffactsheet/schemeid-29263.cms" target="_blank" rel="noopener noreferrer">Economic Times</a></li>
+    <li><a href="https://groww.in/mutual-funds/birla-sun-life-equity-fund-direct-growth" target="_blank" rel="noopener noreferrer">Groww — ABSL Flexi Cap Direct</a> · <a href="https://m.economictimes.com/aditya-birla-sun-life-flexi-cap-fund-direct-plan/mffactsheet/schemeid-15741.cms" target="_blank" rel="noopener noreferrer">ET</a> · <a href="https://www.valueresearchonline.com/funds/15741/aditya-birla-sun-life-flexi-cap-fund-direct-plan/" target="_blank" rel="noopener noreferrer">VRO</a></li>
+    <li><a href="https://dhan.co/mutual-funds/kotak-flexicap-fund-direct-growth/" target="_blank" rel="noopener noreferrer">Dhan — Kotak Flexicap Fund Direct</a> · <a href="https://www.valueresearchonline.com/funds/17140/kotak-flexicap-fund-direct-plan/" target="_blank" rel="noopener noreferrer">VRO</a></li>
+    <li><a href="https://www.valueresearchonline.com/funds/19701/parag-parikh-flexi-cap-fund-direct-plan/" target="_blank" rel="noopener noreferrer">VRO — Parag Parikh Flexi Cap Direct</a> · <a href="https://groww.in/mutual-funds/parag-parikh-long-term-value-fund-direct-growth" target="_blank" rel="noopener noreferrer">Groww</a></li>
+    <li><a href="https://groww.in/mutual-funds/dsp-blackrock-equity-fund-direct-growth" target="_blank" rel="noopener noreferrer">Groww — DSP Flexi Cap Direct</a> · <a href="https://www.advisorkhoj.com/mutual-funds-research/DSP-Flexi-Cap-Fund-Direct-Plan-Growth" target="_blank" rel="noopener noreferrer">Advisorkhoj</a> · <a href="https://m.economictimes.com/dsp-flexi-cap-fund-direct-plan/mffactsheet/schemeid-16386.cms" target="_blank" rel="noopener noreferrer">ET</a></li>
+    <li><a href="https://groww.in/mutual-funds/mirae-asset-large-midcap-fund-direct-growth" target="_blank" rel="noopener noreferrer">Groww — Mirae Asset Large &amp; Midcap Direct</a> · <a href="https://www.miraeassetmf.co.in/mutual-fund-scheme/equity-fund/mirae-asset-large-and-midcap-fund" target="_blank" rel="noopener noreferrer">Mirae Asset MF</a> · <a href="https://m.economictimes.com/mirae-asset-large-midcap-fund-direct-plan/mffactsheet/schemeid-16563.cms" target="_blank" rel="noopener noreferrer">ET</a></li>
+    <li><a href="https://groww.in/mutual-funds/idfc-premier-equity-fund-direct-growth" target="_blank" rel="noopener noreferrer">Groww — Bandhan Flexi Cap Direct</a> · <a href="https://m.economictimes.com/bandhan-flexi-cap-fund-direct-plan/mffactsheet/schemeid-16501.cms" target="_blank" rel="noopener noreferrer">ET</a> · <a href="https://dhan.co/mutual-funds/bandhan-flexi-cap-fund-direct-growth/" target="_blank" rel="noopener noreferrer">Dhan</a></li>
+    <li><a href="https://www.axismf.com/mutual-funds/equity-funds/axis-flexi-cap-fund/ml-dg/direct" target="_blank" rel="noopener noreferrer">Axis MF — Axis Flexi Cap Direct</a> · <a href="https://dhan.co/mutual-funds/axis-flexi-cap-fund-direct-growth/" target="_blank" rel="noopener noreferrer">Dhan</a></li>
+    <li><a href="https://www.tatamutualfund.com/mutual-funds/tata-flexi-cap-fund-direct-growth" target="_blank" rel="noopener noreferrer">Tata MF — Tata Flexi Cap Direct</a> · <a href="https://dhan.co/mutual-funds/tata-flexi-cap-fund-direct-growth/" target="_blank" rel="noopener noreferrer">Dhan</a></li>
+    <li><a href="https://www.valueresearchonline.com/funds/17514/sbi-flexicap-fund-direct-plan/" target="_blank" rel="noopener noreferrer">VRO — SBI Flexicap Direct</a> · <a href="https://groww.in/mutual-funds/sbi-flexicap-fund-direct-growth" target="_blank" rel="noopener noreferrer">Groww</a> · <a href="https://www.policybazaar.com/mutual-funds/sbi-mutual-fund/sbi-flexicap-fund-direct-growth/" target="_blank" rel="noopener noreferrer">Policybazaar</a></li>
+    <li><a href="https://www.utimf.com/mutual-funds/uti-flexi-cap-fund-formerly-known-uti-equity-fund" target="_blank" rel="noopener noreferrer">UTI MF — UTI Flexi Cap Direct</a> · <a href="https://scripbox.com/mutual-fund/uti-flexi-cap-fund-direct-growth" target="_blank" rel="noopener noreferrer">Scripbox</a> · <a href="https://dhan.co/mutual-funds/uti-flexi-cap-fund-direct-growth/" target="_blank" rel="noopener noreferrer">Dhan</a></li>
+    <li>Standout schemes: <a href="https://www.advisorkhoj.com/mutual-funds-research/Bandhan-Small-Cap-Fund-Direct-Plan-Growth" target="_blank" rel="noopener noreferrer">Bandhan Small Cap</a> · <a href="https://dhan.co/mutual-funds/hdfc-midcap-opportunities-fund-direct-growth/" target="_blank" rel="noopener noreferrer">HDFC Mid Cap</a> · <a href="https://www.valueresearchonline.com/funds/16586/edelweiss-mid-cap-fund-direct-plan/" target="_blank" rel="noopener noreferrer">Edelweiss Mid Cap</a> · <a href="https://www.investt.in/blog/nippon-india-small-cap-vs-bandhan-small-cap/" target="_blank" rel="noopener noreferrer">Nippon India Small Cap</a> · <a href="https://www.livemint.com/market/market-stats/mutual-funds-sbi-contra-fund-direct-growth-mf001389" target="_blank" rel="noopener noreferrer">SBI Contra</a> · <a href="https://m.economictimes.com/icici-prudential-balanced-advantage-fund-direct-plan/mffactsheet/schemeid-15829.cms" target="_blank" rel="noopener noreferrer">ICICI Pru BAF</a></li>
+    <li><a href="https://www.sebi.gov.in/legal/circulars/jun-2009/mutual-funds-empowering-investors-through-transparency-in-payment-of-commission-and-load-structure_4626.html" target="_blank" rel="noopener noreferrer">SEBI — Circular SEBI/IMD/CIR No. 4/168230/09 (Entry Load Ban, effective Aug 2009)</a></li>
+    <li><a href="https://www.mfcentral.com/" target="_blank" rel="noopener noreferrer">MFCentral (CAMS &amp; KFintech)</a> · <a href="https://www.kfintech.com/kfintech-and-cams-launch-new-platform-mf-central-for-mutual-funds-investor/" target="_blank" rel="noopener noreferrer">KFintech launch note</a></li>
+    <li><a href="https://groww.in/blog/stamp-duty-on-mutual-fund-investors" target="_blank" rel="noopener noreferrer">Stamp Duty on Mutual Fund Purchases (0.005%, effective Jul 2020)</a></li>
+    <li><a href="https://www.tatamutualfund.com/blogs/equity-mutual-fund-taxation-2026-stcg-ltcg-and-dividend-income-explained" target="_blank" rel="noopener noreferrer">Tata MF — Equity Mutual Fund Taxation 2026 (STCG / LTCG, Income Tax Act 2025)</a></li>
+    <li><a href="https://www.etmoney.com/learn/mutual-funds/taxation-in-mutual-funds/" target="_blank" rel="noopener noreferrer">ET Money — Mutual Fund Taxation in India 2026 (Gold/Silver/Int’l &amp; Debt Legacy Rules)</a></li>
+    <li><a href="https://www.financialexpress.com/money/budget-2027-will-investors-get-relief-from-12-5-ltcg-and-20-stcg-tax-4413296/" target="_blank" rel="noopener noreferrer">Financial Express — Capital Gains &amp; Debt MF Taxation (Dec 2026)</a></li>
+    <li><a href="https://suryoday.bank.in/blogs/tds-on-fixed-deposit-interest/" target="_blank" rel="noopener noreferrer">Suryoday Bank — FD TDS Thresholds &amp; Form 121 (Income-tax Act, 2025)</a> · <a href="https://indianbank.bank.in/en/what-is-form-121-a-simple-guide-to-avoiding-unnecessary-tds" target="_blank" rel="noopener noreferrer">Indian Bank Form 121 Guide</a></li>
+    <li><a href="https://www.merasip.com/resources/taxation" target="_blank" rel="noopener noreferrer">MeraSIP — MF Taxation Guide FY 2026–27 (TDS, IDCW ₹10,000, Advance Tax)</a> · <a href="https://www.axismaxlife.com/blog/tax-savings/tax-on-mutual-fund" target="_blank" rel="noopener noreferrer">STT Rates</a></li>
+    <li><a href="https://www.livemint.com/money/personal-finance/budget-2026-how-rs-1-25-lakh-ltcg-tax-limit-and-exclusion-from-87a-rebate-hurt-salaried-mutual-fund-investors-11768983651920.html" target="_blank" rel="noopener noreferrer">Mint — Section 87A Rebate Exclusion for Equity LTCG/STCG</a> · <a href="https://taxgarden.in/blog/section-87a-rebate-ay-2026-27-eligibility-limit" target="_blank" rel="noopener noreferrer">Tax Garden</a></li>
+  </ol>
+</section>
+
+</main>
+</body>
+</html>

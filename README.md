@@ -13,6 +13,12 @@ Published research editions, newest first in the [archive](reports/). Each editi
 - [Latest edition](reports/latest/)
 - [Archive](reports/)
 
+## Study
+
+Plain-words study pages and two picture guides (20 Dec 2026): a mutual fund glossary, a comparison of India's major fund houses, and a credit and post-tax study of the Edelweiss NCD issue. Research only, not investment advice.
+
+- [Study](study/)
+
 ## Coffee page
 
 A 20-minute plain-words layer over the daily report: a recall question, what changed, one idea, the open decisions and a card per fund. Research only, not investment advice.
