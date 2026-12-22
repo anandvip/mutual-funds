@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mutual Fund as Village Granary · equity learning spree</title>
+<style>
+:root{--bg:#faf7f2;--card:#fff;--ink:#2b2621;--muted:#6b6259;
+--accent:#7a5c3e;--accent-soft:#f0e7db;--line:#ded3c4;
+--warn:#a1662f;--ok:#4a6741}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,sans-serif;line-height:1.55;font-size:17px}
+main{max-width:720px;margin:0 auto;padding:1.25rem 1rem 3rem}
+h1,h2,h3{font-family:Georgia,"Iowan Old Style",serif;font-weight:500;line-height:1.2}
+h1{font-size:1.75rem;margin:0.5rem 0 1rem}
+h2{font-size:1.35rem;margin:2rem 0 0.75rem;color:var(--accent)}
+h3{font-size:1.1rem;margin:1.5rem 0 0.5rem}
+p,ul,ol{margin:0.75rem 0}
+ul,ol{padding-left:1.25rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1.1rem;margin:1rem 0}
+.breadcrumb{font-size:0.85rem;color:var(--muted);margin-bottom:0.75rem}
+.breadcrumb a{color:var(--accent);text-decoration:none}
+footer{margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--line);font-size:0.9rem;color:var(--muted)}
+.eco{margin:0.5rem 0 1rem}
+.sources{font-size:0.85rem}
+.sources ol{padding-left:1.2rem}
+.note{background:var(--accent-soft);padding:0.75rem 1rem;border-radius:8px;margin:1rem 0;font-size:0.95rem}
+.open{color:var(--warn);font-weight:500}
+img{max-width:100%;height:auto;border-radius:8px;border:1px solid var(--line);margin:0.75rem 0;display:block}
+@media(max-width:600px){body{font-size:16px}main{padding:1rem 0.75rem 2.5rem}}
+</style>
+</head>
+<body>
+<main>
+<nav class="breadcrumb">vipulanand.in › equity learning spree › mutual fund as granary</nav>
+
+<h1>Mutual Fund as Village Granary</h1>
+<p>First draft from the equity learning spree conversation. Built so I can reread the story until the relationships sit without labels.</p>
+
+<h2>Why this form</h2>
+<p>I never studied these flows on my own before. The request was to see financial architecture as a living organism: fixed rules, daily state, functions that execute, checkpoints that audit, and the early signals that something is drifting. The code-like structure I wrote is the skeleton. The granary story is the body I can walk through until I can explain the why, when, how, what and where.</p>
+
+<h2>The code skeleton I started with</h2>
+<div class="card">
+<p><strong>CONSTANTS</strong> (fixed rules / fulcrum)</p>
+<ul>
+<li>1 legal Trust per AMC; 1 isolated account per scheme</li>
+<li>Custodian ≠ Sponsor (zero AMC asset withdrawal access)</li>
+<li>Scheme mandate locked in SID (cannot silently change)</li>
+<li>Trustees: min 4, at least 2/3 independent</li>
+</ul>
+<p><strong>VARIABLES</strong> (daily / live state)</p>
+<ul>
+<li>Equity / bond market prices → Daily NAV</li>
+<li>Investor inflows / redemptions → Cash / TREPS buffer (typically 2-5%)</li>
+<li>Portfolio weights, TER, scheme AUM</li>
+</ul>
+<p><strong>FUNCTIONS / TASKS</strong></p>
+<ul>
+<li>invest() : Investor → RTA records units → Cash enters Trust pool</li>
+<li>trade() : AMC decides → Broker executes → Custodian settles &amp; locks</li>
+<li>distribute() : Dividends / coupon / TREPS interest → Scheme NAV (100%)</li>
+<li>disclose() : Daily NAV + Monthly portfolio + Annual report → Public</li>
+</ul>
+<p><strong>CHECKPOINTS</strong></p>
+<ul>
+<li>T+0 nightly : NAV mark-to-market published</li>
+<li>Monthly : Full portfolio + e-CAS sent</li>
+<li>Every 6 months : Trustees submit HYTR (31 May, 30 Nov) to SEBI SI Portal</li>
+<li>Annually : Independent audit + scheme Annual Report</li>
+</ul>
+<p><strong>PRECURSORS</strong> (what SEBI spots before objecting)</p>
+<ul>
+<li>Associate-broker trades nearing / crossing 5% quarterly cap</li>
+<li>Debt scheme average AUM drifting below ₹20 crore or stress-test flags</li>
+<li>Repeat non-compliance entries across consecutive HYTR cycles</li>
+<li>Mandate drift (holdings straying from SID) or missing unitholder consent</li>
+</ul>
+</div>
+
+<h2>The Village Community Granary</h2>
+<p>A village keeps a shared granary for the dry months. Everyone who brings grain becomes a part-owner of the store. The granary itself is not owned by any one family.</p>
+
+<h3>Constants — the fixed rules that never move</h3>
+<p>The granary stands on land held in trust by the village elders. Only one sealed storeroom is used for this particular grain pool. The person who holds the key to the door is not the same person who decides what grain to buy or sell. The written agreement on the storeroom wall states exactly which grains may be kept and in what proportion. That notice cannot be quietly rewritten. At least four elders must watch over the granary, and most of them must have no family selling grain to it.</p>
+
+<h3>Variables — what changes every day</h3>
+<p>Each morning the market price of rice, wheat or millet is written on the board outside. That price decides the value of every share of grain already inside. Families bring fresh sacks or take some away. A small pile of grain is always kept near the door so anyone can withdraw quickly without opening the main store. The total weight of grain and the mix of varieties shift slightly each day.</p>
+
+<h3>Functions — who does what</h3>
+<ul>
+<li>A family brings grain: the recorder notes their share, the grain enters the sealed store.</li>
+<li>The buyer walks the market, chooses grain, a porter carries it, and the key-holder checks and locks it inside.</li>
+<li>When the granary earns extra from sales or interest on the spare pile, every share is increased by the same amount.</li>
+<li>Every evening the new value is posted, every month the full list of what is inside is shown, and once a year a full report is read in the square.</li>
+</ul>
+
+<h3>Checkpoints — the regular inspections</h3>
+<p>At sunset the value is marked. Once a month the elders open the books and send each family a note of their share. Twice a year the elders must walk the store and send a signed report to the district office. Once a year an outside person counts every sack and writes a public report.</p>
+
+<h3>Precursors — the early signs that something is drifting</h3>
+<p>The elders begin to ask questions if one family is supplying more than a small share of the grain bought, if the total store becomes too small to stay healthy, if the same mistake appears in two successive reports, or if the grain inside no longer matches what is written on the wall and no one asked the families first.</p>
+
+<div class="note">
+I can walk this story many times. After a few readings I should be able to point to the locked door and say why the key-holder must be different from the buyer, or explain what happens the moment a family brings a sack. The labels (Trust, Custodian, NAV, SID, HYTR) can be added later. The relationships are already in the body of the story.
+</div>
+
+<h2>Imagery that corroborates</h2>
+<p>Wide scene of the sealed storeroom, separate key-holder, watching elders, daily price board and buffer pile:</p>
+<img src="serene-traditional-indian-village-1.jpg" alt="Village granary wide scene: sealed storeroom, separate key-holder, watching elders, daily price board and buffer pile" width="1792" height="1008" loading="lazy" decoding="async">
+<p>Close view of the locked door opening to receive a sack, key-holder acting while others wait:</p>
+<img src="close-view-2.jpg" alt="Granary door opening to receive a sack, with the key-holder acting while others wait" width="1728" height="1152" loading="lazy" decoding="async">
+<p>The separation and the act of receiving become visible. Doors must open to receive; the person who opens them is not the person who chose the grain.</p>
+
+<h2>Other ordinary-life versions that map the same way</h2>
+<ul>
+<li>A joint-family kitchen with a locked spice chest and a separate person who holds the key.</li>
+<li>A community well whose water is measured daily and whose rules are painted on the stone.</li>
+<li>A beekeeper’s hive where the frames are fixed, the honey flow varies, and regular inspections catch disease before it spreads.</li>
+</ul>
+
+<h2>Open threads for later</h2>
+<ul>
+<li class="open">How precisely does the TREPS buffer map onto the small pile near the door in different market conditions?</li>
+<li class="open">What does mandate drift look like in the granary if the written agreement on the wall is slowly ignored?</li>
+<li class="open">Which other daily practices (temple kitchen, dairy cooperative, irrigation channel) carry the same five-layer structure most cleanly?</li>
+<li class="open">Where do the SEBI precursor thresholds (5%, ₹20 crore) sit in the story so they feel like natural early warnings rather than external rules?</li>
+</ul>
+
+<footer>
+<div class="eco">vipulanand.in · benf.in · ride.vipulanand.in</div>
+<ol class="sources">
+<li>Conversation notes, equity learning spree, 21 December 2026. T1 (primary, my own framing). No external sources consulted for this first draft.</li>
+</ol>
+<p>What could not be found: independent verification of the exact operational thresholds against current SEBI circulars. Those numbers remain as I wrote them in the original skeleton until checked.</p>
+</footer>
+</main>
+</body>
+</html>

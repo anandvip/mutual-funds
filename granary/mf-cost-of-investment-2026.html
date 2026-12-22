@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cost of Investment &amp; Expense Ratios — India Mutual Funds (2026 Edition)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght,ROND,wdth@1..1000,0..100,25..151&family=Google+Sans+Code:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+<style>
+:root {
+ color-scheme: light dark;
+ --ff-sans: "Google Sans Flex", "Google Sans", -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+ --ff-mono: "Google Sans Code", "Google Sans Mono", ui-monospace, SFMono-Regular, monospace;
+ --sp-xs: 4px; --sp-s: 8px; --sp-m: 12px; --sp-l: 16px; --sp-xl: 20px; --sp-2xl: 24px;
+ --r-sm: 12px; --r-sub: 16px; --r-well: 20px; --r-l: 24px; --r-card: 40px; --r-pill: 9999px;
+ --ease: cubic-bezier(0.2, 0, 0, 1);
+ --surface: #faf9f9;
+ --surface-bright: #ffffff;
+ --surface-dim: #f2f0f0;
+ --surface-high: #e6e6e6;
+ --on-surface: #000000;
+ --on-surface-variant: rgba(0, 0, 0, 0.55);
+ --on-surface-low: rgba(0, 0, 0, 0.08);
+ --stroke: rgba(0, 0, 0, 0.12);
+ --accent: #3186ff;     --accent-bg: #f0f5fa;
+ --positive: #008052;   --positive-bg: #eef6f0;
+ --warning: #7a5200;    --warning-bg: #f8f5ec;
+ --error: #c52824;      --error-bg: #faf1f1;
+ --data-1: #000000; --data-2: #6a64fd; --data-3: #3186ff; --data-4: #00bba4; --data-5: #9ce337;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+ color-scheme: dark; --surface: #0f0f0f; --surface-bright: #1f1f1f; --surface-dim: #171717; --surface-high: #2a2a2a;
+ --on-surface: #e6e6e6; --on-surface-variant: rgba(255,255,255,0.58); --on-surface-low: rgba(255,255,255,0.12); --stroke: rgba(255,255,255,0.14);
+ --accent: #9dd2ff; --accent-bg: #18202c; --positive: #0ebc5f; --positive-bg: #15241c; --warning: #d9b566; --warning-bg: #221f18; --error: #ff6b66; --error-bg: #29191a;
+ --data-1: #e0e0e0; --data-2: #8b87ff; --data-3: #5ea1ff; --data-4: #2dd4bf; --data-5: #b2f058;
+} }
+[data-theme="dark"] {
+ color-scheme: dark; --surface: #0f0f0f; --surface-bright: #1f1f1f; --surface-dim: #171717; --surface-high: #2a2a2a;
+ --on-surface: #e6e6e6; --on-surface-variant: rgba(255,255,255,0.58); --on-surface-low: rgba(255,255,255,0.12); --stroke: rgba(255,255,255,0.14);
+ --accent: #9dd2ff; --accent-bg: #18202c; --positive: #0ebc5f; --positive-bg: #15241c; --warning: #d9b566; --warning-bg: #221f18; --error: #ff6b66; --error-bg: #29191a;
+ --data-1: #e0e0e0; --data-2: #8b87ff; --data-3: #5ea1ff; --data-4: #2dd4bf; --data-5: #b2f058;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { max-width: 100%; overflow-x: clip; }
+figure { margin: 0; }
+body {
+ margin: 0; background: var(--surface); color: var(--on-surface);
+ font: 400 17px/24px var(--ff-sans); -webkit-font-smoothing: antialiased;
+}
+main.lumi-root {
+ --page-px: 16px;
+ width: 100%; max-width: 680px; margin-inline: auto; padding: 64px var(--page-px) 48px;
+ display: flex; flex-direction: column; align-items: stretch; gap: var(--sp-2xl);
+ container-type: inline-size; container-name: lumi;
+}
+@media (min-width: 560px) {
+ main.lumi-root { --page-px: 24px; padding: 72px var(--page-px) 56px; }
+}
+main.lumi-root > section { width: 100%; }
+main.lumi-root > :not(.pan-container), .lumi-card > *, .item > * { min-width: 0; max-width: 100%; }
+h1 { font-size: 28px; line-height: 36px; font-weight: 350; font-variation-settings: "wght" 350, "ROND" 20; margin: 0 0 8px; text-wrap: balance; }
+.intro { font-size: 16px; line-height: 23px; color: var(--on-surface-variant); margin: 0; }
+h2 { font-size: 22px; line-height: 28px; font-weight: 380; font-variation-settings: "wght" 380, "ROND" 20; margin: 0 0 12px; text-wrap: balance; }
+h3 { font-size: 17px; line-height: 24px; font-weight: 470; margin: 0 0 4px; }
+p, ul, ol { margin: 0 0 12px; }
+p:last-child, ul:last-child, ol:last-child { margin-bottom: 0; }
+li { margin: 0 0 6px; }
+strong, b, .emph { font-weight: 540; font-variation-settings: "wght" 540; }
+.tnum { font-variant-numeric: tabular-nums; }
+code { font-family: var(--ff-mono); font-size: 14px; background: var(--surface-dim); padding: 2px 6px; border-radius: 6px; }
+a {
+ color: inherit;
+ text-decoration-line: underline;
+ text-decoration-style: dotted;
+ text-decoration-color: currentColor;
+ text-decoration-thickness: 0.08em;
+ text-decoration-skip-ink: none;
+ text-underline-offset: 0.23em;
+}
+summary:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.lumi-card {
+ width: 100%; margin: 0;
+ background: var(--surface-bright); border-radius: var(--r-card); padding: var(--sp-2xl);
+ display: flex; flex-direction: column; gap: var(--sp-l);
+}
+@container lumi (max-width: 420px) {
+ .lumi-card { border-radius: 28px; padding: 20px 16px; gap: 14px; }
+}
+.well {
+ width: 100%; margin: 0;
+ background: var(--surface-dim); border-radius: var(--r-well); padding: 14px 16px;
+ display: flex; flex-direction: column; gap: 6px;
+}
+.callout {
+ width: 100%; margin: 0;
+ background: var(--surface-dim); border-radius: var(--r-well); padding: 16px 18px;
+ font-size: 15px; line-height: 22px; display: flex; flex-direction: column; gap: 6px;
+}
+.callout--info { background: var(--accent-bg); }
+.callout--warn { background: var(--warning-bg); }
+.callout--warn .callout-title { color: var(--warning); }
+.callout-title { font-size: 14px; line-height: 20px; font-weight: 540; }
+.eq { font-family: var(--ff-mono); font-size: 15px; line-height: 22px; font-weight: 540; color: var(--on-surface); margin: 2px 0; }
+.facts { width: 100%; margin: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+@container lumi (max-width: 520px) {
+ .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.fact { background: var(--surface-bright); border-radius: var(--r-l); padding: 14px 16px; min-width: 0; overflow-wrap: anywhere; }
+.fact b { display: block; font-size: 24px; line-height: 30px; font-weight: 340; font-variation-settings: "wght" 340, "ROND" 100; font-variant-numeric: tabular-nums; }
+.fact span { font-size: 13px; line-height: 17px; color: var(--on-surface-variant); }
+@container lumi (max-width: 420px) {
+ .fact { border-radius: 18px; padding: 12px 14px; }
+ .fact b { font-size: 20px; line-height: 26px; }
+}
+.dual { width: 100%; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+@container lumi (max-width: 420px) { .dual { grid-template-columns: 1fr; } }
+.dual > div { background: var(--surface-bright); border-radius: var(--r-l); padding: 16px 18px; min-width: 0; overflow-wrap: anywhere; font-size: 14px; line-height: 20px; }
+.dual > div > .tag:first-child { margin-inline-start: -8px; margin-bottom: 8px; }
+.tag {
+ display: inline-flex; align-items: center; gap: 4px; width: fit-content;
+ font-size: 13px; line-height: 17px; font-weight: 540;
+ padding: 2px 10px; border-radius: var(--r-pill); background: var(--surface-dim); color: var(--on-surface);
+}
+.tag--pos { background: var(--positive-bg); color: var(--positive); }
+.tag--warn { background: var(--warning-bg); color: var(--warning); }
+.tag--info { background: var(--accent-bg); color: #1957b8; box-shadow: inset 0 0 0 1px rgba(49, 134, 255, 0.2); }
+@media (prefers-color-scheme: dark) {
+ :root:not([data-theme="light"]) .tag--info { color: var(--accent); box-shadow: inset 0 0 0 1px rgba(157, 210, 255, 0.22); }
+}
+[data-theme="dark"] .tag--info { color: var(--accent); box-shadow: inset 0 0 0 1px rgba(157, 210, 255, 0.22); }
+.dense-row { display: flex; flex-direction: column; gap: 4px; padding: 12px 0; }
+.dense-row + .dense-row { border-top: 1px solid var(--on-surface-low); }
+.dense-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.dense-title { font-size: 15px; line-height: 20px; font-weight: 540; }
+.dense-val { font-size: 14px; line-height: 20px; font-weight: 540; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.dense-sub { font-size: 14px; line-height: 20px; color: var(--on-surface-variant); }
+.pan-container {
+ overflow-x: auto; -webkit-overflow-scrolling: touch;
+ margin-inline-start: 0; margin-inline-end: calc(-1 * var(--page-px));
+ width: calc(100% + var(--page-px)); max-width: calc(100% + var(--page-px));
+}
+table { border-collapse: collapse; width: 100%; font-size: 14px; line-height: 20px; }
+th, td { text-align: left; padding: 10px 12px; vertical-align: top; }
+th:first-child, td:first-child { padding-inline-start: 0; }
+th:last-child, td:last-child { padding-inline-end: var(--page-px); }
+th { font-size: 13px; font-weight: 540; color: var(--on-surface-variant); border-bottom: 1px solid var(--stroke); }
+td { border-top: 1px solid var(--on-surface-low); }
+tbody tr:first-child td { border-top: 0; }
+td:first-child { font-weight: 540; }
+td.num { white-space: nowrap; font-variant-numeric: tabular-nums; }
+@container lumi (max-width: 460px) {
+ th:first-child, td:first-child { position: sticky; inset-inline-start: 0; background: var(--surface); }
+}
+.meta { font-size: 13px; line-height: 18px; color: var(--on-surface-variant); margin-top: 8px; }
+.sources { padding-left: 20px; font-size: 13px; line-height: 19px; color: var(--on-surface-variant); }
+.sources li { margin-bottom: 6px; }
+@media print {
+ body { background: #fff; color: #000; }
+ main.lumi-root { padding-top: 24px; max-width: 100%; }
+ .pan-container { margin-inline-end: 0; width: 100%; max-width: 100%; }
+ .lumi-card, .fact, .dual > div, .callout { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<main class="lumi-root">
+
+<header>
+<h1>Cost of Investment &amp; Expense Ratios — India Mutual Funds (2026 Edition)</h1>
+<p class="intro">Living annual-revision guide covering SEBI's 2026 Base Expense Ratio framework, brokerage caps, FY 2026–27 statutory levies, and illustrative compounding drag.</p>
+</header>
+
+<section>
+<div class="callout callout--info">
+<div class="callout-title">Executive one-equation frame</div>
+<p class="eq">TER = BER + Brokerage + Trade Transaction Costs + Statutory Levies (incl. GST)</p>
+<p><strong>BER (Base Expense Ratio)</strong> is the core operating cost the AMC controls, capped by SEBI slabs. <strong>TER (Total Expense Ratio)</strong> is the final all-in percentage deducted from daily NAV; it has no single ceiling because statutory levies are charged on actuals under the <a href="https://www.sebi.gov.in/sebi_data/attachdocs/mar-2026/1774024028162.pdf" target="_blank" rel="noopener noreferrer">SEBI (Mutual Funds) Regulations, 2026</a>.</p>
+</div>
+</section>
+
+<section class="facts" aria-label="Headline 2026 limits">
+<div class="fact"><b>0.90%</b><span>Index &amp; ETF BER cap (down from 1.00%)</span></div>
+<div class="fact"><b>0.06%</b><span>Cash brokerage cap (excl. levies)</span></div>
+<div class="fact"><b>0.005%</b><span>Stamp duty on buys &amp; SIPs</span></div>
+<div class="fact"><b>18%</b><span>GST on service fees only</span></div>
+</section>
+
+<section>
+<h2>BER vs. added TER elements</h2>
+<div class="pan-container">
+<table>
+<thead>
+<tr><th>Cost component</th><th>Bucket</th><th>Plan &amp; key note</th></tr>
+</thead>
+<tbody>
+<tr><td>Investment management &amp; advisory</td><td>BER</td><td>Core AMC fee for research and portfolio decisions; same core pool for Direct &amp; Regular.</td></tr>
+<tr><td>Custodian safekeeping fee</td><td>BER</td><td>Variable rupee payout inside BER only; custodian earns no float interest on scheme cash or dividends.</td></tr>
+<tr><td>Audit, marketing, comms &amp; redemptions</td><td>BER</td><td>Operating overhead, investor disclosures, registrar, and processing expenses.</td></tr>
+<tr><td>Distributor commission</td><td>BER</td><td>Regular plans only; <strong>₹0 in Direct plans</strong>.</td></tr>
+<tr><td>Brokerage</td><td>Added to TER</td><td>Trade execution fee; capped separately and charged outside BER.</td></tr>
+<tr><td>Trade transaction costs</td><td>Added to TER</td><td>Exchange charges, clearing, and market-settlement fees from active turnover.</td></tr>
+<tr><td>Statutory levies</td><td>Added to TER</td><td>GST, STT, stamp duty, and regulatory fees billed strictly on actuals.</td></tr>
+</tbody>
+</table>
+</div>
+<p class="meta">Definitions cross-checked against <a href="https://www.valueresearchonline.com/learn/mutual-funds/total-expense-ratio-vs-base-expense-ratio-four-differences-factsheet-india/" target="_blank" rel="noopener noreferrer">Value Research's TER vs. BER breakdown</a> and <a href="https://www.amfiindia.com/ter-of-mf-schemes" target="_blank" rel="noopener noreferrer">AMFI scheme disclosures</a>.</p>
+</section>
+
+<section>
+<h2>SEBI 2026 statutory BER slabs &amp; caps</h2>
+<p>Effective April 1, 2026 under Regulations 66(7), 66(9), and 66(10) of the <a href="https://www.sebi.gov.in/sebi_data/attachdocs/mar-2026/1774024028162.pdf" target="_blank" rel="noopener noreferrer">SEBI (Mutual Funds) Regulations, 2026</a> and AMC addenda such as <a href="https://www.dspim.com/downloads/15.-notice-cum-addendum-to-sid-and-kim-annual-scheme-recurring-expenses.pdf" target="_blank" rel="noopener noreferrer">DSP's SID/KIM notice</a>.</p>
+<div class="pan-container">
+<table>
+<thead>
+<tr><th>Open-ended AUM slab</th><th>Equity-oriented BER</th><th>Non-equity BER</th></tr>
+</thead>
+<tbody>
+<tr><td>First ₹500 Cr</td><td class="num">2.10%</td><td class="num">1.85%</td></tr>
+<tr><td>Next ₹250 Cr</td><td class="num">1.90%</td><td class="num">1.65%</td></tr>
+<tr><td>Next ₹1,250 Cr</td><td class="num">1.60%</td><td class="num">1.40%</td></tr>
+<tr><td>Next ₹3,000 Cr</td><td class="num">1.50%</td><td class="num">1.25%</td></tr>
+<tr><td>Next ₹5,000 Cr</td><td class="num">1.40%</td><td class="num">1.15%</td></tr>
+<tr><td>Next ₹40,000 Cr</td><td class="num">&minus;0.05% per ₹5,000 Cr</td><td class="num">&minus;0.05% per ₹5,000 Cr</td></tr>
+<tr><td>Above ₹50,000 Cr</td><td class="num">0.95%</td><td class="num">0.70%</td></tr>
+</tbody>
+</table>
+</div>
+<div class="well" style="margin-top: 12px;">
+<p><strong>Additional 2026 limits:</strong> Index funds and ETFs carry a <strong>0.90% BER cap</strong> (down from the old 1.00% all-in cap). The extra <strong>5 bps (0.05%)</strong> exit-load allowance has been removed. Brokerage caps (exclusive of levies) are <strong>0.06% (6 bps)</strong> for cash market trades and <strong>0.02% (2 bps)</strong> for derivatives.</p>
+</div>
+</section>
+
+<section>
+<h2>Statutory &amp; transaction levies (FY 2026–27)</h2>
+<div class="lumi-card">
+<div class="dense-row">
+<div class="dense-top"><span class="dense-title">GST on service fees</span><span class="dense-val">18%</span></div>
+<div class="dense-sub">Applies to AMC management fees, brokerage, and distributor commissions — never to the invested units themselves (<a href="https://www.bajajfinserv.in/investments/how-gst-applies-to-mutual-funds" target="_blank" rel="noopener noreferrer">Bajaj Finserv GST explainer</a>).</div>
+</div>
+<div class="dense-row">
+<div class="dense-top"><span class="dense-title">Stamp duty</span><span class="dense-val">0.005%</span></div>
+<div class="dense-sub">Charged on purchases, SIP instalments, switch-ins, and IDCW reinvestments; ₹0 on redemptions.</div>
+</div>
+<div class="dense-row">
+<div class="dense-top"><span class="dense-title">Securities Transaction Tax (STT)</span><span class="dense-val">0.001%</span></div>
+<div class="dense-sub">Charged on equity-oriented mutual fund redemptions and exits; ₹0 on buys and on debt or liquid funds.</div>
+</div>
+<div class="dense-row">
+<div class="dense-top"><span class="dense-title">Exit load (scheme-specific)</span><span class="dense-val">Varies</span></div>
+<div class="dense-sub">Commonly ~1% if redeemed within 1 year on many equity schemes; liquid funds use a 7-day graded exit load. Credited back to the scheme.</div>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Code-flow lens for ongoing monitoring</h2>
+<div class="dual">
+<div>
+<span class="tag tag--info">Constants</span>
+<p>BER slab ceilings, brokerage caps (6 bps cash / 2 bps derivatives), ₹0 distributor commission in Direct plans, and Custodian &ne; Sponsor.</p>
+</div>
+<div>
+<span class="tag">Variables</span>
+<p>Scheme AUM (shifts the blended BER cap), portfolio trading churn (widens the <code>TER &minus; BER</code> gap), and statutory tax rates.</p>
+</div>
+<div>
+<span class="tag tag--pos">Checkpoints</span>
+<p>Daily NAV deduction, monthly <a href="https://www.amfiindia.com/ter-of-mf-schemes" target="_blank" rel="noopener noreferrer">AMFI TER/BER disclosures</a>, half-yearly HYTR filings, and annual audited scheme financials.</p>
+</div>
+<div>
+<span class="tag tag--warn">Precursors to watch</span>
+<p>Rising BER notices, a widening <code>TER &minus; BER</code> spread signaling high churn, and Regular vs. Direct spread compounding over multi-year holds.</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Illustrative ₹10 lakh compounding drag</h2>
+<p>Purely illustrative example assuming a <strong>12.00% p.a. gross return</strong> before annual expenses on a single ₹10,00,000 investment (taxes and exit loads excluded).</p>
+<div class="pan-container">
+<table>
+<thead>
+<tr><th>Annual cost drag</th><th>Net p.a.</th><th>Value after 15 yrs</th><th>Value after 20 yrs</th></tr>
+</thead>
+<tbody>
+<tr><td>0.50% (baseline)</td><td class="num">11.50%</td><td class="num">₹51.18 L (₹51,18,268)</td><td class="num">₹88.21 L (₹88,20,584)</td></tr>
+<tr><td>1.00%</td><td class="num">11.00%</td><td class="num">₹47.85 L (&minus;₹3.34 L)</td><td class="num">₹80.62 L (&minus;₹7.58 L)</td></tr>
+<tr><td>1.50%</td><td class="num">10.50%</td><td class="num">₹44.71 L (&minus;₹6.47 L)</td><td class="num">₹73.66 L (&minus;₹14.54 L)</td></tr>
+</tbody>
+</table>
+</div>
+<p class="meta">Formula: <code>10,00,000 &times; (1 + 0.12 &minus; drag)^n</code>. Figures in parentheses compare against the 0.50% baseline; actual market returns vary.</p>
+</section>
+
+<section>
+<h2>Annual revision log</h2>
+<div class="pan-container">
+<table>
+<thead>
+<tr><th>Edition</th><th>Effective / check</th><th>Baseline rule</th><th>Notes</th></tr>
+</thead>
+<tbody>
+<tr><td>2026 Edition</td><td class="num">Apr 1, 2026</td><td>SEBI (MF) Regs, 2026</td><td>BER separation, Reg 66(7)/(9)/(10) slabs, 0.90% passive cap, 5 bps exit-load allowance removed, 6 bps/2 bps brokerage caps (<a href="https://www.valueresearchonline.com/learn/mutual-funds/sebi-mutual-fund-regulations-2026/" target="_blank" rel="noopener noreferrer">summary</a>).</td></tr>
+<tr><td>2027 Edition</td><td class="num">&mdash;</td><td>Pending annual check</td><td>Verify FY 2027–28 GST, STT, stamp duty, and any SEBI circulars.</td></tr>
+<tr><td>2028 Edition</td><td class="num">&mdash;</td><td>Pending annual check</td><td>Verify FY 2028–29 slabs, brokerage limits, and AMFI disclosures.</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section>
+<h2>Sources</h2>
+<ol class="sources">
+<li><a href="https://www.amfiindia.com/ter-of-mf-schemes" target="_blank" rel="noopener noreferrer">AMFI India — TER of Mutual Fund Schemes</a></li>
+<li><a href="https://www.sebi.gov.in/sebi_data/attachdocs/mar-2026/1774024028162.pdf" target="_blank" rel="noopener noreferrer">SEBI (Mutual Funds) Regulations, 2026 (PDF)</a></li>
+<li><a href="https://www.dspim.com/downloads/15.-notice-cum-addendum-to-sid-and-kim-annual-scheme-recurring-expenses.pdf" target="_blank" rel="noopener noreferrer">DSP Mutual Fund — Notice-cum-Addendum to SID and KIM: Annual Scheme Recurring Expenses (PDF)</a></li>
+<li><a href="https://www.valueresearchonline.com/learn/mutual-funds/total-expense-ratio-vs-base-expense-ratio-four-differences-factsheet-india/" target="_blank" rel="noopener noreferrer">Value Research — TER vs. BER: Four Key Differences</a></li>
+<li><a href="https://www.valueresearchonline.com/learn/mutual-funds/sebi-mutual-fund-regulations-2026/" target="_blank" rel="noopener noreferrer">Value Research — SEBI Mutual Fund Regulations, 2026</a></li>
+<li><a href="https://www.bajajfinserv.in/investments/how-gst-applies-to-mutual-funds" target="_blank" rel="noopener noreferrer">Bajaj Finserv — How GST Applies to Mutual Funds</a></li>
+</ol>
+</section>
+
+</main>
+</body>
+</html>
