@@ -70,6 +70,24 @@ min-width:6.5rem;max-width:8.5rem;white-space:normal}
 }
 footer{color:var(--mute);font-size:.8rem;text-align:center;padding:8px 8px 20px}
 a{color:#005a8c}
+<!-- wtu-panels -->
+/* wtu-panels: collapsible look copied from the daily card (details summary, .tffull) */
+details.wtu>summary{cursor:pointer;font-weight:600}
+details.wtu{margin:.7rem 0 .9rem;border-top:1px solid var(--line,#e3e6ec);padding-top:.5rem}
+details.wtu[open]{border:1px solid var(--line,#e3e6ec);border-left:3px solid #0072B2;border-radius:8px;padding:.5rem .8rem .8rem;background:#fbfcfd}
+details.wtu h4{font-size:.95rem;margin:.8rem 0 .3rem}
+details.wtu .wtu-body{margin:.2rem 0 .4rem}
+details.wtu .wtu-body p:first-child{margin-top:.2rem}
+.wtu-notes{margin-top:.8rem;padding-top:.6rem;border-top:1px dashed var(--line,#e3e6ec)}
+.wtu-notes label{display:block;font-weight:600;font-size:.9rem;margin:0 0 .3rem}
+.wtu-notes textarea{display:block;width:100%;min-height:5rem;font:inherit;font-size:.9rem;color:var(--ink,#1d2330);background:#fff;border:1px solid #c9cfda;border-radius:8px;padding:8px 10px;resize:vertical}
+.wtu-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:.5rem}
+.wtu-btn{font:inherit;font-size:.85rem;font-weight:600;color:#005a8c;background:#fff;border:1px solid #9fb8cc;border-radius:8px;padding:5px 12px;cursor:pointer}
+.wtu-btn:hover{background:#eef4f9}
+.wtu-msg{font-size:.85rem;color:var(--star,#009E73);font-weight:600}
+.wtu-privacy{display:block;color:var(--mute,#5d6678);font-size:.78rem;margin-top:.35rem}
+.toc .wtu-copyall{font:inherit;font-size:.9rem;color:#005a8c;background:none;border:none;padding:0;cursor:pointer;text-decoration:underline}
+.toc .wtu-msg{font-size:.85rem}
 </style>
 </head>
 <body>
@@ -86,7 +104,7 @@ a{color:#005a8c}
 </header>
 <p class="disclaimer"><strong>Research only, not investment advice.</strong></p>
 <p class="edition-meta">23 Dec 2026 · Edition: 09:00</p>
-<nav class="toc" aria-label="On this page"><a href="#allocation">Research allocation</a><a href="#report">Full report</a></nav>
+<nav class="toc" aria-label="On this page"><a href="#allocation">Research allocation</a><a href="#report">Full report</a><button type="button" class="wtu-copyall">Copy all my questions</button><span class="wtu-msg" role="status" aria-live="polite"></span></nav>
 <section class="card alloc" id="allocation">
 <h2>Research allocation (₹10 lakh model)</h2>
 <p>Illustration only; past returns, not a forecast. NAV 22 Dec 2026 for 13 funds and the Nifty 50 proxy (120716); <strong>SBI Focused and DSP Value at NAV 21 Dec 2026 (late)</strong> (verified on AMFI NAVAll.txt at 8:03 AM IST). Computed from 5-year total growth % and worst-fall % in daily/2026-12-23.md.</p>
@@ -236,6 +254,8 @@ a{color:#005a8c}
 <h2>MF fat-tail report — Wed 23 Dec 2026 (Day 37) — 8 AM refinement — Invesco India Mid Cap 3-week review tomorrow (24 Dec)</h2>
 <p>Research only. No purchases. Past returns, not a forecast. Compared with the final 22 Dec report (after the 11 AM NAV recheck). <strong>NAV 22 Dec 2026 (Tue) for 13 of 15 funds</strong> and the Nifty 50 proxy (UTI Nifty 50 Index Direct, 120716). <strong>Late: SBI Focused and DSP Value at NAV 21 Dec 2026 (Mon)</strong> (their 22 Dec NAVs are not on AMFI NAVAll.txt, checked about 5:49 AM IST 23 Dec, nor on mfapi.in; both hold overseas equities so SEBI gives until 10 AM on T+1). SBI PSU and ICICI Pru Mid Cap were dropped on 8 Dec; they stay in the tables as "Dropped 8 Dec" rows for the record only. Rulebook v1.0 + v1.2 + v1.2.1 (one common live line) + v1.2.2 (mark 1 ±0.01 buffer); method frozen.</p>
 <p><strong>Key takeaway:</strong> <strong>no verdict, pass count, pillar, rank or tier changed vs 22 Dec</strong>; the live Nifty line stays <strong>1.280</strong> (1.2798, same to four decimals). <strong>Invesco India Mid Cap (120403, #3, Medium) faces its 3-week observation review tomorrow (Thu 24 Dec)</strong>: it sits cleanly at <strong>3/4 on all 13 main runs since 3 Dec</strong> and is not on the line on any mark (handoff readiness 31 Dec). The Nifty 50 fell a second straight session on Tue 22 Dec (−0.38% to 25,465.20; Smallcap 250 −1.04%, Midcap 100 −0.63%) while Nifty Pharma rose alone (+0.75%); only SBI Healthcare Opps (+0.43%) and SBI PSU (+0.04%) ended positive among our 15 funds, while Quant Infrastructure (−1.17%) slipped into negative 2026 YTD (−0.6%). No manager change at any of our 15 funds.</p>
+<details class="wtu wtu-comp" id="wtu-comprehensive" data-wtu-key="mf-wtu:2026-12-23:wtu-comprehensive" data-wtu-ref="MF daily report 23 Dec 2026 · How this research was made comprehensive · https://mf.vipulanand.in/reports/daily/2026-12-23/#wtu-comprehensive"><summary>How this research was made comprehensive</summary><div class="wtu-body"><p><strong>Sources</strong></p><ul><li>NAVs: AMFI NAVAll.txt (about 5:49 AM IST, 23 Dec 2026) as the source of truth; fresh mfapi.in history download for all 422 files (418 screen + 4 bench, 0 errors; 12 files patched from AMFI, capped at 22 Dec). SBI Focused and DSP Value had no 22 Dec NAV on AMFI or mfapi.in at ~5:50 AM IST and are labelled late at 21 Dec in every table header.</li><li>Market moves for Tue 22 Dec 2026 from MarketDly (marketdly.com/india/) and TrackLivePrice (trackliveprice.com/indices/).</li><li>Web checks on 22–23 Dec for manager changes, AMC/SEBI governance (including Quant AMC and SEBI's 22 Dec statement on Sagar Defence Engineering IPO), and new monthly factsheets found no manager or AMC-specific changes at any of the 15 watchlist funds.</li></ul><p><strong>Checks</strong></p><ul><li>Every mark, pillar, rank, tier and shadow ratio was recomputed from scratch with the frozen method (v1.0 + v1.2 + v1.2.1 + v1.2.2), seeding mark-1 and mark-2 ±0.01 buffers from the final 22 Dec run (data/2026-12-22-metrics.json): zero changes in verdicts, pass counts, marks, pillars, ranks or tiers.</li><li>All 21 main runs (19 Nov – 23 Dec, noting gaps 12–14 Dec and 18–21 Dec) were used for on-the-line ranges and charts.</li><li>Table diff check (data/diff_tables_1223.py): 347 diff lines across tables, current-manager rows and side-by-side rows, all explained by Tue 22 Dec NAVs, DSP Value's Mon 21 Dec NAV, December month-so-far category medians, and the 1-day rolling window step.</li><li>Privacy and publishing scan: zero non-top holdings hits, zero 8+ digit numbers, zero personal financial data; signed numbers (+/−); all money in ₹; all 4 PNG visuals inspected and verified.</li></ul></div><div class="wtu-notes"><label for="wtu-comprehensive-note">My questions on this section</label><textarea id="wtu-comprehensive-note" rows="3" placeholder="Type your questions or thoughts here. Saved only in this browser."></textarea><div class="wtu-actions"><button type="button" class="wtu-btn wtu-copy">Copy with reference</button><span class="wtu-msg" role="status" aria-live="polite"></span></div><small class="wtu-privacy">Saved only in this browser on this device. Nothing is sent anywhere.</small></div></details>
+
 <h3>Why we do this (the thought flow)</h3>
 <p><strong>Why we do this, in short</strong>
 1. Wish: find funds that can multiply capital through rare big winning years (power law: a few winners make most gains).
@@ -506,6 +526,8 @@ a{color:#005a8c}
 <li>"Ready for handoff" = completed 4 weeks on the watchlist at 3/4 or better (predetermined rule); it is not a buy signal. "Handed to Research &amp; Docs Lead 15 Dec" = the 6 funds passed on 15 Dec. ICICI Pru Focused was handed to Research &amp; Docs Lead on 17 Dec. Invesco India Mid Cap faces its 3-week observation review tomorrow, Thu 24 Dec (1 day away).</li>
 </ul>
 <p><strong>Was there a real market fall under the current manager?</strong> Yes for 14 of 15. <strong>DSP Value: no</strong> (its category fell only −6.6% since May 2026), so its tail protection stays "Unverified".</p>
+<details class="wtu" id="wtu-verdicts-confidence-and-the-two-views-side-by-side" data-wtu-key="mf-wtu:2026-12-23:wtu-verdicts-confidence-and-the-two-views-side-by-side" data-wtu-ref="MF daily report 23 Dec 2026 · Verdicts, confidence and the two views side by side · https://mf.vipulanand.in/reports/daily/2026-12-23/#wtu-verdicts-confidence-and-the-two-views-side-by-side"><summary>What to understand here</summary><h4>What does this mean for investors</h4><div class="wtu-body"><p>This table keeps two records separate: what the fund itself delivered since launch (fund history) and what the current lead manager delivered since taking charge. Every verdict is paired with a confidence tier (High, Medium, Low) so strong past numbers from a short tenure or a single theme are not mistaken for proven all-weather resilience.</p></div><h4>Why is this relevant from an investment perspective</h4><div class="wtu-body"><p>A fund can look strong on 10-year history while its present manager has never steered it through a deep crash, or vice versa. Separating the two views prevents giving credit to a new manager for an old track record.</p></div><h4>What does the investor take away from these findings</h4><div class="wtu-body"><p>All 15 verdicts, ranks and confidence tiers held steady on 23 Dec. Invesco India Mid Cap (#3, Watch · Medium) enters its 3-week observation review tomorrow (24 Dec) with a clean 13-run 3/4 streak and no thin marks. Five funds remain labelled "on the line" where a small move could shift a mark, though buffers protect them from daily noise.</p></div><h4>Patterns identified</h4><div class="wtu-body"><p>Across 21 main runs (19 Nov – 23 Dec), every fund that passed its 3-week review has stayed at 3/4 or 4/4 on every run since, while both 8 Dec drops (ICICI Pru Mid Cap and SBI PSU) have stayed at 2/4 on every run since.</p></div><div class="wtu-notes"><label for="wtu-verdicts-confidence-and-the-two-views-side-by-side-note">My questions on this section</label><textarea id="wtu-verdicts-confidence-and-the-two-views-side-by-side-note" rows="3" placeholder="Type your questions or thoughts here. Saved only in this browser."></textarea><div class="wtu-actions"><button type="button" class="wtu-btn wtu-copy">Copy with reference</button><span class="wtu-msg" role="status" aria-live="polite"></span></div><small class="wtu-privacy">Saved only in this browser on this device. Nothing is sent anywhere.</small></div></details>
+
 <h3>Fund managers and factsheet sources</h3>
 <p>Who runs each fund now, with fund size and where it was read. "Lead" is the primary manager in the fund house's factsheet or the AMFI scheme summary (SSD). Fund size is month-end assets under management (AUM): <strong>30 Nov 2026 for the two Quant funds, the three SBI funds, ABSL PSU Equity and the two BOI funds</strong> (quant's pack titled December 2026, posted 1 Dec; SBI's all-schemes November factsheet, read 11 Dec; ABSL's file named "december-2026", cover titled November 2026, with 30 Nov figures, read 15 Dec; BOI's November 2026 factsheet, read 16 Dec), October 2026 for the other 7 (their November factsheets were not found or not readable here on 16 Dec). Fund sizes marked † are from fund-data websites because the fund house's October figure could not be read here. Links last rechecked in full about 2:25 AM IST, 2 Dec 2026 (all open from the box except the Bandhan and Canara Robeco listing pages, which refuse our download tool); no later full link recheck is recorded, though SBI's November factsheet was read on 11 Dec (see Checks tonight). On 5 Dec (about 5:55 AM IST) the Invesco October 2026 factsheet PDF downloaded to the box for the first time and was read directly (Invesco Mid Cap and Infrastructure pages). Bandhan's own October factsheet still not reached; other rows carried from 4 Dec.</p>
 <div class="tbl"><table class="has-rank">
@@ -864,6 +886,8 @@ a{color:#005a8c}
 - ICICI Pru Mid Cap (dropped 8 Dec; for the record): skew −0.8399 vs mid-cap median −0.8437, margin +0.0038 (22 Dec +0.0041; range over 21 runs 0.0000 to +0.0148), buffer held (last clear result: pass, 26 Nov). Still 2/4.
 - SBI PSU (dropped 8 Dec): Nifty side of mark 3 moved to +0.0064 (22 Dec +0.0043; range over 21 runs −0.0006 to +0.0092), but the category side still fails cleanly (−0.167), so mark 3 fails either way; still 2/4.
 - Invesco India Mid Cap fails mark 2 alone (1.255, −0.025); its other three marks pass with wide room (skew +0.145 over the median; capture +0.432 vs Nifty and +0.094 vs mid-cap median; Ulcer 1.29 under).</p>
+<details class="wtu" id="wtu-fat-tail-marks-v1-2-pass-3-of-4" data-wtu-key="mf-wtu:2026-12-23:wtu-fat-tail-marks-v1-2-pass-3-of-4" data-wtu-ref="MF daily report 23 Dec 2026 · Fat-tail marks v1.2 (pass = 3 of 4) — NAV 22 Dec 2026; SBI Focused and DSP Value NAV 21 Dec (late) · https://mf.vipulanand.in/reports/daily/2026-12-23/#wtu-fat-tail-marks-v1-2-pass-3-of-4"><summary>What to understand here</summary><h4>What does this mean for investors</h4><div class="wtu-body"><p>Each fund is tested on four statistical marks: return skew above category median (mark 1), best-10% vs worst-10% monthly tail ratio above the Nifty 50's live line of 1.280 (mark 2), upside capture above downside capture vs both Nifty and peers (mark 3), and Ulcer Index below category median (mark 4). Passing 3 of 4 clears the fat-tail bar.</p></div><h4>Why is this relevant from an investment perspective</h4><div class="wtu-body"><p>The ±0.01 buffers on marks 1 and 2 stop a fund from flipping pass/fail on tiny single-day NAV moves. Comparing mark 2 against one common Nifty 50 line (1.280) ensures every fund is judged against the same market yardstick.</p></div><h4>What does the investor take away from these findings</h4><div class="wtu-body"><p>The live Nifty line stayed at 1.280 for the 14th straight run since 2 Dec. Three funds currently rely on a ±0.01 buffer: BOI Mfg &amp; Infra (mark 2: +0.0027), SBI Focused (mark 2: +0.0096, late NAV 21 Dec), and dropped ICICI Pru Mid Cap (mark 1: +0.0038). Invesco India Mid Cap fails mark 2 alone (−0.025) and passes the other three comfortably.</p></div><h4>Patterns identified</h4><div class="wtu-body"><p>None found beyond the steady buffer holds; the 22 Dec red session (−0.38% Nifty, −1.04% Smallcap 250) shifted skew medians by less than 0.005 and left every mark result unchanged.</p></div><div class="wtu-notes"><label for="wtu-fat-tail-marks-v1-2-pass-3-of-4-note">My questions on this section</label><textarea id="wtu-fat-tail-marks-v1-2-pass-3-of-4-note" rows="3" placeholder="Type your questions or thoughts here. Saved only in this browser."></textarea><div class="wtu-actions"><button type="button" class="wtu-btn wtu-copy">Copy with reference</button><span class="wtu-msg" role="status" aria-live="polite"></span></div><small class="wtu-privacy">Saved only in this browser on this device. Nothing is sent anywhere.</small></div></details>
+
 <h3>Pillars — NAV 22 Dec 2026; <strong>SBI Focused and DSP Value NAV 21 Dec (late)</strong></h3>
 <div class="tbl"><table class="has-rank">
 <thead>
@@ -1180,6 +1204,8 @@ a{color:#005a8c}
 <li><strong>Where shadow ratios disagree sharply with our ranks:</strong> SBI Healthcare Opps (#7, Star · Low) tops both shadow ratios (Martin 4.36, Omega 1.94). DSP Value (#15, Watch · Low) is 2nd on Martin (3.38) because its 5-year Ulcer is tiny (4.30) — it never faced a 2020-style crash (unproven-stress cap keeps it at Low), though its Omega (1.67) is mid-table. SBI PSU (#14, Dropped 8 Dec) ranks 4th on Martin (3.20) and 4th on Omega (1.87). Invesco India Mid Cap (#3) sits 3rd on Martin (3.29) and 5th on Omega (1.78), closely aligned with our rank. They agree with us at the bottom: Quant Infra (Martin 1.33, Omega 1.46), Quant Large &amp; Mid (1.61, 1.51) and SBI Focused (1.87, 1.35) sit last.</li>
 <li><strong>Change vs 22 Dec:</strong> Martin ratios nudged down slightly with the 22 Dec NAV drop (−0.04 to −0.10 across most funds; DSP Value edged up 3.35 → 3.38 on its 21 Dec NAV, moving ahead of Invesco India Mid Cap at 3.29 for 2nd on Martin); Omega ratios are identical (they use full calendar months ending Nov 2026).</li>
 </ul>
+<details class="wtu" id="wtu-shadow-columns" data-wtu-key="mf-wtu:2026-12-23:wtu-shadow-columns" data-wtu-ref="MF daily report 23 Dec 2026 · Shadow columns — shadow, not scored (5 years to each fund&#x27;s latest NAV) · https://mf.vipulanand.in/reports/daily/2026-12-23/#wtu-shadow-columns"><summary>What to understand here</summary><h4>What does this mean for investors</h4><div class="wtu-body"><p>Martin ratio divides 5-year annual growth by the 5-year Ulcer Index (reward per unit of drawdown pain). Omega ratio compares monthly gains above a 6.5% yearly risk-free bar against shortfalls below it over 60 full months (Dec 2021 – Nov 2026). Both are tracked as unscored shadow checks.</p></div><h4>Why is this relevant from an investment perspective</h4><div class="wtu-body"><p>Shadow columns test whether alternative risk-reward lenses agree with our frozen scoring method before we ever consider changing a rule.</p></div><h4>What does the investor take away from these findings</h4><div class="wtu-body"><p>SBI Healthcare Opps (#7, Star · Low) tops both shadow ratios (Martin 4.36, Omega 1.94), while DSP Value (#15, Watch · Low) ranks 2nd on Martin (3.38; Omega 1.67) because its 6-year history has no deep crash — illustrating why our unproven-stress cap keeps it at Low confidence rather than promoting it on smooth recent numbers. Quant Infra (#13, Martin 1.33), Quant Large &amp; Mid (#12, 1.61) and SBI Focused (#9, 1.87) sit at the bottom.</p></div><h4>Patterns identified</h4><div class="wtu-body"><p>Funds without a 2020-scale crash systematically score much higher on 5-year Martin and Omega ratios than crash-tested funds; the divergence has been consistent across every December run.</p></div><div class="wtu-notes"><label for="wtu-shadow-columns-note">My questions on this section</label><textarea id="wtu-shadow-columns-note" rows="3" placeholder="Type your questions or thoughts here. Saved only in this browser."></textarea><div class="wtu-actions"><button type="button" class="wtu-btn wtu-copy">Copy with reference</button><span class="wtu-msg" role="status" aria-live="polite"></span></div><small class="wtu-privacy">Saved only in this browser on this device. Nothing is sent anywhere.</small></div></details>
+
 <h3>Growth vs loss — as of NAV 22 Dec 2026; <strong>SBI Focused and DSP Value NAV 21 Dec (late)</strong></h3>
 <div class="tbl"><table>
 <thead>
@@ -1346,6 +1372,8 @@ a{color:#005a8c}
 <li><strong>Big upside with deep falls:</strong> SBI PSU (dropped; +24.3%, −47.1%), BOI Mfg &amp; Infra (+20.3%, −43.5%), Canara Robeco Infra (+17.9%, −44.1%).</li>
 <li>Figures moved from 22 Dec because of Tue 22 Dec NAVs (13 funds + Nifty) and Mon 21 Dec NAV for DSP Value (SBI Focused unchanged vs 22 Dec 11 AM recheck). Worst falls are identical for all 15.</li>
 </ul>
+<details class="wtu" id="wtu-growth-vs-loss" data-wtu-key="mf-wtu:2026-12-23:wtu-growth-vs-loss" data-wtu-ref="MF daily report 23 Dec 2026 · Growth vs loss — as of NAV 22 Dec 2026; SBI Focused and DSP Value NAV 21 Dec (late) · https://mf.vipulanand.in/reports/daily/2026-12-23/#wtu-growth-vs-loss"><summary>What to understand here</summary><h4>What does this mean for investors</h4><div class="wtu-body"><p>This table pairs each fund's 5-year annual growth rate with its worst peak-to-trough fall over full history and over the last 5 years, plus the simple ratio of growth divided by worst fall.</p></div><h4>Why is this relevant from an investment perspective</h4><div class="wtu-body"><p>A high growth-to-fall ratio can come from two very different profiles: big upside with a survivable fall, or modest upside with a shallow fall because the fund missed past market crashes.</p></div><h4>What does the investor take away from these findings</h4><div class="wtu-body"><p>Bandhan Small Cap (+20.0% 5y CAGR, −24.3% worst fall, ratio 0.82), SBI Healthcare Opps (+23.2%, −30.5%, 0.76), ABSL PSU Equity (+24.0%, −33.8%, 0.71) and Invesco India Mid Cap (+21.1%, −34.1%, 0.62) combine strong upside with survivable drawdowns, whereas infra/PSU funds with −43% to −47% historical falls demand much higher stomach for volatility.</p></div><h4>Patterns identified</h4><div class="wtu-body"><p>None found (one-day NAV moves on 22 Dec nudged 5-year CAGRs slightly down by 0.2–0.7 pp across most equity funds; worst-fall figures were unchanged).</p></div><div class="wtu-notes"><label for="wtu-growth-vs-loss-note">My questions on this section</label><textarea id="wtu-growth-vs-loss-note" rows="3" placeholder="Type your questions or thoughts here. Saved only in this browser."></textarea><div class="wtu-actions"><button type="button" class="wtu-btn wtu-copy">Copy with reference</button><span class="wtu-msg" role="status" aria-live="polite"></span></div><small class="wtu-privacy">Saved only in this browser on this device. Nothing is sent anywhere.</small></div></details>
+
 <h3>Big years — last 5 full calendar years (2021–2025), YTD to NAV 22 Dec 2026; <strong>SBI Focused and DSP Value NAV 21 Dec (late)</strong></h3>
 <div class="tbl"><table>
 <thead>
@@ -1490,6 +1518,8 @@ a{color:#005a8c}
 </tbody>
 </table></div>
 <p>Top-2 shares are identical to 22 Dec for all 15 funds (they use full years only, log-basis rounded half-up once). 2026 YTD figures moved with the newer NAVs.</p>
+<details class="wtu" id="wtu-big-years" data-wtu-key="mf-wtu:2026-12-23:wtu-big-years" data-wtu-ref="MF daily report 23 Dec 2026 · Big years — last 5 full calendar years (2021–2025), YTD to NAV 22 Dec 2026; SBI Focused and DSP Value NAV 21 Dec (late) · https://mf.vipulanand.in/reports/daily/2026-12-23/#wtu-big-years"><summary>What to understand here</summary><h4>What does this mean for investors</h4><div class="wtu-body"><p>This shows each fund's best, second-best and weakest full calendar years over 2021–2025, plus "Top-2 share" — the percentage of 5-year compounded growth that came from just those two best years — alongside 2026 year-to-date return.</p></div><h4>Why is this relevant from an investment perspective</h4><div class="wtu-body"><p>In fat-tail compounding, most of a 5-year gain arrives in a handful of strong years. Knowing how lumpy a fund's returns are prepares an investor not to exit during a flat stretch right before a big year.</p></div><h4>What does the investor take away from these findings</h4><div class="wtu-body"><p>Top-2 shares range from 55% (ICICI Pru Focused, SBI PSU) to 86% (SBI Healthcare Opps) and 82% (BOI Small Cap). On 22 Dec, SBI Healthcare Opps stretched its 2026 YTD lead to +42.9% (only 0.3% off its 18 Dec record), while Quant Infrastructure slipped into negative 2026 YTD (−0.6%).</p></div><h4>Patterns identified</h4><div class="wtu-body"><p>Every fund on the watchlist derives more than half of its 5-year compounded return from just two calendar years, reinforcing the core fat-tail principle of staying through quiet periods once survival is verified.</p></div><div class="wtu-notes"><label for="wtu-big-years-note">My questions on this section</label><textarea id="wtu-big-years-note" rows="3" placeholder="Type your questions or thoughts here. Saved only in this browser."></textarea><div class="wtu-actions"><button type="button" class="wtu-btn wtu-copy">Copy with reference</button><span class="wtu-msg" role="status" aria-live="polite"></span></div><small class="wtu-privacy">Saved only in this browser on this device. Nothing is sent anywhere.</small></div></details>
+
 <h3>Calendar-year returns — Direct Growth, year-end to year-end (🟢 best full year, 🔴 worst full year; — = not launched or partial first year). YTD to NAV 22 Dec 2026; <strong>SBI Focused and DSP Value NAV 21 Dec (late)</strong></h3>
 <div class="tbl"><table>
 <thead>
@@ -2469,5 +2499,57 @@ a{color:#005a8c}
 </table></div></section>
 <footer>Research only, not investment advice.</footer>
 </main>
+
+<script>
+/* wtu-panels: notes stay in this browser (localStorage); nothing is sent anywhere. */
+(function(){
+  var panels=[].slice.call(document.querySelectorAll('details.wtu[data-wtu-key]'));
+  function flash(el,msg){ if(!el) return; el.textContent=msg; clearTimeout(el._t); el._t=setTimeout(function(){el.textContent='';},2500); }
+  function selectText(text){
+    var t=document.createElement('textarea'); t.value=text; t.setAttribute('readonly','');
+    t.style.position='fixed'; t.style.top='0'; t.style.left='0'; t.style.opacity='0';
+    document.body.appendChild(t); t.focus(); t.select();
+    var ok=false; try{ ok=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(t);
+    if(!ok){ window.prompt('Copy this text:',text); }
+    return ok;
+  }
+  function copy(text,msgEl){
+    if(navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext){
+      navigator.clipboard.writeText(text).then(function(){flash(msgEl,'Copied');},
+        function(){ flash(msgEl, selectText(text)?'Copied':'Text selected; copy it by hand'); });
+    } else { flash(msgEl, selectText(text)?'Copied':'Text selected; copy it by hand'); }
+  }
+  function noteText(p){ var ta=p.querySelector('textarea'); return ta?ta.value.trim():''; }
+  function refBlock(p,note){
+    return p.getAttribute('data-wtu-ref')+'\nQuestion: '+note;
+  }
+  panels.forEach(function(p){
+    var ta=p.querySelector('textarea'), key=p.getAttribute('data-wtu-key');
+    if(!ta) return;
+    try{ var v=localStorage.getItem(key); if(v!==null) ta.value=v; }catch(e){}
+    ta.addEventListener('input',function(){ try{ localStorage.setItem(key,ta.value); }catch(e){} });
+    var btn=p.querySelector('.wtu-copy'), msg=p.querySelector('.wtu-msg');
+    if(btn) btn.addEventListener('click',function(){
+      var n=noteText(p);
+      if(!n){ flash(msg,'Nothing to copy yet'); return; }
+      copy(refBlock(p,n),msg);
+    });
+  });
+  var all=document.querySelector('.wtu-copyall');
+  if(all) all.addEventListener('click',function(){
+    var out=panels.map(function(p){var n=noteText(p); return n?refBlock(p,n):null;}).filter(Boolean);
+    var msg=all.parentNode.querySelector('.wtu-msg');
+    if(!out.length){ flash(msg,'No questions yet'); return; }
+    copy(out.join('\n\n'),msg);
+  });
+  function openHash(){
+    var id=decodeURIComponent(location.hash.slice(1)); if(!id) return;
+    var el=document.getElementById(id);
+    if(el && el.tagName==='DETAILS'){ el.open=true; el.scrollIntoView(); }
+  }
+  window.addEventListener('hashchange',openHash); openHash();
+})();
+</script>
 </body>
 </html>
