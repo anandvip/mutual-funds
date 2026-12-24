@@ -2,6 +2,10 @@
 
 Notable changes to the published site at [mf.vipulanand.in](https://mf.vipulanand.in). Newest first. Dates are India Standard Time (Asia/Calcutta).
 
+## 24 Dec 2026
+
+- Added the v1.3 amendment to the [rulebook](method/rulebook/), adopted by Vipul at 10:49 AM IST: Question A settled as option (b), so matched-mandate history runs from the longest-serving manager still named on the fund; Proposal D settled as option (c), so a multi-sector theme is flagged only when it is also stretched on valuation (Proposal C, still open). The clean rerun that waited on Question A can now run. Both changes are provisional.
+
 ## 14 Dec 2026
 
 - Closed the [decision page](decide/ncd-2030/), recorded from Karan's (advisor's) WhatsApp reply of 11 Dec 2026 that no quantity is left for this bond. The status now reads Closed in the page header, the decision box (a Closed state added), the title, the descriptions and the footer. Added log entries for his reply of 11 Dec 2026, 4:26 PM IST, on the ₹1,75,788 price difference (issue-price yield 10.25% at the first launch; current yield 9.25%; our check: about ₹99,845 to ₹1,36,939.18 on 28 Jun 2030 is roughly 9.3% a year) and his 4:27 PM IST message that the bond is exhausted, plus a log entry for the close.
