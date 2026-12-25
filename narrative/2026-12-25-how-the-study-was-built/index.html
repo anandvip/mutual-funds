@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://mf.vipulanand.in/narrative/2026-12-25-how-the-study-was-built/">
+<title>How the Fat-Tail Mutual-Fund Study Was Built · 17 Nov – 25 Dec 2026 · mf.vipulanand.in</title>
+<style>
+:root{--paper:#faf9f6;--card:#fff;--tint:#f4f1eb;--line:#e5e1d8;--ink:#1d2330;--muted:#56606e;--green:#1b6b4a;--green-bg:#e9f4ee;--green-bd:#b9dcc8;--amber:#9a4b06;--amber-bg:#fdf4e3;--amber-bd:#efd19a;--navy:#243b53;--noise:#7a4b2a;--noise-bg:#faf1ea}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;overflow-wrap:anywhere}
+.wrap{max-width:760px;margin:0 auto;padding:18px 16px 48px}
+.kicker{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 10px;font-weight:600}
+.signal{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 18px 16px;box-shadow:0 1px 2px rgba(20,20,20,.04)}
+.banner{display:inline-block;font-weight:800;font-size:13.5px;letter-spacing:.03em;padding:6px 12px;border-radius:999px;line-height:1.3}
+.banner.quiet{background:var(--green-bg);color:var(--green);border:1px solid var(--green-bd)}
+.banner.shift{background:var(--amber-bg);color:var(--amber);border:1px solid var(--amber-bd)}
+.hero-title{font-family:Georgia,"Iowan Old Style","Times New Roman",serif;font-size:24px;line-height:1.25;margin:12px 0 8px;color:var(--ink);font-weight:700}
+.story{font-family:Georgia,"Iowan Old Style","Times New Roman",serif;font-size:17.5px;line-height:1.45;margin:0 0 14px;color:#2c3545}
+.north-star{background:var(--tint);border-left:4px solid var(--navy);border-radius:10px;padding:10px 14px;margin:0 0 14px;font-size:14.5px;line-height:1.48}
+.north-star strong{color:var(--navy)}
+.timeline-strip{display:flex;gap:8px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:4px 2px 10px;margin:0 0 10px;scrollbar-width:thin}
+.t-chip{flex:0 0 auto;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:7px 10px;text-decoration:none;color:var(--ink);min-width:118px;transition:border-color .15s}
+.t-chip:hover{border-color:var(--navy)}
+.t-chip b{display:block;font-size:12px;color:var(--navy);letter-spacing:.02em}
+.t-chip span{display:block;font-size:12.5px;color:var(--muted);line-height:1.3;margin-top:2px}
+.compliance{margin:0;font-size:13px;color:var(--muted);border-top:1px dashed var(--line);padding-top:10px}
+.layer-label{margin:28px 0 10px;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.block{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:0 0 14px;box-shadow:0 1px 2px rgba(20,20,20,.04)}
+.block h2{font-size:18px;line-height:1.3;margin:0 0 10px}
+.block h2 .tag{display:inline-block;font-size:12px;font-weight:800;color:#fff;background:var(--navy);border-radius:6px;padding:2px 7px;margin-right:8px;vertical-align:2px}
+.block p{margin:0 0 10px}
+.block p:last-child{margin:0}
+.meta-row{display:grid;gap:10px;margin-top:10px}
+.pane{border-radius:12px;padding:12px 14px}
+.pane h3{margin:0 0 4px;font-size:13.5px;letter-spacing:.02em}
+.pane p{margin:0;font-size:14.5px}
+.pane.rule{background:var(--green-bg);border-left:4px solid var(--green)}
+.pane.rule h3{color:var(--green)}
+.pane.shift-note{background:var(--amber-bg);border-left:4px solid #d48a1c}
+.pane.shift-note h3{color:var(--amber)}
+.pane.noise{background:var(--noise-bg);border-left:4px solid #c98a5e}
+.pane.noise h3{color:var(--noise)}
+.see-it{margin:12px 0 0;padding-top:10px;border-top:1px dashed var(--line);font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}
+.see-it a{color:var(--navy);font-weight:600;text-decoration:none;border-bottom:1px solid var(--line)}
+.see-it a:hover{border-color:var(--navy)}
+.metaphor-pill{display:inline-block;background:var(--tint);border:1px solid var(--line);border-radius:999px;padding:1px 9px;font-size:12.5px;font-weight:700;color:var(--navy)}
+.table-guide-grid{display:grid;gap:10px;margin:12px 0}
+.tg-card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.tg-card h3{margin:0 0 4px;font-size:15px;color:var(--navy)}
+.tg-card p{margin:0 0 6px;font-size:14px}
+.tg-card p:last-child{margin:0}
+.tg-card a{color:var(--navy);font-weight:600;text-decoration:none;border-bottom:1px solid var(--line);font-size:13.5px}
+.tg-card a:hover{border-color:var(--navy)}
+.decoder-wrap{background:var(--tint);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:14px 0 0}
+.decoder-wrap h3{margin:0 0 8px;font-size:15px;color:var(--navy)}
+.decoder-list{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}
+.decoder-list li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-size:14px}
+.decoder-list li strong{color:var(--navy);display:block;font-size:13px;letter-spacing:.01em;margin-bottom:2px}
+.vault{margin-top:28px}
+.vault h2{font-size:18px;margin:0 0 4px}
+.vault .sub{margin:0 0 12px;color:var(--muted);font-size:14px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:0 0 10px}
+summary{cursor:pointer;padding:12px 14px;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:10px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--muted);font-weight:400;font-size:20px;line-height:1}
+details[open] summary::after{content:"–"}
+.dbody{padding:0 14px 14px;font-size:14px}
+.dbody h3{font-size:15.5px;margin:14px 0 6px;color:var(--navy)}
+.dbody h4{font-size:14.5px;margin:12px 0 4px;color:var(--ink)}
+.dbody p{margin:0 0 8px}
+.dbody ul,.dbody ol{padding-left:18px;margin:6px 0 10px}
+.dbody li{margin-bottom:4px}
+.dbody a{color:var(--navy)}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+table{border-collapse:collapse;width:100%;font-size:13px;font-variant-numeric:tabular-nums}
+th,td{border-bottom:1px solid var(--line);padding:6px 7px;text-align:left;vertical-align:top;white-space:nowrap}
+th{background:var(--tint);font-size:12px}
+td.wrap-cell,th.wrap-cell{white-space:normal;min-width:150px}
+tr.hl td{background:#fff8ea}
+footer{margin-top:26px;font-size:12.5px;color:var(--muted);text-align:center}
+@media (min-width:900px){
+ .wrap{max-width:820px;padding-top:32px}
+ .signal{padding:26px 30px 22px}
+ .hero-title{font-size:30px}
+ .story{font-size:19px}
+ .block{padding:20px 24px}
+ .meta-row{grid-template-columns:1fr 1fr;align-items:stretch}
+ .table-guide-grid{grid-template-columns:1fr 1fr}
+}
+
+/* grounding toast (permanent caution badge) */
+body{padding-bottom:84px}
+.ground-btn{position:fixed;bottom:18px;left:18px;z-index:900;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:48px;min-height:48px;width:52px;height:52px;padding:0;border-radius:999px;background:#fffdf6;border:1.5px solid #e6c56a;box-shadow:0 4px 14px rgba(120,86,10,.18),0 1px 2px rgba(60,45,10,.12);cursor:pointer;color:#1a1f2c;font:inherit}
+.ground-btn:hover{border-color:#d4a72c}
+.ground-btn:focus-visible{outline:3px solid #243b53;outline-offset:2px}
+.ground-btn svg{display:block;width:28px;height:28px}
+.ground-btn .ground-lbl{display:none;font-size:14px;font-weight:700;letter-spacing:.01em}
+.ground-btn[aria-expanded="true"]{background:#fff8e1;border-color:#d4a72c}
+.ground-card{position:fixed;bottom:76px;left:18px;z-index:901;max-width:min(354px, calc(100vw - 36px));width:354px;max-height:calc(100vh - 96px);overflow-y:auto;background:#fffdf8;color:#1d2330;border:1px solid #eadfbe;border-left:5px solid #eab308;border-radius:14px;box-shadow:0 10px 30px rgba(60,45,10,.18),0 2px 6px rgba(60,45,10,.08);padding:16px 16px 14px}
+.ground-card[hidden]{display:none}
+.ground-card h2{margin:0 34px 10px 0;font-size:16.5px;line-height:1.3;display:flex;align-items:center;gap:8px}
+.ground-card h2 svg{flex:none;width:20px;height:20px}
+.ground-card p{margin:0 0 9px;font-size:14.5px;line-height:1.5}
+.ground-card p:last-child{margin:0}
+.ground-card p strong{color:#6b4a00}
+.ground-close{position:absolute;top:8px;right:8px;width:32px;height:32px;border-radius:50%;border:1px solid #eadfbe;background:#fff;color:#56606e;font-size:20px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.ground-close:hover{color:#1d2330;border-color:#d4a72c}
+.ground-close:focus-visible{outline:3px solid #243b53;outline-offset:1px}
+@media (min-width:900px){
+ .ground-btn{width:auto;padding:0 16px 0 12px}
+ .ground-btn .ground-lbl{display:inline}
+}
+@media print{.ground-btn,.ground-card{display:none}}
+.cardnav{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;font-weight:600}
+.cardnav a{color:var(--navy);text-decoration:none;border-bottom:1px solid var(--line);padding:2px 0}
+.cardnav a:hover{border-color:var(--navy)}
+.cardnav.top{margin:0 0 14px}
+.cardnav.bottom{justify-content:center;margin:26px 0 0}
+.cardnav.bottom+footer{margin-top:12px}
+</style>
+</head>
+<body>
+<main class="wrap">
+<nav class="cardnav top" aria-label="Site"><a href="/">← Home</a><a href="/cards/">All cards</a><a href="/research/cover/">Cover doc</a><a href="/method/rulebook/">Rulebook</a></nav>
+
+<p class="kicker">Study Narrative · 17 Nov – 25 Dec 2026 · 39 Days</p>
+
+<section id="layer-1" class="signal" aria-label="Layer 1: The 30-second overview">
+  <span class="banner quiet">HOW THE STUDY WAS BUILT · 39-DAY RECORD</span>
+  <h1 class="hero-title">How a farmer researcher built a calm, rule-bound mutual fund study</h1>
+  <p class="story">Over 39 days, one question—how to find equity funds capable of rare big winning years without taking a knock-out loss—grew from a short video into a tested rulebook, 15 tracked funds, and a simpler way to read daily numbers.</p>
+  <div class="north-star"><strong>The North Star (never changes):</strong> Find direct-plan growth equity funds that can multiply capital through rare big winning years, without ever taking a loss that knocks us out. Every rule change must serve this sentence.</div>
+  <div class="timeline-strip" aria-label="Key turning points">
+    <a class="t-chip" href="#ch-1"><b>17 Nov</b><span>4 relative marks</span></a>
+    <a class="t-chip" href="#ch-2"><b>18–19 Nov</b><span>Full history &amp; v1.0</span></a>
+    <a class="t-chip" href="#ch-3"><b>20 Nov</b><span>Sandbox first</span></a>
+    <a class="t-chip" href="#ch-4"><b>2–5 Dec</b><span>Live line &amp; ±0.01</span></a>
+    <a class="t-chip" href="#ch-5"><b>8–10 Dec</b><span>First drops</span></a>
+    <a class="t-chip" href="#ch-6"><b>15–17 Dec</b><span>4-week handoffs</span></a>
+    <a class="t-chip" href="#ch-7"><b>23–25 Dec</b><span>3-layer &amp; v1.3</span></a>
+    <a class="t-chip" href="#ch-tables"><b>Daily Tables</b><span>How to read them</span></a>
+  </div>
+  <p class="compliance">Research only, not investment advice · tendencies, not predictions. Nothing was bought, sold or switched because of this study.</p>
+</section>
+
+<p class="layer-label">Layer 2 · The Turning Points (What Changed &amp; Why)</p>
+
+<article id="ch-1" class="block">
+  <h2><span class="tag">17 Nov</span>The spark, the North Star, and four relative marks</h2>
+  <p>The study began with a <a href="https://youtube.com/shorts/BcA8gDbOjkE">YouTube Short on power laws and fat tails</a>. Market returns do not sit on a neat bell curve: a few rare winning years create most of the wealth (<span class="metaphor-pill">Innings-Winning Sixes</span>). Two lessons followed immediately: do not sell a rare big winner too early, and never take a loss that knocks you out.</p>
+  <p>Vipul Anand set the rhythm on Day 1: daily research on ₹10 lakh of study capital, every fund watched for 3 weeks and dropped if it showed no fat-tail evidence, and funds that held on for 4 weeks passed forward for review. Every judgment call came back to him with options. Day 1 screened <strong>181 direct-plan growth equity funds</strong> with at least 5 years of history; 10 went on the first watchlist.</p>
+  <div class="meta-row">
+    <div class="pane rule">
+      <h3>Which rule mattered</h3>
+      <p><strong>Relative marks, pass 3 of 4.</strong> Fixed cut-offs failed a 408-fund backtest—a fixed skew line was either too strict (passing 8%) or too loose (97%). Comparing each fund to its category median and the Nifty 50 passed 150 of 408 at 3/4 (only 52 passed 4/4).</p>
+    </div>
+    <div class="pane shift-note">
+      <h3>Why it changed outcomes</h3>
+      <p>The four marks—<strong>Skew</strong>, <strong>Tail ratio</strong>, <strong>Capture</strong>, and <strong>Ulcer Index</strong>—acted as a fair first sieve across categories, never a "buy" signal.</p>
+    </div>
+  </div>
+  <div class="see-it">Where to see it: <a href="/method/rulebook/">Live Rulebook</a> <a href="/cards/2026-12-25/#vault">25 Dec 4-mark screen</a></div>
+</article>
+
+<article id="ch-2" class="block">
+  <h2><span class="tag">18–19 Nov</span>Full history, the survival gate, and the two-view split</h2>
+  <p>On 18 Nov, switching from a 5-year window to each fund's <strong>full direct-plan history</strong> (v1.1) exposed hidden crashes. <strong>SBI PSU</strong>, ranked #1 on Day 1, saw its worst fall widen from <strong>−24.1% to −47.1%</strong> and dropped to 2/4 marks. That same day, Rulebook v1.0 added a <strong>survival gate</strong>, an <strong>unproven-stress rule</strong> (any fund whose current period never saw a 10%+ category fall is marked "Unverified" and capped at Low confidence), four ranking pillars (A–D), and confidence tiers (High, Medium, Low). Vipul also asked for <strong>Driver Maps</strong>—mapping macro, policy, investor flows, and regulatory signals to past rises and falls.</p>
+  <p>On 19 Nov, the first full v1.0 run gave <em>zero</em> High-confidence funds because most managers had under 5 years on their fund. Vipul froze the method and locked three presentation rules: always show <strong>verdict and confidence together</strong>, show <strong>full fund history and current manager tenure side by side (never mixed)</strong>, and drop recovery time (days to climb back) as noise. From 20 Nov, reports carried <em>Growth vs loss</em> and <em>Big years</em> side by side to show the true <strong>cost of capital growth</strong>.</p>
+  <div class="meta-row">
+    <div class="pane rule">
+      <h3>Which rule mattered</h3>
+      <p><strong>Full history + Two-view split.</strong> A mutual fund is a legal wrapper; the manager is the driver. Separating full fund history from matched manager tenure stops a reader from mistaking a departed manager's scoreboard for the current team's record.</p>
+    </div>
+    <div class="pane shift-note">
+      <h3>Why it changed outcomes</h3>
+      <p>No fund could hide an older crash behind a rosy 5-year window, and no new manager could inherit a High confidence badge without surviving a real category fall.</p>
+    </div>
+  </div>
+  <div class="see-it">Where to see it: <a href="/reports/daily/2026-12-25/#wtu-verdicts-confidence-and-the-two-views-side-by-side">Two-view table (25 Dec)</a> <a href="/reports/daily/2026-12-25/#wtu-growth-vs-loss">Growth vs loss</a> <a href="/reports/daily/2026-12-25/#wtu-big-years">Big years</a></div>
+</article>
+
+<article id="ch-3" class="block">
+  <h2><span class="tag">20 Nov</span>Sandbox before live</h2>
+  <p>Before any new rule can touch the live watchlist, Vipul set a standing discipline on 20 Nov: first check for clashes with existing rules, then test the proposal in a <strong>sandbox</strong>, compare results side by side with and without it, and explain every difference. Only then can it enter the live method. Proposal D—whether a broad theme like PSU or infrastructure counts as single-sector concentration—was raised that same day and kept conservative until tested.</p>
+  <div class="meta-row">
+    <div class="pane rule">
+      <h3>Which rule mattered</h3>
+      <p><strong>Sandbox-before-live discipline.</strong> Prevents moving the goalposts mid-watch or adopting a rule whose side effects are unseen.</p>
+    </div>
+    <div class="pane shift-note">
+      <h3>Why it changed outcomes</h3>
+      <p>Later, when v1.3 was adopted on 24 Dec, the 25 Dec sandbox caught three subtle tensions (including a provisional High tier on an unfinished rule) before live daily runs switched over.</p>
+    </div>
+  </div>
+  <div class="see-it">Where to see it: <a href="/rules-sandbox/2026-12-25-v1.3/">25 Dec v1.3 sandbox study</a></div>
+</article>
+
+<article id="ch-4" class="block">
+  <h2><span class="tag">2–5 Dec</span>The live Nifty line and the ±0.01 Thermostat Deadband</h2>
+  <p>By 2 Dec, mark 2's fixed line of 1.25 had quietly gone stale: the Nifty 50's own tail ratio had risen to <strong>1.280</strong>, making the fixed bar too easy to clear. Rulebook <strong>v1.2</strong> (2 Dec, 10:11 PM IST) replaced it with a <strong>live Nifty line</strong> recomputed every run, added a <strong>±0.01 buffer</strong> (<span class="metaphor-pill">Thermostat Deadband</span>) so funds near the line keep their previous result and carry an "on the line" label, and added Martin and Omega ratios as shadow columns (shown, never scored).</p>
+  <p>On 3 Dec, <strong>BOI Small Cap</strong> moved from 4/4 to 3/4 and <strong>ICICI Pru Mid Cap</strong> moved from 3/4 to 2/4—neither fund changed; the bar did. That morning, <strong>v1.2.1</strong> (9:09 AM IST) locked one common live line for all funds, and <strong>Invesco India Mid Cap</strong> joined on its own clock (3-week review 24 Dec, 4-week readiness 31 Dec). On 5 Dec, after ICICI Pru Mid Cap wobbled across its category median, <strong>v1.2.2</strong> added the same ±0.01 deadband to mark 1, sized from normal day-to-day margin movement.</p>
+  <div class="meta-row">
+    <div class="pane rule">
+      <h3>Which rule mattered</h3>
+      <p><strong>Live line (1.280) + ±0.01 Thermostat Deadband.</strong> Keeps the benchmark honest while stopping verdicts from clicking on and off over tiny daily noise (<span class="metaphor-pill">Weather vs. Climate</span>).</p>
+    </div>
+    <div class="pane shift-note">
+      <h3>Why it changed outcomes</h3>
+      <p>On 25 Dec, SBI Focused's tail-ratio margin sat at +0.010—inside the deadband—so it held its prior pass instead of flickering on a market holiday.</p>
+    </div>
+  </div>
+  <div class="see-it">Where to see it: <a href="/cards/2026-12-03/">3 Dec card</a> <a href="/cards/2026-12-05/">5 Dec card</a> <a href="/reports/daily/2026-12-25/#wtu-fat-tail-marks-v1-2-pass-3-of-4">25 Dec 4-mark table</a> <a href="/reports/daily/2026-12-25/#wtu-shadow-columns">Shadow columns</a></div>
+</article>
+
+<article id="ch-5" class="block">
+  <h2><span class="tag">8–10 Dec</span>The first drops and the Cooling-Off Bench</h2>
+  <p>On 8 Dec, the pre-set 3-week rule (<span class="metaphor-pill">Cooling-Off Bench / Yellow Card</span>) faced its first real test. Both <strong>SBI PSU</strong> and <strong>ICICI Pru Mid Cap</strong> sat at 2/4. ICICI Pru Mid Cap was on the line on mark 1, but a flip would only have moved it between 1/4 and 2/4—the drop did not depend on it. Vipul's call was crisp: <em>"Drop it, as the rule says."</em> Both stay in the tables as "Dropped 8 Dec" rows for the record only.</p>
+  <p>The same day, Vipul asked for a plain reminder of why the study exists; the <em>"Why we do this"</em> section appeared from 9 Dec onward. On 9–10 Dec, <strong>ABSL PSU Equity</strong>, <strong>Invesco India Infra</strong>, <strong>SBI Healthcare</strong>, and <strong>ICICI Pru Focused</strong> (4/4 on all 15 runs) all cleared their 3-week reviews and stayed.</p>
+  <div class="meta-row">
+    <div class="pane rule">
+      <h3>Which rule mattered</h3>
+      <p><strong>3-Week Cooling-Off Bench.</strong> Long enough to ignore a bad week, firm enough to cut weak candidates without emotion once the clock runs out.</p>
+    </div>
+    <div class="pane shift-note">
+      <h3>Why it changed outcomes</h3>
+      <p>Proved the rulebook had teeth: two funds left on schedule instead of being rationalised back onto the watchlist.</p>
+    </div>
+  </div>
+  <div class="see-it">Where to see it: <a href="/cards/2026-12-08/#dropdecisions">8 Dec drop decisions</a> <a href="/cards/2026-12-08/#liveline">8 Dec live line</a></div>
+</article>
+
+<article id="ch-6" class="block">
+  <h2><span class="tag">15–17 Dec</span>Four-week handoffs, the Quant governance hold, and the Cover Document</h2>
+  <p>Between 15 and 17 Dec, ten funds crossed the 4-week threshold at 3/4 or better and moved forward for review: six Day-1 funds on 15 Dec (<strong>BOI Small Cap</strong>, <strong>BOI Mfg &amp; Infra</strong>, <strong>Canara Robeco Infra</strong>, <strong>Bandhan Small Cap</strong>, <strong>SBI Focused</strong>, and <strong>DSP Value</strong>), three on 16 Dec (<strong>ABSL PSU Equity</strong>, <strong>Invesco India Infra</strong>, <strong>SBI Healthcare</strong>), and <strong>ICICI Pru Focused</strong> on 17 Dec (4/4 on all 19 runs).</p>
+  <p>Two other Day-1 funds—<strong>Quant Large &amp; Mid</strong> and <strong>Quant Infra</strong>—also completed 4 weeks on 15 Dec, but were placed on a <strong>governance hold</strong> pending Vipul's decision on an open SEBI matter. On 15 Dec, collapsible <em>"What to understand here"</em> panels began appearing beside heavy tables, and on 17 Dec the 30-day <strong>Cover Document</strong> (prepared 16 Dec) was published.</p>
+  <div class="meta-row">
+    <div class="pane rule">
+      <h3>Which rule mattered</h3>
+      <p><strong>Governance hold + 4-week handoff gate.</strong> Numbers alone cannot override a regulatory or AMC-level shadow; a governance hold pauses any fund regardless of its marks.</p>
+    </div>
+    <div class="pane shift-note">
+      <h3>Why it changed outcomes</h3>
+      <p>Kept two strong-scoring funds out of the ready list until qualitative risk is settled by a human decision.</p>
+    </div>
+  </div>
+  <div class="see-it">Where to see it: <a href="/cards/2026-12-15/#handoff">15 Dec handoffs</a> <a href="/cards/2026-12-16/#handoff">16 Dec handoffs</a> <a href="/research/cover/">30-day Cover Document</a></div>
+</article>
+
+<article id="ch-7" class="block">
+  <h2><span class="tag">23–25 Dec</span>Stage 2, the 3-Layer Redesign, and the v1.3 Sandbox</h2>
+  <p>On 23 Dec, Vipul opened <strong>Stage 2</strong> (narrowing to a <strong>Top 5</strong> by March close) and <strong>Stage 3</strong> (narrowing to a <strong>Top 3</strong> after the new financial year). On 24 Dec, <strong>Invesco India Mid Cap</strong> cleared its 3-week <span class="metaphor-pill">Cooling-Off Bench</span> at 3/4 on all 14 runs with zero marks on the line, advancing toward 4-week readiness on Thu 31 Dec.</p>
+  <p>Two big shifts landed on 24–25 Dec:</p>
+  <p><strong>1. Presentation redesign (24 Dec):</strong> Vipul diagnosed why dense daily reports lose non-financial readers: when working memory overloads, attention drops and the mind falls back on noisy media opinions. Every new daily card now uses <strong>3-Layer Progressive Disclosure</strong> (30-second signal check → max 3 comprehension blocks → collapsed Audit Vault), a <strong>Quiet-Day Protocol</strong> (~150–250 words when no guardrail moved), a fixed set of metaphors, and the permanent bottom-left yellow caution badge to bring enthusiastic readers back to the present moment.</p>
+  <p><strong>2. Rulebook v1.3 &amp; sandbox (24–25 Dec):</strong> At 10:49 AM IST on 24 Dec, Vipul adopted v1.3: Question A(b) (matched history from the longest-serving named manager, lead or co-manager) and Proposal D(c) (a broad theme counts as single-sector concentration only when stretched on valuation). On 25 Dec, the side-by-side sandbox showed <strong>4 funds moving up a confidence tier</strong> (ABSL PSU Equity, Invesco India Infra, and DSP Value from Low to Medium; Canara Robeco Infra from Medium to High), <strong>0 verdict or past-decision changes</strong>, and 3 open tensions to resolve before switching live daily runs from v1.2.2 to v1.3.</p>
+  <div class="meta-row">
+    <div class="pane rule">
+      <h3>Which rule mattered</h3>
+      <p><strong>Quiet-Day Protocol + v1.3 sandbox check.</strong> "Nothing to do today" is a disciplined outcome on quiet days; and sandboxing v1.3 caught provisional-tier and manager-definition tensions before going live.</p>
+    </div>
+    <div class="pane shift-note">
+      <h3>Why it changed outcomes</h3>
+      <p>Both the 24 Dec Shift Day card and 25 Dec Quiet Day card went live in the 3-layer format, while live scoring stayed safely on v1.2.2 until Proposal C (the valuation test) is settled.</p>
+    </div>
+  </div>
+  <div class="see-it">Where to see it: <a href="/cards/2026-12-24/">24 Dec card (Shift Day)</a> <a href="/cards/2026-12-25/">25 Dec card (Quiet Day)</a> <a href="/rules-sandbox/2026-12-25-v1.3/">v1.3 sandbox</a> <a href="/method/narrative/v1.3/">v1.3 method note</a></div>
+</article>
+
+<article id="ch-8" class="block">
+  <h2><span class="tag">25 Dec</span>The Retail Edge and Regulatory Alignment</h2>
+  <p>Stepping back on 25 Dec evening clarified <em>why</em> a patient, human-designed study can hold its own against institutional speed. Institutions hold moats in nanosecond execution and costly data feeds, but millisecond tools solve for speed, never for insight. A retail researcher keeps three durable edges—all encoded in this study: <strong>designing survival parameters</strong>, <strong>mapping macro and policy drivers</strong>, and <strong>navigating qualitative ambiguity</strong> (governance holds, manager changes, valuation stretch).</p>
+  <p>The Manager-NAV thesis also aligns with SEBI's verified <strong>Skin-in-the-Game</strong> regulations:</p>
+  <div class="meta-row">
+    <div class="pane rule">
+      <h3>Designated employees (Mar 2025 circular)</h3>
+      <p>Under <a href="https://www.sebi.gov.in/sebi_data/attachdocs/mar-2025/1742554454369.pdf">SEBI circular SEBI/HO/IMD/IMD-PoD-1/P/CIR/2025/36</a> (21 Mar 2025, effective 1 Apr 2025), designated AMC employees and fund managers with gross annual CTC above ₹25 lakh must invest <strong>10% to 22.5%</strong> of net gross CTC (by slab and ESOP option) into units of schemes they oversee, with a <strong>3-year lock-in</strong>. Aggregate scheme-level holdings are disclosed quarterly on stock-exchange websites within <strong>15 calendar days</strong> of quarter-end.</p>
+    </div>
+    <div class="pane shift-note">
+      <h3>AMC alignment (Sep 2021 circular)</h3>
+      <p>Under <a href="https://www.sebi.gov.in/sebi_data/attachdocs/sep-2021/1630644504080.pdf">SEBI circular SEBI/HO/IMD/IMD-IDOF5/P/CIR/2021/624</a> (2 Sep 2021), AMCs themselves must maintain a minimum investment of <strong>0.03% to 0.13% of AUM</strong> in each scheme based on its Risk-o-Meter risk value—a clean candidate signal for future Driver Maps.</p>
+    </div>
+  </div>
+  <div class="see-it">Where to see it: <a href="https://www.sebi.gov.in/sebi_data/attachdocs/mar-2025/1742554454369.pdf">SEBI Mar 2025 PDF</a> <a href="https://www.sebi.gov.in/sebi_data/attachdocs/sep-2021/1630644504080.pdf">SEBI Sep 2021 PDF</a></div>
+</article>
+
+<p class="layer-label">How to Read the Daily Report Tables</p>
+
+<section id="ch-tables" class="block" aria-label="How the daily report tables are organised">
+  <h2><span class="tag">Guide</span>Why the tables are organised this way</h2>
+  <p>Every daily card folds its tables inside the Audit Vault so beginners aren't hit by a wall of numbers, while the full daily reports keep the same structure open with a <strong>frozen rank and fund column</strong> (<code>position: sticky</code>) pinned on the left. As you swipe right across wide columns on a phone, the fund name stays in view so a margin or worst-fall figure never detaches from its fund.</p>
+
+  <div class="table-guide-grid">
+    <div class="tg-card">
+      <h3>1 · NAV Ledger</h3>
+      <p><strong>Columns:</strong> <code># | Fund (code) | Verdict · confidence | Marks | NAV date | NAV (₹) | Day change</code>.</p>
+      <p><strong>Why it's first:</strong> Confirms fresh AMFI prices and flags late NAVs (such as overseas-equity T+1 lags) so stale data is never mistaken for a flat day (<span class="metaphor-pill">Weather vs. Climate</span>).</p>
+      <a href="/cards/2026-12-25/#vault">Open in 25 Dec card →</a>
+    </div>
+    <div class="tg-card">
+      <h3>2 · Fat-Tail Marks (4-Mark Screen)</h3>
+      <p><strong>Columns:</strong> <code>1 Skew | 2 Tail ratio vs live line 1.280 | 3 Capture up/down | 4 Ulcer | Passes</code>.</p>
+      <p><strong>Why it's ordered 1→4:</strong> Shows upside shape, tail ratio against the live line (and fixed 1.25 for reference), rally vs fall capture, and pain depth—plus whether the ±0.01 <span class="metaphor-pill">Thermostat Deadband</span> held a mark.</p>
+      <a href="/reports/daily/2026-12-25/#wtu-fat-tail-marks-v1-2-pass-3-of-4">Open in 25 Dec report →</a>
+    </div>
+    <div class="tg-card">
+      <h3>3 · Verdicts, Confidence &amp; Two Views</h3>
+      <p><strong>Columns:</strong> <code>Who runs it (since) | Verdict · Confidence | On the line? | Fund history (growth/yr, worst fall, ratio) | Current manager (yrs, growth, worst fall) | Top-2 share | One-line reason</code>.</p>
+      <p><strong>Why they sit side by side:</strong> Verdict is never shown without confidence, and full fund history is never blended with the current manager's own tenure.</p>
+      <a href="/reports/daily/2026-12-25/#wtu-verdicts-confidence-and-the-two-views-side-by-side">Open in 25 Dec report →</a>
+    </div>
+    <div class="tg-card">
+      <h3>4 · Pillar Scores (A–D) &amp; Deep Views</h3>
+      <p><strong>Columns:</strong> <code>A Tail protection | B Rolling consistency | C Convexity | D Structural stability | Matched history from | Pillars give</code>.</p>
+      <p><strong>Why it ranks the list:</strong> Strong = 2, Mixed = 1, Weak/Unverified = 0. Ranks come from pillar score first, then pass count, then 5-year growth-to-fall ratio. Full reports also carry <a href="/reports/daily/2026-12-25/#wtu-shadow-columns">Shadow columns</a>, <a href="/reports/daily/2026-12-25/#wtu-growth-vs-loss">Growth vs loss</a>, and <a href="/reports/daily/2026-12-25/#wtu-big-years">Big years</a>.</p>
+      <a href="/cards/2026-12-25/#vault">Open in 25 Dec card →</a>
+    </div>
+  </div>
+
+  <div class="decoder-wrap">
+    <h3>Annotated Table Decoder · One Real Row (25 Dec 2026, Day 39)</h3>
+    <div class="scroll">
+      <table>
+        <thead>
+          <tr><th>#</th><th>Fund (code)</th><th>Who runs it</th><th>Verdict · Conf.</th><th>Marks</th><th>Tail margin</th><th>Fund history</th><th>Current manager</th><th>Top-2</th></tr>
+        </thead>
+        <tbody>
+          <tr class="hl"><td>9</td><td>SBI Focused (119727)</td><td>R. Srinivasan (May 2009)</td><td>Watch · Medium</td><td>3/4</td><td>+0.010 (buffer held)</td><td>+15.4%/yr · −32.7% · 0.35</td><td>14.0y* · +15.4% · −32.7%</td><td>70%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul class="decoder-list">
+      <li><strong>#9 · SBI Focused (119727)</strong>Rank #9 comes from its pillar score (Strong, Strong, Weak, Mixed), then pass count, then 5-year growth-to-fall ratio. <code>119727</code> is its official AMFI direct-plan scheme code.</li>
+      <li><strong>Who runs it: R. Srinivasan (May 2009)</strong>Names the driver, not just the car. The <code>14.0y*</code> in the manager column is his full direct-plan record since direct plans launched in Jan 2013.</li>
+      <li><strong>Verdict · Confidence: Watch · Medium</strong>Always paired: <em>Watch</em> is what the 4-mark sieve says; <em>Medium</em> is how much weight the evidence earns across Pillars A–D.</li>
+      <li><strong>Marks 3/4 · Tail margin +0.010 (buffer held)</strong>Fails mark 1 (skew), passes marks 3 and 4, and sits at 1.289 vs the live Nifty line 1.280 (+0.010)—inside the ±0.01 <em>Thermostat Deadband</em>, so it keeps its prior pass instead of flipping on daily wobble.</li>
+      <li><strong>Fund history (+15.4%/yr · −32.7% · ratio 0.35) vs Current manager</strong>Measures the <em>cost of capital growth</em>: annualised growth beside the worst peak-to-trough fall. Because the same manager has run the entire direct-plan history, both views match here; on newer-manager funds, they diverge clearly.</li>
+      <li><strong>Top-2 share: 70%</strong>Shows how much of 5-year growth came from its two biggest calendar years (<em>Innings-Winning Sixes</em>)—reminding you that gains arrive in bursts, not smooth monthly steps.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="vault" class="vault" aria-label="Layer 3: The Audit Vault">
+  <h2>Layer 3 · The Audit Vault</h2>
+  <p class="sub">Collapsed for calm reading. Open any drawer for the rulebook change log, full lessons, open decisions, or the complete dated record.</p>
+
+  <details>
+    <summary>Rulebook change log (17 Nov – 25 Dec 2026)</summary>
+    <div class="dbody">
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Date</th><th>Version</th><th>What changed</th><th>Why / effect</th></tr></thead>
+          <tbody>
+            <tr><td>17 Nov</td><td>Day 1</td><td class="wrap-cell">4 peer-relative marks (Skew, Tail ratio &gt;1.25, Capture, Ulcer); pass 3 of 4</td><td class="wrap-cell">Fixed cut-offs passed 8% or 97% in backtest; relative marks passed 150/408 as a fair first sieve</td></tr>
+            <tr><td>18 Nov</td><td>v1.1 + v1.0</td><td class="wrap-cell">Full direct-plan history; survival gate; unproven-stress rule; Pillars A–D; confidence tiers; Driver Maps</td><td class="wrap-cell">Exposed SBI PSU's −47.1% fall (hidden by 5-year window); separated "looks good" from "can we believe it"</td></tr>
+            <tr><td>19 Nov</td><td>Method freeze</td><td class="wrap-cell">Verdict + confidence always paired; two-view split (full vs manager); drop recovery time; add Growth vs loss &amp; Big years</td><td class="wrap-cell">Tied performance to the manager; showed the drawdown cost of capital growth</td></tr>
+            <tr><td>20 Nov</td><td>Governance rule</td><td class="wrap-cell">Sandbox-before-live rule; Proposal D raised</td><td class="wrap-cell">Every new rule must be clash-checked and sandboxed side by side before entering live runs</td></tr>
+            <tr><td>2 Dec</td><td>v1.2</td><td class="wrap-cell">Live Nifty tail-ratio line (1.280); ±0.01 Thermostat Deadband on mark 2; Martin &amp; Omega shadow columns</td><td class="wrap-cell">Fixed 1.25 had grown too easy; BOI Small Cap went 4/4→3/4 and ICICI Pru Mid Cap 3/4→2/4 on 3 Dec</td></tr>
+            <tr><td>3 Dec</td><td>v1.2.1</td><td class="wrap-cell">One common live Nifty line for all funds</td><td class="wrap-cell">Removed ambiguity between per-fund and common windows; Invesco India Mid Cap joined on its own clock</td></tr>
+            <tr><td>5 Dec</td><td>v1.2.2</td><td class="wrap-cell">±0.01 Thermostat Deadband added to mark 1 (skew)</td><td class="wrap-cell">Stopped mark 1 flipping on daily median wobble; sized from measured daily margin moves</td></tr>
+            <tr><td>24 Dec</td><td>3-Layer Flow</td><td class="wrap-cell">3-Layer Progressive Disclosure, Quiet-Day Protocol, locked metaphors, permanent bottom-left caution badge</td><td class="wrap-cell">Prevent working-memory overload and fallback to media noise; applied to 24 &amp; 25 Dec live cards</td></tr>
+            <tr><td>24–25 Dec</td><td>v1.3 (sandboxed)</td><td class="wrap-cell">Question A(b) longest-serving named manager; Proposal D(c) broad theme flagged only if valuation-stretched</td><td class="wrap-cell">25 Dec sandbox moved 4 funds up a confidence tier, 0 verdicts changed; live runs stay on v1.2.2 until Proposal C is settled</td></tr>
+            <tr><td>25 Dec</td><td>v1.3.1 (candidate)</td><td class="wrap-cell">Draft merged spec from an outside review</td><td class="wrap-cell">Candidate only; waits for a second sandbox run before anything counts</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </details>
+
+  <details>
+    <summary>Where the process course-corrected &amp; what was learned (11 lessons)</summary>
+    <div class="dbody">
+      <ol>
+        <li><strong>Fixed lines gave way to relative marks (17 Nov):</strong> Compare a fund with its peers and the market.</li>
+        <li><strong>A 5-year window hid old falls (18 Nov):</strong> On full history, SBI PSU's worst fall was −47.1%, not −24.1%. Judge tails on full history.</li>
+        <li><strong>Manager dates had to be applied the same way (19 Nov):</strong> Quant Large &amp; Mid's matched-history start was corrected from a co-manager's date (May 2020) to the lead manager's (Feb 2025) to match the frozen rule. One definition, applied to every fund.</li>
+        <li><strong>Thin margins flipped results (2–5 Dec):</strong> Measure normal day-to-day wobble before choosing a buffer size.</li>
+        <li><strong>Rules were kept as written on drop day (8 Dec):</strong> A thin mark did not change ICICI Pru Mid Cap's drop because the outcome did not depend on it.</li>
+        <li><strong>Small corrections were logged, not hidden (23 Nov):</strong> A rounding slip on SBI Focused's share of growth from its two best years (71% corrected to 70%) was logged openly in the change log.</li>
+        <li><strong>Gaps in daily runs were stated plainly:</strong> No runs took place on 21–22 Nov, 27 Nov, 30 Nov, 7 Dec, 12–14 Dec, or 18–21 Dec. Each next run compared against the latest earlier report and said so.</li>
+        <li><strong>Missing sections were caught and restored (9 Dec):</strong> "Why we do this" was missing from 1–8 Dec reports and restored on 9 Dec. Check that every requested section appears each day.</li>
+        <li><strong>Order of work matters (24–25 Dec):</strong> The 20 Nov rule says sandbox first, then adopt. v1.3 was adopted 24 Dec and sandboxed 25 Dec; keeping sandbox-first order avoids surprises.</li>
+        <li><strong>Summary counts must be recounted against tables (25 Dec):</strong> The first sandbox summary line said Low 3, Medium 11, High 1; recounting the fund table gave Low 4, Medium 10, High 1, and it was fixed the same day.</li>
+        <li><strong>Presentation order matters as much as math (24–25 Dec):</strong> Accurate long-format reports still fail if working-memory overload pushes non-financial readers back to media noise. Lead with plain-English signal checks and fold raw tables into the Audit Vault.</li>
+      </ol>
+    </div>
+  </details>
+
+  <details>
+    <summary>Open decisions waiting on Vipul Anand (7 items)</summary>
+    <div class="dbody">
+      <ol>
+        <li><strong>Proposal C (the valuation test):</strong> Decides when a category or broad theme is "stretched" on price. v1.3's broad-theme flag—and Canara Robeco Infra's provisional High tier—depends on it.</li>
+        <li><strong>The Quant governance hold:</strong> Both Quant funds completed 4 weeks on 15 Dec but remain held back until this is decided.</li>
+        <li><strong>Switching live daily runs to v1.3:</strong> The rulebook page lists v1.3 as adopted on 24 Dec, while the 25 Dec daily report still scores with v1.2.2.</li>
+        <li><strong>Stage 2 shortlist rules (Top 5 by March close):</strong> Whether a Low-confidence fund can take a Top 5 slot, whether PSU and infrastructure count as one theme or two, and whether a co-manager's stress history satisfies the proven-manager gate (the DSP Value precedent: co-manager Kaivalya Nadkarni since Oct 2024 vs lead manager Abhishek Singh since May 2026).</li>
+        <li><strong>The v1.3.1 candidate:</strong> Waits for a second sandbox run before any of it counts.</li>
+        <li><strong>Manager definition alignment &amp; smaller open points:</strong> Whether Pillar D manager tenure and the two-view table should follow the longest-serving manager or split explicitly into <em>Lead Tenure</em> vs <em>Team Continuity</em>; Proposal B (numeric pillar cut-offs); writing down the rationale for choosing A(b) and D(c).</li>
+        <li><strong>Driver Map alignment signal &amp; weekly presentation iterations:</strong> Deciding whether to add quarterly SEBI Skin-in-the-Game disclosures to Driver Maps, and continuing one-step-per-week presentation improvements on Mondays (starting with dedicated evergreen study cards).</li>
+      </ol>
+    </div>
+  </details>
+
+  <details>
+    <summary>Full dated narrative record (17 Nov – 25 Dec 2026, preserved for reference)</summary>
+    <div class="dbody">
+      <h3>1. Where it started</h3>
+      <p><strong>What started this study:</strong> a YouTube Short on power laws and fat tails in investing (<a href="https://youtube.com/shorts/BcA8gDbOjkE">watch it here</a>).</p>
+      <p><strong>The North Star (never changes):</strong> Find direct-plan growth equity funds that can multiply capital through rare big winning years, without ever taking a loss that knocks us out. Every rule change must serve this sentence.</p>
+      <p>On 17 Nov 2026 the study began from a "Power Laws &amp; Fat Tails" idea. Market returns do not follow a neat bell curve: a few extreme winners create most of the wealth. Two lessons came from it: don't sell a rare big winner too early, and never take a loss that knocks you out. A "fat tail" is the rare, very large outcome at the far end of the range.</p>
+      <p>Vipul Anand's brief on 17 Nov set the research team the job of identifying fat-tail maker funds, on a daily rhythm: each fund watched for about 3 weeks and dropped if it showed no fat-tail evidence, and funds that stayed for 4 weeks passed on for review. Every judgment call came back to him with options. Day 1 screened 181 direct-plan growth equity funds with at least 5 years of history; 10 went on the first watchlist.</p>
+
+      <h3>2. Timeline of the rule-making</h3>
+      <p><strong>17 Nov — four marks, relative to peers:</strong> Fixed cut-offs failed a 408-fund backtest (8% too strict or 97% too loose). At 9:40 PM, Vipul chose skew above category median, best/worst tail ratio above Nifty's 1.25, capture, and Ulcer Index—passing on 3 of 4 (150 of 408 passed 3/4; 52 passed 4/4). Passing is a first sieve, never "buy".</p>
+      <p><strong>18 Nov — marks v1.1 on full history, then rulebook v1.0:</strong> Switching to full direct-plan history dropped Day-1 #1 SBI PSU to 2/4 (worst fall −47.1% vs −24.1% on 5 years). ABSL PSU Equity, Invesco India Infra, and SBI Healthcare joined. Vipul requested Driver Maps ("our secret recipe"). Rulebook v1.0 added the survival gate, unproven-stress rule (10%+ category fall), four ranking pillars (tail protection, rolling consistency, right-tail strength, structural stability), and confidence tiers (High, Medium, Low).</p>
+      <p><strong>19 Nov — method freeze and the two-view split:</strong> No fund reached High confidence on the first v1.0 run because most managers had under 5 years on their fund. Question A was raised on what "current manager" means. Vipul froze the method, required verdict and confidence together, split full fund history from current manager tenure side by side (never mixed), dropped recovery time as noise, and added Growth vs loss and Big years from 20 Nov.</p>
+      <p><strong>20 Nov — sandbox before live:</strong> Any new rule must be clash-checked, sandboxed side by side, and explained before going live. Proposal D (broad theme vs single-sector concentration) was raised.</p>
+      <p><strong>2 Dec — v1.2, the live Nifty line and a buffer:</strong> Adopted at 10:11 PM IST. Mark 2 moved from fixed 1.25 to the live Nifty proxy tail ratio (1.280) with a ±0.01 buffer ("on the line") and Martin/Omega shadow columns. On 3 Dec, BOI Small Cap moved 4/4→3/4 and ICICI Pru Mid Cap moved 3/4→2/4.</p>
+      <p><strong>3 Dec — v1.2.1, one common window, and Invesco Mid Cap:</strong> Adopted at 9:09 AM IST: one common Nifty-proxy line for all funds. Invesco India Mid Cap joined on its own clock (3-week review 24 Dec, 4-week readiness 31 Dec).</p>
+      <p><strong>5 Dec — v1.2.2, a buffer on mark 1:</strong> Added ±0.01 buffer to mark 1 skew after daily median wobble, sized from measured day-to-day margin moves, effective before 8 Dec drops.</p>
+      <p><strong>8–10 Dec — first drops and next reviews:</strong> On 8 Dec, SBI PSU and ICICI Pru Mid Cap were dropped at 2/4 ("Drop it, as the rule says"). "Why we do this" began on 9 Dec. On 9–10 Dec, ABSL PSU Equity, Invesco India Infra, SBI Healthcare, and ICICI Pru Focused (4/4 on all 15 runs) cleared their 3-week reviews.</p>
+      <p><strong>15–17 Dec — 4-week handoffs:</strong> Six Day-1 funds completed 4 weeks on 15 Dec (BOI Small Cap, BOI Mfg &amp; Infra, Canara Robeco Infra, Bandhan Small Cap, SBI Focused, DSP Value); both Quant funds were held back under a governance hold. Three more completed 4 weeks on 16 Dec (ABSL PSU Equity, Invesco India Infra, SBI Healthcare) and ICICI Pru Focused on 17 Dec (4/4 on all 19 runs). "What to understand here" panels began 15 Dec; the 30-day Cover Document was published 17 Dec.</p>
+      <p><strong>23–25 Dec — Stage 2/3, 3-layer redesign, and v1.3 sandbox:</strong> Stage 2 (Top 5 by March) and Stage 3 (Top 3 after new FY) opened 23 Dec. On 24 Dec, Invesco India Mid Cap cleared its 3-week review (3/4 on all 14 runs), the 3-layer presentation flow was adopted, and v1.3 was adopted at 10:49 AM IST (Question A(b) and Proposal D(c)). On 25 Dec, the v1.3 sandbox moved 4 funds up a confidence tier (0 verdicts or past decisions changed) and flagged three tensions: Canara Robeco Infra's provisional High tier while Proposal C is open; dual definitions of "current manager" between the 5-year cap/stress test and Pillar D/two-view table; and the DSP Value co-manager precedent for Stage 2. A v1.3.1 candidate from an outside review waits for a second sandbox run.</p>
+
+      <h3>3. Core philosophy distilled (25 Dec Evening)</h3>
+      <p><strong>Cost of Capital Growth:</strong> Headline CAGR hides the path. Showing worst falls beside rare big winning years lets an investor judge whether the drawdown price is survivable before committing capital.</p>
+      <p><strong>The Manager-NAV Thesis:</strong> Tying performance to the people steering the fund via the two-view split prevents buying a departed manager's scoreboard—reinforced by SEBI's Skin-in-the-Game rules (<a href="https://www.sebi.gov.in/sebi_data/attachdocs/mar-2025/1742554454369.pdf">Mar 2025</a> and <a href="https://www.sebi.gov.in/sebi_data/attachdocs/sep-2021/1630644504080.pdf">Sep 2021</a> circulars).</p>
+      <p><strong>The Retail Edge:</strong> Institutions own execution speed and expensive data feeds; patient human research retains its edge in designing survival parameters, mapping structural drivers, and navigating qualitative ambiguity.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Sources, public pages &amp; credits</summary>
+    <div class="dbody">
+      <p><strong>Lead researcher:</strong> Vipul Anand, farmer researcher, who set the question, chose the rules, and made every decision in his own words.</p>
+      <p><strong>Research &amp; docs team:</strong> Daily data runs, rulebook proposals, sandbox studies, daily cards, and site publishing for <code>mf.vipulanand.in</code>, with outside reviews checked against primary study records before anything counts.</p>
+      <p><strong>Key public references:</strong></p>
+      <ul>
+        <li><a href="/cards/">All daily cards</a> · <a href="/cards/2026-12-24/">24 Dec Shift Day card</a> · <a href="/cards/2026-12-25/">25 Dec Quiet Day card</a></li>
+        <li><a href="/reports/daily/2026-12-25/">25 Dec full daily report (frozen-column tables)</a></li>
+        <li><a href="/research/cover/">30-day Cover Document (published 17 Dec 2026)</a></li>
+        <li><a href="/method/rulebook/">Rulebook</a> · <a href="/method/narrative/v1.2.2/">Thinking behind v1.2.2</a> · <a href="/method/narrative/v1.3/">Thinking behind v1.3</a></li>
+        <li><a href="/rules-sandbox/2026-12-25-v1.3/">25 Dec v1.3 sandbox study</a></li>
+        <li><a href="https://www.sebi.gov.in/sebi_data/attachdocs/mar-2025/1742554454369.pdf">SEBI Circular SEBI/HO/IMD/IMD-PoD-1/P/CIR/2025/36 (21 Mar 2025)</a></li>
+        <li><a href="https://www.sebi.gov.in/sebi_data/attachdocs/sep-2021/1630644504080.pdf">SEBI Circular SEBI/HO/IMD/IMD-IDOF5/P/CIR/2021/624 (2 Sep 2021)</a></li>
+      </ul>
+    </div>
+  </details>
+</section>
+
+<nav class="cardnav bottom" aria-label="Site"><a href="/">← Home</a><a href="/cards/">All cards</a><a href="/research/cover/">Cover doc</a><a href="/method/rulebook/">Rulebook</a></nav>
+<footer>Research only, not investment advice · tendencies, not predictions.</footer>
+</main>
+<!--GROUNDING-TOAST-START-->
+<button type="button" class="ground-btn" id="ground-btn" aria-label="Pause and check perspective" aria-expanded="false" aria-controls="ground-card" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.6 22.2 20.4a1.2 1.2 0 0 1-1 1.8H2.8a1.2 1.2 0 0 1-1-1.8Z" fill="#facc15" stroke="#1a1f2c" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 9v5.2" stroke="#1a1f2c" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="17.6" r="1.3" fill="#1a1f2c"/></svg><span class="ground-lbl">Pause</span></button>
+<div class="ground-card" id="ground-card" role="dialog" aria-labelledby="ground-title" hidden>
+<button type="button" class="ground-close" id="ground-close" aria-label="Close perspective note">×</button>
+<h2 id="ground-title"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.6 22.2 20.4a1.2 1.2 0 0 1-1 1.8H2.8a1.2 1.2 0 0 1-1-1.8Z" fill="#facc15" stroke="#1a1f2c" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 9v5.2" stroke="#1a1f2c" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="17.6" r="1.3" fill="#1a1f2c"/></svg><span>Pause · Return to the Present Moment</span></h2>
+<p><strong>Past numbers do not predict the future.</strong> Treating past returns as a promise is a bias trick the human mind plays on itself.</p>
+<p><strong>Spot the sales trap.</strong> A manipulative fund manager or seller can use past numbers to pull in your money and earn commissions—while you carry the entire loss if things turn.</p>
+<p><strong>Decide only from a calm mind.</strong> Stay alert, check your own risk-taking capacity, and remember: every investment decision and its responsibility belongs completely to you. No fund manager can be blamed for your choice.</p>
+</div>
+<script>
+(function(){
+  var btn=document.getElementById('ground-btn'),card=document.getElementById('ground-card'),close=document.getElementById('ground-close');
+  function isOpen(){return btn.getAttribute('aria-expanded')==='true';}
+  function open(){card.hidden=false;btn.setAttribute('aria-expanded','true');close.focus({preventScroll:true});}
+  function shut(refocus){if(!isOpen())return;card.hidden=true;btn.setAttribute('aria-expanded','false');if(refocus)btn.focus({preventScroll:true});}
+  btn.addEventListener('click',function(e){e.stopPropagation();if(isOpen())shut(false);else open();});
+  close.addEventListener('click',function(e){e.stopPropagation();shut(true);});
+  document.addEventListener('click',function(e){if(isOpen()&&!card.contains(e.target)&&!btn.contains(e.target))shut(false);});
+  document.addEventListener('keydown',function(e){if((e.key==='Escape'||e.key==='Esc')&&isOpen()){e.preventDefault();shut(true);}});
+})();
+</script>
+<!--GROUNDING-TOAST-END-->
+</body>
+</html>
