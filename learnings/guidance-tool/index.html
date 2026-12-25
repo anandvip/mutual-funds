@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guidance beside the money</title>
+<meta name="description" content="Interactive guide for a five or seven year mutual fund hold: who gains from a loss, growth range, costs and rebalancing.">
+<link rel="canonical" href="https://mf.vipulanand.in/learnings/guidance-tool/">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#eef3f5);--soft:light-dark(#4a5459,#b3c0c6);--pale:light-dark(#e3ecf0,#1b2a32);--slate:light-dark(#2e6f8e,#7db9d6);--red:light-dark(#c9100a,#ff7a70);--fill:#2e6f8e;--hot:#d3120b;--line:light-dark(#b9c7ce,#3a4d57)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1100px;margin:auto;padding:0 18px}
+header .w{padding-top:0}header i{display:block;width:54px;height:18px;background:var(--hot);margin-bottom:18px}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.08;margin:0 0 12px;text-wrap:balance}
+h1{font-size:clamp(32px,6vw,50px)}h2{font-size:clamp(26px,4vw,34px)}
+p{margin:0 0 14px;max-width:68ch}.s{color:var(--soft);font-size:14px}
+section{padding:34px 0}.pale{background:var(--pale)}
+.g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+@media(max-width:700px){.g{grid-template-columns:minmax(0,1fr)}}
+label{display:block;font-weight:600;font-size:15px;margin:0 0 14px}
+input,select{display:block;width:100%;min-height:44px;font:16px Inter,system-ui,sans-serif;margin-top:4px;padding:8px 10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:3px}
+input[type=range]{padding:0;border:0;background:none;accent-color:var(--fill)}
+:focus-visible{outline:3px solid var(--slate);outline-offset:2px}
+.seg{display:flex;gap:8px;margin:0 0 16px;border:0;padding:0}.seg label{flex:1;margin:0;font-weight:600}
+.seg input{position:absolute;opacity:0;width:1px;min-height:0}.seg span{display:grid;place-items:center;min-height:44px;border:1px solid var(--slate);border-radius:3px;padding:6px;text-align:center;cursor:pointer}
+.seg input:checked+span{background:var(--fill);color:#fff}.seg input:focus-visible+span{outline:3px solid var(--slate);outline-offset:2px}
+.row{padding:11px 0;border-top:1px solid var(--line)}.row div{display:flex;justify-content:space-between;gap:12px}.row b{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:16px;background:var(--fill);margin-top:6px;min-width:2px}.bar.r{background:var(--hot)}
+.big{font:600 clamp(24px,4vw,32px)/1.2 "Source Serif 4",Georgia,serif;margin-bottom:10px}
+.neg{color:var(--red)}
+ol.y{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}ol.y li{border-top:8px solid var(--fill);padding-top:8px}ol.y li.r{border-color:var(--hot)}ol.y b{display:block}
+.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0 16px}
+a{color:var(--slate)}ul{padding-left:20px;max-width:70ch}li{margin-bottom:8px}
+</style></head><body>
+<header><div class="w"><i></i>
+<p class="s"><a href="/learnings/">&larr; All learnings</a> · Research only, not investment advice.</p>
+<h1>When you lose, who gets the money?</h1>
+<p>Your fund buys one share at ₹100. The person who sold it had paid ₹60. Move the price and see who ends up with what.</p>
+</div></header>
+<section style="padding-top:8px"><div class="w g">
+<div>
+<label>Price falls to <output id="po"></output><input type="range" id="p" min="30" max="100" value="70"></label>
+<fieldset class="seg"><label><input type="radio" name="a" id="hold"><span>You hold</span></label><label><input type="radio" name="a" id="sell" checked><span>You sell at the fall</span></label></fieldset>
+<label>Later the price is <output id="lo"></output><input type="range" id="l" min="30" max="160" value="100"></label>
+<p id="say" class="big" aria-live="polite"></p>
+<p class="s">Not every price comes back. Set the later price below the fall to see that case.</p>
+</div><div id="led"></div>
+</div></section>
+<section class="pale"><div class="w">
+<h2>Set a growth goal as a range</h2>
+<p>Nobody can promise one number. The past Nifty 50 gives an honest range to plan inside.</p>
+<div class="g"><div>
+<label>Amount set aside (₹)<input type="number" id="amt" inputmode="numeric" min="0" step="1000" value="100000"></label>
+<fieldset class="seg"><label><input type="radio" name="n" id="n5"><span>5 years</span></label><label><input type="radio" name="n" id="n7" checked><span>7 years</span></label></fieldset>
+<div class="f"><label>Growth goal, % a year<input type="number" id="gr" step="0.5" value="10"></label>
+<label>Fund cost, % a year<input type="number" id="co" step="0.01" min="0" value="0.81"></label>
+<label>Inflation, % a year<input type="number" id="inf" step="0.5" min="0" value="5"></label></div>
+<p id="ver" aria-live="polite"></p>
+</div><div>
+<p class="big" id="keep"></p><div id="cost"></div>
+</div></div>
+<h2 style="margin-top:26px;font-size:24px">What the same money could become</h2><div id="rng"></div>
+<p class="s">After fund cost, before tax and inflation. The 5% inflation figure is a placeholder; change it. Tax is 12.5% plus 4% cess on gains above ₹1.25 lakh, assuming you sell everything in one year and use no other exemption.</p>
+</div></section>
+<section><div class="w">
+<h2>Rebalance once a year, look twice</h2>
+<p>Each fund aims for a fifth. Leave it alone between 15% and 25%, so a rare big winner still has room to run. Use new money first, because buying triggers no tax. Sell only when that isn't enough.</p>
+<div class="f" id="fi"></div>
+<label style="max-width:320px">New money to add this year (₹)<input type="number" id="m" inputmode="numeric" min="0" value="10000"></label>
+<p class="big" id="rv" aria-live="polite"></p><div id="rb"></div>
+<p class="s">The amounts are made up. The five funds are proposed, not approved. Whatever you type stays in this browser.</p>
+</div></section>
+<section class="pale"><div class="w">
+<h2>The seven-year path</h2>
+<ol class="y">
+<li><b>Before you start</b>Keep emergency money and family income elsewhere.</li>
+<li><b>Year 1</b>Enter in steps. Write why you chose each fund.</li>
+<li><b>Years 2 to 5</b>Half-yearly: check the manager, rules and governance. Yearly: rebalance if a fund is outside its band.</li>
+<li class="r"><b>Years 6 and 7</b>Move about a third, then another third, to something steadier. A fall in the last year can't then undo the whole plan.</li>
+<li><b>End of year 7</b>Compare the result with a plain Nifty fund over the same dates.</li></ol>
+</div></section>
+<section><div class="w">
+<h2>Four gaps in the “How a mutual fund works” picture</h2>
+<ul>
+<li><b>“Value recovers over time”</b> is a hope, not a rule. Broad indexes have recovered so far. A single fund or theme may not.</li>
+<li><b>“Assets secure”</b> means the fund house can't run off with them. It doesn't protect you from a price fall.</li>
+<li><b>“Tiny fee”</b> is taken every year, in good years and bad. The bars above show what it adds up to.</li>
+<li><b>“Panic sell”</b> isn't the only reason to sell. Leaving a fund whose exit condition was met is discipline.</li></ul>
+<p class="s">Where the figures come from: seven-year Nifty 50 returns with dividends since June 1999, from <a href="https://www.outlookmoney.com/invest/mutual-funds/7-years-the-magic-cut-off-when-equities-stop-losing-and-start-winning">Outlook Money on a FundsIndia study</a>. Five-year Nifty 50 returns, July 1999 to July 2024, from <a href="https://stableinvestor.com/2024/07/3-5-7-years-nifty50-cagr-return-analysis.html">Stable Investor</a>, which doesn't say whether dividends are included. Yearly rebalancing: <a href="https://corpaemdisp.essp.c1.vanguard.com/content/corporatesite/us/en/corp/articles/tuning-frequency-for-rebalancing.html">Vanguard</a>. Tax: <a href="https://www.outlookmoney.com/invest/mutual-funds/tax-reckoner-2026-27-how-mutual-fund-investments-will-be-taxed-after-budget">Outlook Money, 2026-27</a>. Fund cost is the average total expense ratio of the five proposed funds in the <a href="https://mf.vipulanand.in/reports/daily/2026-12-25/">25 Dec 2026 report</a>. Education, not investment advice.</p>
+</div></section>
+<script>{
+const $=i=>document.getElementById(i),R=x=>(x<0?'−':'')+'₹'+Math.abs(Math.round(x)).toLocaleString('en-IN'),S=x=>(x>0?'+':'')+R(x),v=i=>Math.max(0,+$(i).value||0);
+const F=[['ABSL PSU Equity',28000],['Invesco India Mid Cap',21000],['BOI Mfg & Infra',19000],['SBI Healthcare',22000],['Bandhan Small Cap',10000]];
+$('fi').innerHTML=F.map((f,i)=>`<label>${f[0].replace('&','&amp;')} (₹)<input type="number" id="f${i}" inputmode="numeric" min="0" value="${f[1]}"></label>`).join('');
+const row=(t,x,w,r,txt)=>`<div class="row"><div><span>${t}</span><b class="${x<0?'neg':''}">${txt||S(x)}</b></div>${w==null?'':`<div class="bar ${r?'r':''}" style="width:${Math.max(0,Math.min(100,w))}%"></div>`}</div>`;
+const K='guidance-v1',ids=[...document.querySelectorAll('input')].map(e=>e.id);
+try{const d=JSON.parse(localStorage.getItem(K)||'{}');for(const i of ids)if(i in d){const e=$(i);e.type=='radio'?e.checked=d[i]:e.value=d[i]}}catch(e){}
+const draw=()=>{
+ const p=+$('p').value,l=+$('l').value,sold=$('sell').checked,you=sold?p-100:l-100,buy=sold?l-p:0;
+ $('po').textContent='₹'+p;$('lo').textContent='₹'+l;
+ $('say').textContent=sold?(p==100?'You sold at what you paid.':buy>0?`Your loss is locked at ₹${100-p}. Your buyer has gained ₹${buy}.`:buy<0?`You lost ₹${100-p}. Your buyer has now lost ₹${-buy} too.`:`You lost ₹${100-p}. No one has gained from your sale.`):(l<100?`You are down ₹${100-l} on paper. No one was paid it.`:l>100?`You are up ₹${l-100}, on paper until you sell.`:'You are back where you started.');
+ $('led').innerHTML=row('The earlier seller, who sold to your fund at ₹100',40,40/1.3)+row(sold?'You, now out':'You, still holding',you,Math.abs(you)/1.3,you<0)+(sold?row('Whoever bought from you',buy,Math.abs(buy)/1.3,buy<0):row('A new buyer',0,null,0,'No one yet'))+row('Fund house, brokers, exchange, tax office',0,null,0,'Paid either way');
+ const A=v('amt'),n=$('n7').checked?7:5,g=(+$('gr').value||0)/100,c=v('co')/100,f=v('inf')/100;
+ const G=A*(1+g)**n,N=A*Math.max(0,1+g-c)**n,T=.13*Math.max(0,N-A-125000),E=N-T,Q=E/(1+f)**n,top=Math.max(G,1);
+ $('keep').textContent=`${R(A)} becomes ${R(E)}, worth ${R(Q)} in today's money.`;
+ $('cost').innerHTML=row("Yours, in today's money",Q,Q/top*100,0,R(Q))+row('Lost to inflation',0,(E-Q)/top*100,1,R(E-Q))+row('Fund cost, with its lost growth',0,(G-N)/top*100,1,R(G-N))+row('Tax at the end',0,T/top*100,1,R(T));
+ const w=g*100;
+ $('ver').textContent=n==7?(w>15?'This is above 15%, the average seven-year return of the Nifty 50. Treat anything up here as luck, not as a plan.':w>10?'Reachable but not dependable. 15% was the seven-year average; falling short was common.':'A sensible plan. The Nifty 50 beat 10% in 84% of its seven-year stretches.'):(w>8?'Uncertain in five years. About one in four five-year stretches of the Nifty 50 earned 8% or less.':'A careful goal. The Nifty 50 beat 8% in about three of four five-year stretches.');
+ const lo=n==7?5:-2.3,H=[['Weakest past stretch, '+String(lo).replace('-','−')+'% a year',lo],['Your goal, '+w+'% a year',w],['Good but not promised, 15% a year',15]].map(x=>[x[0],A*Math.max(0,1+x[1]/100-c)**n]),mx=Math.max(1,...H.map(x=>x[1]));
+ $('rng').innerHTML=H.map(x=>row(x[0],x[1],x[1]/mx*100,0,R(x[1]))).join('')+row('A bad moment on the way: a 50% fall from what you put in',A/2,A/2/mx*100,1,R(A/2));
+ const V=F.map((_,i)=>v('f'+i)),M=v('m'),Z=V.reduce((a,b)=>a+b,0)+M,t=Z/5,need=V.map(x=>Math.max(0,t-x)),ns=need.reduce((a,b)=>a+b,0),add=need.map(x=>ns?M*x/ns:0),W=V.map((x,i)=>x+add[i]),out=Z>0&&W.some(x=>x/Z>.25+1e-9||x/Z<.15-1e-9);
+ $('rv').textContent=!Z?'Enter what each fund is worth.':out?'New money is not enough. Move back to a fifth each.':M?'New money is enough. Sell nothing.':'All five are inside their bands. Do nothing.';
+ $('rb').innerHTML=!Z?'':F.map((x,i)=>{const mv=t-W[i],a=[];if(add[i]>=1)a.push('add '+R(add[i]));if(out&&Math.abs(mv)>=1)a.push(mv>0?'move in '+R(mv):'sell '+R(-mv));return row(x[0].replace('&','&amp;')+', '+((V[i]/Math.max(1,Z-M))*100).toFixed(1)+'% now',0,V[i]/Math.max(1,Z-M)*100,V[i]/Math.max(1,Z-M)>.25||V[i]/Math.max(1,Z-M)<.15,a.join(', ')||'leave')}).join('');
+};
+document.addEventListener('input',()=>{draw();try{localStorage.setItem(K,JSON.stringify(Object.fromEntries(ids.map(i=>[i,$(i).type=='radio'?$(i).checked:$(i).value]))))}catch(e){}});
+draw();
+}</script></body></html>

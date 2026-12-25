@@ -2,6 +2,10 @@
 
 Notable changes to the published site at [mf.vipulanand.in](https://mf.vipulanand.in). Newest first. Dates are India Standard Time (Asia/Calcutta).
 
+## 25 Dec 2026
+
+- Added [Learnings](learnings/), at my request: a handoff note on where the research stands, the eight single-job rule layers, first principles with a ten-year check and a decision record, a note on who gains from a loss, an interactive guidance tool, a dated trail of work and the data as CSV. All rule proposals are drafts; the rulebook is unchanged.
+
 ## 24 Dec 2026
 
 - Added the v1.3 amendment to the [rulebook](method/rulebook/), adopted by Vipul at 10:49 AM IST: Question A settled as option (b), so matched-mandate history runs from the longest-serving manager still named on the fund; Proposal D settled as option (c), so a multi-sector theme is flagged only when it is also stretched on valuation (Proposal C, still open). The clean rerun that waited on Question A can now run. Both changes are provisional.

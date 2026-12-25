@@ -1,0 +1,16 @@
+fund,report_rank,result,left_at_layer_and_reason
+ABSL PSU Equity,1,top 5,
+Invesco India Infra,2,left,3 Trust: manager 1.8 years
+Invesco India Mid Cap,3,top 5,
+BOI Mfg & Infra,4,top 5,
+Canara Robeco Infra,5,reserve,5 Fit: same theme as BOI Mfg & Infra
+BOI Small Cap,6,left,3 Trust: managers 2.2 years at most
+SBI Healthcare Opps,7,top 5,
+Bandhan Small Cap,8,top 5,
+SBI Focused,9,reserve,5 Fit: sixth in line
+ICICI Pru Mid Cap,10,left,2 Fat tail: 2 of 4 marks
+ICICI Pru Focused,11,left,5 Fit: seventh in line
+Quant Large & Mid,12,left,3 Trust: governance hold
+Quant Infra,13,left,3 Trust: governance hold
+SBI PSU,14,left,2 Fat tail: 2 of 4 marks
+DSP Value,15,left,3 Trust: lead manager 0.6 years

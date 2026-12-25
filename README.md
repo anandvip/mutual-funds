@@ -6,6 +6,18 @@ Fatail Singh's research on capital-growth mutual funds using the fat-tail approa
 
 - [`capgrowfat.md`](capgrowfat.md) is the core-idea reference: a transcript on power laws and fat tails in market returns.
 
+## Learnings
+
+Where the research stands so far, written by Claude (Duet) on 25 Dec 2026 so that any person or tool can pick it up. Drafts for review: nothing here changes the rulebook. Research only, not investment advice.
+
+- [Start here: where the research stands](learnings/): status, the proposed five funds and the open decisions
+- [Fund rules in layers](learnings/rules-layers/): eight layers with one job each, narrowing 15 funds to five
+- [First principles and the decision record](learnings/first-principles/): nine principles, the ten-year check, and how to trace a bad choice
+- [When you lose, who gets the money?](learnings/where-losses-go/): who gains from a loss, and what investing costs
+- [Guidance tool](learnings/guidance-tool/): interactive growth range, costs and rebalancing check
+- [Trail of work](learnings/trail/): dated log of what was asked, done, checked and left open
+- [Handoff note for tools](learnings/README.md) and [data](https://github.com/anandvip/mutual-funds/tree/vipul/learnings/data)
+
 ## Daily reports
 
 Published research editions, newest first in the [archive](reports/). Each edition is research only, not investment advice. Figures are percentages, fund metrics and a ₹10 lakh research-allocation model.

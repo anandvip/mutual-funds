@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>First principles, and how to trace a bad choice</title>
+<meta name="description" content="Nine investing principles, a ten-year check of 11 funds, a decision record and a sizing method. Draft.">
+<link rel="canonical" href="https://mf.vipulanand.in/learnings/first-principles/">
+<style>
+:root{--ink:#1d2330;--mute:#5d6678;--line:#e3e6ec;--bg:#f7f8fa;--star:#009E73;--keep:#0072B2;--watch:#E69F00;--drop:#D55E00;--hold:#CC79A7;--low:#7a4450}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}
+main{max-width:1120px;margin:auto;padding:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:0 0 14px}
+.site-header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;padding:4px 0 12px}
+.site-header a{color:inherit;text-decoration:none}
+.site-header .brand{font-weight:700;letter-spacing:.01em}
+.site-header nav{display:flex;gap:14px;font-size:.9rem}
+.site-header nav a{color:var(--mute,#5d6678)}
+.site-header nav a:hover{color:var(--ink,#1d2330)}
+.site-header nav a[aria-current="page"]{color:var(--ink,#1d2330);font-weight:600}
+.disclaimer{background:#fff6e8;border:1px solid #ecd9b5;border-radius:10px;padding:10px 14px;margin:0 0 14px;font-size:.95rem}
+.edition-meta{color:var(--mute,#5d6678);font-size:.9rem;margin:0 0 12px}
+.lede{margin:0 0 1rem}
+.toc{display:flex;flex-wrap:wrap;gap:8px 16px;margin:0 0 16px;font-size:.9rem}
+.toc a{color:#005a8c}
+.report p,.report li{line-height:1.55}
+.report h1{font-size:1.35rem;line-height:1.3;margin:0 0 .5rem}
+.report h2,.report h3{font-size:1rem;margin:1.1rem 0 .5rem}
+.report h2:first-child{margin-top:.2rem}
+.report ul,.report ol{margin:.2rem 0 .8rem;padding-left:1.2rem}
+.report li{margin:.25rem 0}
+.archive-list{list-style:none;margin:0;padding:0}
+.archive-list li{border-bottom:1px solid var(--line,#e3e6ec);padding:10px 0}
+.archive-list a{color:#005a8c;font-weight:600;text-decoration:none}
+.archive-list a:hover{text-decoration:underline}
+.archive-list .meta{display:block;color:var(--mute,#5d6678);font-size:.85rem;margin-top:2px}
+.tbl{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+.scrollhint{display:none;color:var(--mute);font-size:.8rem;margin:0 0 6px}
+table{width:100%;font-size:.82rem}
+.tbl table{border-collapse:separate;border-spacing:0;width:100%;font-size:.82rem}
+th,td{padding:6px 7px;border-bottom:1px solid var(--line);text-align:left}
+th{color:var(--mute);font-weight:600}
+.tbl th:first-child,.tbl td:first-child{
+position:sticky;left:0;z-index:2;background:#fff;text-align:left;white-space:normal;
+border-right:1px solid var(--line);box-shadow:2px 0 4px -2px rgba(29,35,48,.12)}
+.tbl thead th:first-child{z-index:3;background:#fff}
+.tbl table.has-rank th:first-child,.tbl table.has-rank td:first-child{
+width:2.1rem;min-width:2.1rem;max-width:2.1rem;padding:6px 4px;text-align:center;
+left:0;border-right:none;box-shadow:none}
+.tbl table.has-rank th:nth-child(2),.tbl table.has-rank td:nth-child(2){
+position:sticky;left:2.1rem;z-index:2;background:#fff;text-align:left;white-space:normal;
+border-right:1px solid var(--line);box-shadow:2px 0 4px -2px rgba(29,35,48,.12)}
+.tbl table.has-rank thead th:first-child,.tbl table.has-rank thead th:nth-child(2){z-index:3;background:#fff}
+.card{max-width:100%;min-width:0}
+.report p,.report li,.report code,.disclaimer,.edition-meta,footer,blockquote,.lede,.archive-list .meta{
+overflow-wrap:anywhere;word-break:break-word}
+@media (max-width:720px){
+.scrollhint{display:block}
+.tbl th:first-child,.tbl td:first-child{min-width:7rem;max-width:9.5rem;white-space:normal}
+.tbl table.has-rank th:first-child,.tbl table.has-rank td:first-child{
+width:2.1rem;min-width:2.1rem;max-width:2.1rem}
+.tbl table.has-rank th:nth-child(2),.tbl table.has-rank td:nth-child(2){
+min-width:6.5rem;max-width:8.5rem;white-space:normal}
+}
+footer{color:var(--mute);font-size:.8rem;text-align:center;padding:8px 8px 20px}
+a{color:#005a8c}
+figure{margin:0 0 14px}
+figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
+figure a{display:block}
+figcaption{color:var(--mute);font-size:.85rem;margin-top:6px}
+.card h2{font-size:1.1rem;margin:1.4rem 0 .5rem}.card h1{font-size:1.5rem;line-height:1.25;margin:0 0 .3rem}.card li{margin:.3rem 0}.crumb{font-size:.9rem;margin:0 0 10px}td,th{vertical-align:top}
+</style>
+</head>
+<body>
+<main>
+<header class="site-header">
+  <a class="brand" href="/">mutual-funds</a>
+  <nav>
+    <a href="/reports/">Daily reports</a>
+    <a href="/reports/latest/">Latest</a>
+    <a href="/method/">Method</a>
+    <a href="/study/">Study</a>
+    <a href="/learnings/" aria-current="page">Learnings</a>
+  </nav>
+</header>
+<p class="disclaimer"><strong>Research only, not investment advice.</strong></p>
+<p class="crumb"><a href="/learnings/">&larr; All learnings</a></p>
+<section class="card">
+<h1>First principles, and how to trace a bad choice</h1>
+<p><em>25 Dec 2026 · Draft for review, not adopted · Written by Claude (Duet)</em></p>
+<p>This system sorts evidence. It does not predict returns.</p>
+<h2>Nine principles</h2>
+<ol>
+<li><strong>Survive first.</strong> No single loss may end the plan.</li>
+<li><strong>The past is evidence, not a forecast.</strong> Write a range of outcomes, never one expected return.</li>
+<li><strong>The index fund is the opponent.</strong> A pick that cannot beat it after costs has no reason to be here.</li>
+<li><strong>Test in more than one kind of market.</strong> A fund that shone in one five-year stretch has passed one test.</li>
+<li><strong>Luck looks like skill.</strong> Always record how many funds were screened, because more screening finds more lucky ones.</li>
+<li><strong>One rule, one job, fixed before the result is seen.</strong></li>
+<li><strong>Size follows the loss you can bear,</strong> never how sure you feel.</li>
+<li><strong>Write down what would prove you wrong</strong> before any money moves.</li>
+<li><strong>Never edit an old record.</strong> Corrections are new, dated entries.</li>
+</ol>
+<h2>What ten years show that five hide</h2>
+<p>In 2021–2025 all 11 watchlist funds with a full ten-year record beat the Nifty 50 fund. In 2016–2020 only three did: SBI Focused, Invesco India Mid Cap and Quant Large &amp; Mid.</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Fund</th>
+<th>2016–2020, % a year</th>
+<th>2021–2025, % a year</th>
+<th>2016–2025, % a year</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Invesco India Mid Cap</td>
+<td>14.1</td>
+<td>25.7</td>
+<td>19.8</td>
+</tr>
+<tr>
+<td>Quant Infra</td>
+<td>11.8</td>
+<td>28.4</td>
+<td>19.8</td>
+</tr>
+<tr>
+<td>BOI Mfg &amp; Infra</td>
+<td>11.2</td>
+<td>27.0</td>
+<td>18.9</td>
+</tr>
+<tr>
+<td>Invesco India Infra</td>
+<td>10.9</td>
+<td>26.0</td>
+<td>18.2</td>
+</tr>
+<tr>
+<td>ICICI Pru Focused</td>
+<td>12.0</td>
+<td>23.5</td>
+<td>17.6</td>
+</tr>
+<tr>
+<td>ICICI Pru Mid Cap</td>
+<td>10.7</td>
+<td>23.9</td>
+<td>17.1</td>
+</tr>
+<tr>
+<td>Quant Large &amp; Mid</td>
+<td>13.2</td>
+<td>20.6</td>
+<td>16.8</td>
+</tr>
+<tr>
+<td>Canara Robeco Infra</td>
+<td>6.2</td>
+<td>28.1</td>
+<td>16.7</td>
+</tr>
+<tr>
+<td>SBI Focused</td>
+<td>14.7</td>
+<td>17.8</td>
+<td>16.2</td>
+</tr>
+<tr>
+<td>SBI PSU</td>
+<td>1.3</td>
+<td>30.7</td>
+<td>15.0</td>
+</tr>
+<tr>
+<td><strong>Nifty 50 fund</strong></td>
+<td>13.0</td>
+<td>14.4</td>
+<td>13.7</td>
+</tr>
+<tr>
+<td>SBI Healthcare</td>
+<td>6.7</td>
+<td>17.7</td>
+<td>12.1</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>No full decade yet:</strong> ABSL PSU Equity, Bandhan Small Cap, BOI Small Cap and DSP Value.</li>
+<li><strong>Among the proposed five:</strong> only Invesco India Mid Cap beat the Nifty fund in both halves.</li>
+<li><strong>Caution:</strong> these 11 were chosen after they had done well, so even the ten-year column flatters them.</li>
+</ul>
+<p>Proposal: show both halves and the ten-year figure beside every fund as a note, and mark younger funds "decade unproven". It should not cut or rank until it passes the sandbox test.</p>
+<h2>The decision record</h2>
+<p>One dated entry per decision, written before the outcome is known. Percentages only in this public repo, never amounts.</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>What goes in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Decision</td>
+<td>Buy, add, hold, stop or skip, with the date</td>
+</tr>
+<tr>
+<td>Evidence</td>
+<td>Report date, NAV date, rulebook version, number of funds screened</td>
+</tr>
+<tr>
+<td>Layer results</td>
+<td>Pass or fail at each layer, with the figure</td>
+</tr>
+<tr>
+<td>Reason</td>
+<td>The investor's own words, and whether a rule was overridden</td>
+</tr>
+<tr>
+<td>What we expect</td>
+<td>A range, including the worst fall we accept</td>
+</tr>
+<tr>
+<td>What proves it wrong</td>
+<td>The exit condition and the next review date</td>
+</tr>
+<tr>
+<td>Outcome</td>
+<td>Added later as a new entry, beside the Nifty fund over the same dates</td>
+</tr>
+</tbody>
+</table></div>
+<p>When something goes wrong, the entry shows which of four things failed:</p>
+<ol>
+<li><strong>Data:</strong> a figure was wrong or late. Fix the source.</li>
+<li><strong>Rule:</strong> the figures were right and the rule let a bad fund through. Test a change in the sandbox.</li>
+<li><strong>Override:</strong> the rule said no and we went ahead. Keep the rule.</li>
+<li><strong>Chance:</strong> everything was followed and it still lost. Change nothing on one case.</li>
+</ol>
+<h2>Starting size and adding slowly</h2>
+<ol>
+<li><strong>Set the loss first.</strong> Choose the loss you could take without touching household income.</li>
+<li><strong>Work back to the ceiling.</strong> Assume a fall of 50%, a little worse than the deepest on this list (−47.1%, SBI PSU). The ceiling is then twice that loss. A real fall can be deeper.</li>
+<li><strong>Start with a fifth of the ceiling.</strong></li>
+<li><strong>Add in equal steps on fixed review dates,</strong> only if the record is complete and no exit condition was met. A rising price is not a reason to add.</li>
+<li><strong>Never go past the ceiling</strong> without setting a new loss figure first.</li>
+</ol>
+<p>Example with made-up numbers: a bearable loss of ₹1,00,000 gives a ceiling of ₹2,00,000 and a first step of ₹40,000 across the five.</p>
+<h2>Funds outside the list</h2>
+<p>The screen covers 181 funds, and 23 passed all four marks on 25 Dec. Freeze three dated paper lists on the same day: the five, the screened funds not picked, and the Nifty fund. If the ones left out keep doing better, the rules are choosing badly.</p>
+<h2>Wider evidence</h2>
+<ul>
+<li>Over ten years to June 2026, 81.67% of Indian mid- and small-cap funds trailed their benchmark (<a href="https://www.spglobal.com/spdji/en/documents/spiva/spiva-india-scorecard-mid-year-2026.pdf">S&amp;P SPIVA India, mid-year 2026</a>).</li>
+<li>On average 21% of top-quarter equity funds stayed in the top quarter over the next five years; chance alone would give about 25% (<a href="https://www.5paisa.com/blog/only-21-of-top-quartile-equity-funds-retained-ranking-over-next-five-years">5paisa on FundsIndia's October 2026 report</a>).</li>
+</ul>
+<p>The ten-year table is worked out from the calendar-year returns in the <a href="/reports/daily/2026-12-25/">25 Dec report</a>. The yearly figures are in <a href="/learnings/data/decade-returns.csv">decade-returns.csv</a>.</p>
+</section>
+<footer>Research only, not investment advice.</footer>
+</main>
+</body>
+</html>

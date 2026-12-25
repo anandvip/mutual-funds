@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When you lose, who gets the money?</title>
+<meta name="description" content="Who gains when an investor loses, and who is paid either way.">
+<link rel="canonical" href="https://mf.vipulanand.in/learnings/where-losses-go/">
+<style>
+:root{--ink:#1d2330;--mute:#5d6678;--line:#e3e6ec;--bg:#f7f8fa;--star:#009E73;--keep:#0072B2;--watch:#E69F00;--drop:#D55E00;--hold:#CC79A7;--low:#7a4450}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}
+main{max-width:1120px;margin:auto;padding:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:0 0 14px}
+.site-header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;padding:4px 0 12px}
+.site-header a{color:inherit;text-decoration:none}
+.site-header .brand{font-weight:700;letter-spacing:.01em}
+.site-header nav{display:flex;gap:14px;font-size:.9rem}
+.site-header nav a{color:var(--mute,#5d6678)}
+.site-header nav a:hover{color:var(--ink,#1d2330)}
+.site-header nav a[aria-current="page"]{color:var(--ink,#1d2330);font-weight:600}
+.disclaimer{background:#fff6e8;border:1px solid #ecd9b5;border-radius:10px;padding:10px 14px;margin:0 0 14px;font-size:.95rem}
+.edition-meta{color:var(--mute,#5d6678);font-size:.9rem;margin:0 0 12px}
+.lede{margin:0 0 1rem}
+.toc{display:flex;flex-wrap:wrap;gap:8px 16px;margin:0 0 16px;font-size:.9rem}
+.toc a{color:#005a8c}
+.report p,.report li{line-height:1.55}
+.report h1{font-size:1.35rem;line-height:1.3;margin:0 0 .5rem}
+.report h2,.report h3{font-size:1rem;margin:1.1rem 0 .5rem}
+.report h2:first-child{margin-top:.2rem}
+.report ul,.report ol{margin:.2rem 0 .8rem;padding-left:1.2rem}
+.report li{margin:.25rem 0}
+.archive-list{list-style:none;margin:0;padding:0}
+.archive-list li{border-bottom:1px solid var(--line,#e3e6ec);padding:10px 0}
+.archive-list a{color:#005a8c;font-weight:600;text-decoration:none}
+.archive-list a:hover{text-decoration:underline}
+.archive-list .meta{display:block;color:var(--mute,#5d6678);font-size:.85rem;margin-top:2px}
+.tbl{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+.scrollhint{display:none;color:var(--mute);font-size:.8rem;margin:0 0 6px}
+table{width:100%;font-size:.82rem}
+.tbl table{border-collapse:separate;border-spacing:0;width:100%;font-size:.82rem}
+th,td{padding:6px 7px;border-bottom:1px solid var(--line);text-align:left}
+th{color:var(--mute);font-weight:600}
+.tbl th:first-child,.tbl td:first-child{
+position:sticky;left:0;z-index:2;background:#fff;text-align:left;white-space:normal;
+border-right:1px solid var(--line);box-shadow:2px 0 4px -2px rgba(29,35,48,.12)}
+.tbl thead th:first-child{z-index:3;background:#fff}
+.tbl table.has-rank th:first-child,.tbl table.has-rank td:first-child{
+width:2.1rem;min-width:2.1rem;max-width:2.1rem;padding:6px 4px;text-align:center;
+left:0;border-right:none;box-shadow:none}
+.tbl table.has-rank th:nth-child(2),.tbl table.has-rank td:nth-child(2){
+position:sticky;left:2.1rem;z-index:2;background:#fff;text-align:left;white-space:normal;
+border-right:1px solid var(--line);box-shadow:2px 0 4px -2px rgba(29,35,48,.12)}
+.tbl table.has-rank thead th:first-child,.tbl table.has-rank thead th:nth-child(2){z-index:3;background:#fff}
+.card{max-width:100%;min-width:0}
+.report p,.report li,.report code,.disclaimer,.edition-meta,footer,blockquote,.lede,.archive-list .meta{
+overflow-wrap:anywhere;word-break:break-word}
+@media (max-width:720px){
+.scrollhint{display:block}
+.tbl th:first-child,.tbl td:first-child{min-width:7rem;max-width:9.5rem;white-space:normal}
+.tbl table.has-rank th:first-child,.tbl table.has-rank td:first-child{
+width:2.1rem;min-width:2.1rem;max-width:2.1rem}
+.tbl table.has-rank th:nth-child(2),.tbl table.has-rank td:nth-child(2){
+min-width:6.5rem;max-width:8.5rem;white-space:normal}
+}
+footer{color:var(--mute);font-size:.8rem;text-align:center;padding:8px 8px 20px}
+a{color:#005a8c}
+figure{margin:0 0 14px}
+figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
+figure a{display:block}
+figcaption{color:var(--mute);font-size:.85rem;margin-top:6px}
+.card h2{font-size:1.1rem;margin:1.4rem 0 .5rem}.card h1{font-size:1.5rem;line-height:1.25;margin:0 0 .3rem}.card li{margin:.3rem 0}.crumb{font-size:.9rem;margin:0 0 10px}td,th{vertical-align:top}
+</style>
+</head>
+<body>
+<main>
+<header class="site-header">
+  <a class="brand" href="/">mutual-funds</a>
+  <nav>
+    <a href="/reports/">Daily reports</a>
+    <a href="/reports/latest/">Latest</a>
+    <a href="/method/">Method</a>
+    <a href="/study/">Study</a>
+    <a href="/learnings/" aria-current="page">Learnings</a>
+  </nav>
+</header>
+<p class="disclaimer"><strong>Research only, not investment advice.</strong></p>
+<p class="crumb"><a href="/learnings/">&larr; All learnings</a></p>
+<section class="card">
+<h1>When you lose, who gets the money?</h1>
+<p><em>25 Dec 2026 · Learning note · Written by Claude (Duet)</em></p>
+<p>A loss has no single winner. It splits into three parts, and a fourth group is paid either way.</p>
+<ol>
+<li><strong>The earlier seller.</strong> A fund buys a share at ₹100 and it falls to ₹70. Whoever sold it at ₹100 already left with the cash.</li>
+<li><strong>Nobody.</strong> The ₹30 fall itself goes into no one's pocket. If a neighbour's land sells cheaply, yours is worth less on paper, but no one received the difference.</li>
+<li><strong>The patient buyer.</strong> Sell in panic at ₹70 and, if it climbs back to ₹100, the ₹30 recovery belongs to whoever bought from you.</li>
+</ol>
+<p><strong>Paid whether you win or lose:</strong> the fund house, brokers, the exchange and the tax office. That is the cost of investing.</p>
+<h2>What the cost adds up to</h2>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>₹1,00,000 for 7 years, growing 10% a year before cost</th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Final value before any cost</td>
+<td>₹1,94,872</td>
+</tr>
+<tr>
+<td>Taken by a 0.81% yearly fund cost, with its lost growth</td>
+<td>₹9,826</td>
+</tr>
+<tr>
+<td>Left for the investor, no tax due at this size</td>
+<td>₹1,85,046</td>
+</tr>
+<tr>
+<td>What that buys in today's money, at 5% inflation</td>
+<td>₹1,31,509</td>
+</tr>
+</tbody>
+</table></div>
+<p>The 0.81% is the average total expense ratio of the proposed five in the 25 Dec report. The growth and inflation rates are examples, not forecasts. Tax assumes all the gain falls in one year with no other long-term gains using the ₹1.25 lakh exemption.</p>
+<h2>Four gaps in the "How a mutual fund works" picture</h2>
+<p>The picture is on the <a href="/study/">Study page</a>.</p>
+<ul>
+<li><strong>"Value recovers over time"</strong> is a hope, not a rule. Broad indexes have recovered so far. A single fund or theme may not.</li>
+<li><strong>"Assets secure"</strong> means the fund house cannot run off with them. It does not protect against a price fall.</li>
+<li><strong>"Tiny fee"</strong> is taken every year, in good years and bad.</li>
+<li><strong>"Panic sell"</strong> is not the only reason to sell. Leaving a fund whose exit condition was met is discipline.</li>
+</ul>
+<p>Try it with your own prices in the <a href="/learnings/guidance-tool/">guidance tool</a>.</p>
+<h2>Check yourself</h2>
+<p>If you hold through a fall and sell nothing, who received your loss? The answer is in the second point above.</p>
+</section>
+<footer>Research only, not investment advice.</footer>
+</main>
+</body>
+</html>
