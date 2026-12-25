@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The thinking behind rulebook v1.2.2</title>
+<meta name="description" content="Why each fund rule up to v1.2.2 exists, step by step, with what is still not written down. Research only.">
+<link rel="canonical" href="https://mf.vipulanand.in/method/narrative/v1.2.2/">
+<style>
+:root{--ink:#1d2330;--mute:#5d6678;--line:#e3e6ec;--bg:#f7f8fa;--star:#009E73;--keep:#0072B2;--watch:#E69F00;--drop:#D55E00;--hold:#CC79A7;--low:#7a4450}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}
+main{max-width:1120px;margin:auto;padding:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:0 0 14px}
+.site-header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;padding:4px 0 12px}
+.site-header a{color:inherit;text-decoration:none}
+.site-header .brand{font-weight:700;letter-spacing:.01em}
+.site-header nav{display:flex;gap:14px;font-size:.9rem}
+.site-header nav a{color:var(--mute,#5d6678)}
+.site-header nav a:hover{color:var(--ink,#1d2330)}
+.site-header nav a[aria-current="page"]{color:var(--ink,#1d2330);font-weight:600}
+.disclaimer{background:#fff6e8;border:1px solid #ecd9b5;border-radius:10px;padding:10px 14px;margin:0 0 14px;font-size:.95rem}
+.edition-meta{color:var(--mute,#5d6678);font-size:.9rem;margin:0 0 12px}
+.lede{margin:0 0 1rem}
+.toc{display:flex;flex-wrap:wrap;gap:8px 16px;margin:0 0 16px;font-size:.9rem}
+.toc a{color:#005a8c}
+.report p,.report li{line-height:1.55}
+.report h1{font-size:1.35rem;line-height:1.3;margin:0 0 .5rem}
+.report h2,.report h3{font-size:1rem;margin:1.1rem 0 .5rem}
+.report h2:first-child{margin-top:.2rem}
+.report ul,.report ol{margin:.2rem 0 .8rem;padding-left:1.2rem}
+.report li{margin:.25rem 0}
+.archive-list{list-style:none;margin:0;padding:0}
+.archive-list li{border-bottom:1px solid var(--line,#e3e6ec);padding:10px 0}
+.archive-list a{color:#005a8c;font-weight:600;text-decoration:none}
+.archive-list a:hover{text-decoration:underline}
+.archive-list .meta{display:block;color:var(--mute,#5d6678);font-size:.85rem;margin-top:2px}
+.tbl{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+.scrollhint{display:none;color:var(--mute);font-size:.8rem;margin:0 0 6px}
+table{width:100%;font-size:.82rem}
+.tbl table{border-collapse:separate;border-spacing:0;width:100%;font-size:.82rem}
+th,td{padding:6px 7px;border-bottom:1px solid var(--line);text-align:left}
+th{color:var(--mute);font-weight:600}
+.tbl th:first-child,.tbl td:first-child{
+position:sticky;left:0;z-index:2;background:#fff;text-align:left;white-space:normal;
+border-right:1px solid var(--line);box-shadow:2px 0 4px -2px rgba(29,35,48,.12)}
+.tbl thead th:first-child{z-index:3;background:#fff}
+.tbl table.has-rank th:first-child,.tbl table.has-rank td:first-child{
+width:2.1rem;min-width:2.1rem;max-width:2.1rem;padding:6px 4px;text-align:center;
+left:0;border-right:none;box-shadow:none}
+.tbl table.has-rank th:nth-child(2),.tbl table.has-rank td:nth-child(2){
+position:sticky;left:2.1rem;z-index:2;background:#fff;text-align:left;white-space:normal;
+border-right:1px solid var(--line);box-shadow:2px 0 4px -2px rgba(29,35,48,.12)}
+.tbl table.has-rank thead th:first-child,.tbl table.has-rank thead th:nth-child(2){z-index:3;background:#fff}
+.card{max-width:100%;min-width:0}
+.report p,.report li,.report code,.disclaimer,.edition-meta,footer,blockquote,.lede,.archive-list .meta{
+overflow-wrap:anywhere;word-break:break-word}
+@media (max-width:720px){
+.scrollhint{display:block}
+.tbl th:first-child,.tbl td:first-child{min-width:7rem;max-width:9.5rem;white-space:normal}
+.tbl table.has-rank th:first-child,.tbl table.has-rank td:first-child{
+width:2.1rem;min-width:2.1rem;max-width:2.1rem}
+.tbl table.has-rank th:nth-child(2),.tbl table.has-rank td:nth-child(2){
+min-width:6.5rem;max-width:8.5rem;white-space:normal}
+}
+footer{color:var(--mute);font-size:.8rem;text-align:center;padding:8px 8px 20px}
+a{color:#005a8c}
+figure{margin:0 0 14px}
+figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
+figure a{display:block}
+figcaption{color:var(--mute);font-size:.85rem;margin-top:6px}
+.card h2{font-size:1.1rem;margin:1.4rem 0 .5rem}.card h1{font-size:1.5rem;line-height:1.25;margin:0 0 .3rem}.card li{margin:.3rem 0}.crumb{font-size:.9rem;margin:0 0 10px}td,th{vertical-align:top}
+.todo{border-left:4px solid var(--watch);background:#fff9ee;border-radius:0 8px 8px 0;padding:10px 14px;margin:.4rem 0 1rem}.todo p{margin:.2rem 0}.pair{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 12px;font-size:.9rem}.card h3{font-size:1rem;margin:1rem 0 .3rem}
+</style>
+</head>
+<body>
+<main>
+<header class="site-header">
+  <a class="brand" href="/">mutual-funds</a>
+  <nav>
+    <a href="/reports/">Daily reports</a>
+    <a href="/reports/latest/">Latest</a>
+    <a href="/method/" aria-current="page">Method</a>
+    <a href="/study/">Study</a>
+    <a href="/learnings/">Learnings</a>
+  </nav>
+</header>
+<p class="disclaimer"><strong>Research only, not investment advice.</strong></p>
+<p class="crumb"><a href="/method/narrative/">&larr; The thinking behind the rules</a></p>
+<section class="card">
+<h1>The thinking behind rulebook v1.2.2</h1>
+<p class="edition-meta">Covers v1.0 (18 Nov 2026) to v1.2.2 (5 Dec 2026) &middot; Written 25 Dec 2026 by Claude (Duet) from the record &middot; The rules themselves are in the rulebook</p>
+<p class="pair"><a href="/method/narrative/v1.3/">Next version: v1.3 &rarr;</a><a href="/method/rulebook/#v1-2-2-amendment-adopted-by-vipul-5-dec-2026-10-59-am-ist">The rule text</a></p>
+<nav class="toc" aria-label="On this page"><a href="#minute">In one minute</a><a href="#question">The question this version answers</a><a href="#chain">The chain of thought</a><a href="#changed">What changed, and why</a><a href="#funds">What it did to the funds</a><a href="#holds">What holds, and what strains</a><a href="#gaps">Not written down yet</a><a href="#next">Where the next version picks up</a><a href="#sources">Sources</a></nav>
+</section>
+<section class="card" id="minute">
+<h2 style="margin-top:.2rem">In one minute</h2>
+<p>v1.2.2 looks for funds with rare big years, refuses any fund whose fall could end the plan, and then asks how far the record can be believed.</p>
+<p>A picture to come back to: choosing seed for your only field. You want the variety that sometimes gives a bumper crop, but never one that can lose the whole field.</p>
+<p>The version's own change is small. A fund's skew result flips only when it moves clearly past the line.</p>
+</section>
+<section class="card" id="question">
+<h2 style="margin-top:.2rem">The question this version answers</h2>
+<p><strong>Is this change in a fund real, or is it only daily wobble?</strong></p>
+<p>By early December the four tests worked, but a fund sitting almost exactly on a line could pass one day and fail the next with no real news. The first drop day was 8 Dec, so the wobble had to be settled before it.</p>
+</section>
+<section class="card" id="chain">
+<h2 style="margin-top:.2rem">The chain of thought</h2>
+<p>Each step answers one question and hands the next question on. If you lose the thread, start again at step 1.</p>
+<ol>
+<li><strong>The goal: bumper years, no lost field.</strong> A few rare years create most of the growth (a &ldquo;fat tail&rdquo;). Two lessons came from the video shared on 17 Nov: don&rsquo;t sell a rare winner early, and never take a loss that knocks you out.<br><em>Leads to:</em> if the numbers must carry this much weight, are they clean?</li>
+<li><strong>Clean data: whose record is it?</strong> An old record can belong to a different fund, because the regulator, SEBI, regrouped fund types in 2017&ndash;18. So only the part that matches today&rsquo;s purpose and &ldquo;current manager&rdquo; counts towards trust.<br><em>Leads to:</em> with a clean record, what do we check first?</li>
+<li><strong>Survival gate: could a fall ruin us?</strong> Each fund&rsquo;s falls are compared with the Nifty 50 and with funds of its own type. More than 15 points worse than the Nifty raises a flag.<br><em>Leads to:</em> among the funds that survive, which show rare big years?</li>
+<li><strong>Four marks, pass three: is the fat tail really there?</strong> Two marks look for big years: skew (do surprises lean upward?) and tail ratio (are the best months bigger than the worst?). Two guard against falls: capture (does it rise more than it falls with the market?) and the Ulcer Index (how deep and how long is it under water?). Funds are compared with other funds or the Nifty, because fixed cut-offs passed either 8% or 97% of them. Three is enough because a fund needn&rsquo;t be perfect.<br><em>Leads to:</em> how do we stop ourselves bending this for a favourite?</li>
+<li><strong>Fixed clock: decided before the results.</strong> Below three marks at three weeks, a fund is dropped. At four weeks, a person reviews what is left.<br><em>Leads to:</em> what if a fund is sitting right on a line on drop day?</li>
+<li><strong>Live line and buffers: real change or wobble?</strong> The tail-ratio line moves with the Nifty&rsquo;s own ratio. A result near a line flips only when it moves clearly past &plusmn;0.01.<br><em>Leads to:</em> of the funds that pass, which is better?</li>
+<li><strong>Four pillars: the ranking.</strong> Protection in falls, consistency, strength of big years and stability each get a score. The total sets the rank, and marks passed settle ties. One crash counts only once.<br><em>Leads to:</em> a good score can still rest on thin evidence. Can we believe it?</li>
+<li><strong>Confidence label: how far to trust it.</strong> Under five years with the current manager gives Medium at most. If the fund&rsquo;s type hasn&rsquo;t fallen 10% in that time, it gives Low. A red flag (one sector, a stretched price or a governance issue) takes it down one step.<br><em>Leads to:</em> a person decides. Passing is a sieve and never means &ldquo;buy&rdquo;.</li>
+</ol>
+</section>
+<section class="card" id="changed">
+<h2 style="margin-top:.2rem">What changed, and why</h2>
+<p class="scrollhint">Swipe to see more columns.</p><div class="tbl"><table><thead><tr><th>Version</th><th>The problem</th><th>What settled it</th><th>The change</th></tr></thead><tbody><tr><td>Marks v1.1, 17 Nov</td><td>Fixed cut-offs were too strict or too loose</td><td>A backtest: 150 of 408 funds passed three marks, 52 passed all four</td><td>Marks compare a fund with its peers and the Nifty</td></tr><tr><td>v1.0, 18 Nov</td><td>Ideas needed fixed, written rules</td><td>Two outside review rounds</td><td>Survival gate, four pillars, confidence label</td></tr><tr><td>v1.2, 2 Dec</td><td>The tail-ratio line stood at 1.25 while the Nifty&rsquo;s own ratio had moved from 1.252 to 1.280</td><td>A team review on 2 Dec</td><td>The line follows the Nifty, with a &plusmn;0.01 buffer</td></tr><tr><td>v1.2.1, 3 Dec</td><td>&ldquo;Same window&rdquo; could be read two ways</td><td>Three options were set out. The choice was one line for all funds</td><td>One common line, no per-fund lines</td></tr><tr><td>v1.2.2, 5 Dec</td><td>ICICI Pru Mid Cap&rsquo;s skew sat exactly on the middle value on 4 Dec, then 0.0015 above it on 5 Dec</td><td>Eleven runs: a fund&rsquo;s margin typically moved 0.0014 in a day</td><td>&plusmn;0.01 buffer on the skew mark</td></tr></tbody></table></div>
+<p>&ldquo;v1.1&rdquo; is the version of the marks, not a rulebook version. There is no rulebook v1.1.</p>
+<p><strong>Options left behind for v1.2.2:</strong> keep the rule as it was; protect exact ties only; or work out the middle value without the fund being judged. They are in the 4 and 5 Dec reports if a later version wants them.</p>
+</section>
+<section class="card" id="funds">
+<h2 style="margin-top:.2rem">What it did to the funds</h2>
+<ul>
+<li><strong>v1.2:</strong> BOI Small Cap went from four marks to three and ICICI Pru Mid Cap from three to two. Neither fund changed; the line did.</li>
+<li><strong>v1.2.1:</strong> BOI Small Cap stayed at three. A per-fund line would have kept it at four.</li>
+<li><strong>v1.2.2:</strong> no result changed on the day it came in.</li>
+<li><strong>8 Dec, the first drop day:</strong> SBI PSU and ICICI Pru Mid Cap were dropped, both with two marks.</li>
+<li><strong>Labels on 25 Dec under v1.2.2:</strong> 7 Low, 8 Medium, none High.</li>
+</ul>
+</section>
+<section class="card" id="holds">
+<h2 style="margin-top:.2rem">What holds, and what strains</h2>
+<ul>
+<li><strong>Holds: the problem came first.</strong> Every change from v1.2 to v1.2.2 began with something seen in the daily runs.</li>
+<li><strong>Holds: the size was measured.</strong> &plusmn;0.01 came from how much margins normally wobble.</li>
+<li><strong>Strains: the clock and the marks.</strong> Three weeks was first chosen to watch money moving in and out of funds. The drop test uses marks built on years of prices, so three weeks adds little new evidence.</li>
+<li><strong>Strains: one fall, two marks.</strong> A deep fall can hurt both the tail ratio and the Ulcer Index.</li>
+</ul>
+</section>
+<section class="card" id="gaps">
+<h2 style="margin-top:.2rem">Not written down yet</h2>
+<ul>
+<li>Why 15 points, why five years and why a 10% fall. No reason was found for any of the three.</li>
+<li>Approval of the pillar cut-offs. They are Proposal B in the 19 Nov report: three Strong pillars and no Weak gives High, two Weak gives Low, anything else gives Medium.</li>
+<li>The drop rule. It is on the watchlist page and in the reports, but not in the rulebook.</li>
+<li>Why one common line was preferred in v1.2.1.</li>
+</ul>
+</section>
+<section class="card" id="next">
+<h2 style="margin-top:.2rem">Where the next version picks up</h2>
+<p>v1.2.2 left two questions open, and v1.3 took them up:</p>
+<ul>
+<li><strong>Question A:</strong> who counts as the &ldquo;current manager&rdquo; in step 2? The reports used the lead manager.</li>
+<li><strong>Proposal D:</strong> does a theme such as PSU or infrastructure count as &ldquo;one sector&rdquo; in step 8? The reports said yes, because the holdings &ldquo;move as one block&rdquo;.</li>
+</ul>
+<p>Continue with <a href="/method/narrative/v1.3/">the thinking behind v1.3</a>.</p>
+</section>
+<section class="card" id="sources">
+<h2 style="margin-top:.2rem">Sources</h2>
+<ul>
+<li><a href="/method/rulebook/">Rulebook</a>, v1.0 to v1.2.2, and the <a href="/method/watchlist/">watchlist</a></li>
+<li>Daily reports: <a href="/reports/daily/2026-11-19/">19 Nov</a> (Proposals A, B and C), <a href="/reports/daily/2026-11-20/">20 Nov</a> (Proposal D), <a href="/reports/daily/2026-12-03/">3 Dec</a> (one line), <a href="/reports/daily/2026-12-04/">4 Dec</a> and <a href="/reports/daily/2026-12-05/">5 Dec</a> (the skew buffer), <a href="/reports/daily/2026-12-08/">8 Dec</a> (first drops)</li>
+<li><a href="/research/cover/">30-day cover document</a></li>
+<li>The team&rsquo;s own thought-flow note, last updated 8 Dec, which is not in this repo</li>
+</ul>
+<p>The team&rsquo;s change log (changes.md) and its 2 Dec review were not read for this page.</p>
+</section>
+
+<footer>Research only, not investment advice.</footer>
+</main>
+</body>
+</html>

@@ -4,6 +4,8 @@ Notable changes to the published site at [mf.vipulanand.in](https://mf.vipulanan
 
 ## 25 Dec 2026
 
+- Added [The thinking behind the rules](method/narrative/), at my request: one page each for rulebook [v1.2.2](method/narrative/v1.2.2/) and [v1.3](method/narrative/v1.3/), with matching headings, so a later version can pick up the thread. Linked from the rulebook, the Method page and the README, where the rulebook label now reads v1.3. No rule changed.
+
 - Added [Learnings](learnings/), at my request: a handoff note on where the research stands, the eight single-job rule layers, first principles with a ten-year check and a decision record, a note on who gains from a loss, an interactive guidance tool, a dated trail of work and the data as CSV. All rule proposals are drafts; the rulebook is unchanged.
 
 ## 24 Dec 2026
