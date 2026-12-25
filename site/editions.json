@@ -1,0 +1,13 @@
+---
+---
+{%- comment -%} Built by GitHub Pages at every push. Lists each dated folder in reports/daily and cards, so a new edition appears on the front page by itself. {%- endcomment -%}
+{%- assign daily = "" -%}{%- assign short = "" -%}
+{%- for f in site.static_files -%}{%- assign s = f.path | split: "/" -%}
+{%- if s.size == 5 and s[1] == "reports" and s[2] == "daily" and s[4] == "index.html" -%}{%- assign daily = daily | append: s[3] | append: " " -%}{%- endif -%}
+{%- if s.size == 4 and s[1] == "cards" and s[3] == "index.html" -%}{%- assign short = short | append: s[2] | append: " " -%}{%- endif -%}
+{%- endfor -%}
+{%- for p in site.pages -%}{%- assign s = p.path | split: "/" -%}
+{%- if s.size == 4 and s[0] == "reports" and s[1] == "daily" -%}{%- assign daily = daily | append: s[2] | append: " " -%}{%- endif -%}
+{%- if s.size == 3 and s[0] == "cards" -%}{%- assign short = short | append: s[1] | append: " " -%}{%- endif -%}
+{%- endfor -%}
+{"reports":{{ daily | strip | split: " " | uniq | sort | jsonify }},"cards":{{ short | strip | split: " " | uniq | sort | jsonify }}}

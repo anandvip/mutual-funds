@@ -2,6 +2,14 @@
 
 Fatail Singh's research on capital-growth mutual funds using the fat-tail approach: a small number of big winners drive most long-run gains, so the work is to find, watch and shortlist those funds early.
 
+## The website
+
+The front page of [mf.vipulanand.in](https://mf.vipulanand.in/) is `index.html`: a cover, six chapters, today's card and the record. This README is now the repository page only.
+
+- Every study page stays at its own address. The front page reads each one from there, so editing a page updates both.
+- New daily reports and cards appear by themselves once they sit in `reports/daily/YYYY-MM-DD/` and `cards/YYYY-MM-DD/`.
+- To add, move or rename a page in the chapters, edit `site/chapters.js`.
+
 ## Core idea
 
 - [`capgrowfat.md`](capgrowfat.md) is the core-idea reference: a transcript on power laws and fat tails in market returns.
