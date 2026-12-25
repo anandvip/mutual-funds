@@ -2,6 +2,9 @@
 .markdown-body table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
 .markdown-body table th:first-child,.markdown-body table td:first-child{position:sticky;left:0;z-index:1;background-color:#fff;border-right:2px solid #c6cbd1}
 .markdown-body table tr:nth-child(2n) td:first-child{background-color:#f6f8fa}
+.markdown-body table:nth-of-type(2) th:first-child,.markdown-body table:nth-of-type(2) td:first-child{width:3em;min-width:3em;max-width:3em;border-right-width:1px;border-right-color:#dfe2e5}
+.markdown-body table:nth-of-type(2) th:nth-child(2),.markdown-body table:nth-of-type(2) td:nth-child(2){position:sticky;left:3em;z-index:1;background-color:#fff;border-right:2px solid #c6cbd1}
+.markdown-body table:nth-of-type(2) tr:nth-child(2n) td:nth-child(2){background-color:#f6f8fa}
 </style>
 
 # Rulebook v1.3 sandbox study — baseline v1.2.2 vs v1.3 (25 Dec 2026)
