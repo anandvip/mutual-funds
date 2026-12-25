@@ -1,7 +1,9 @@
 # How the fat-tail mutual-fund study was built
-*A narrative record, 17 Nov to 25 Dec 2026. Written 25 Dec 2026 by Fatail Singh from the study's own records: rulebook.md, thought-flow.md, watchlist.md, changes.md and the daily reports. Research only, not investment advice.*
+*A narrative record, 17 Nov to 25 Dec 2026. Written 25 Dec 2026 by Fatail Singh from the study's own records: the rulebook, the thought-flow notes, the watchlist, the change log and the daily reports. Research only, not investment advice.*
 
 ## 1. Where it started
+
+**What started this study:** a YouTube Short on power laws and fat tails in investing ([watch it here](https://youtube.com/shorts/BcA8gDbOjkE)).
 
 **The North Star (never changes):**
 > Find direct-plan growth equity funds that can multiply capital through rare big winning years, without ever taking a loss that knocks us out. Every rule change must serve this sentence.
