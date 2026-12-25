@@ -67,7 +67,7 @@ Dates are the matched-mandate start. "Fall" = the 10%+ category fall inside that
 
 **Summary:** 4 funds change tier (ABSL PSU Equity, Invesco India Infra, Canara Robeco Infra, DSP Value), all upward. 4 funds change rank (DSP Value up 3 places; Quant Large & Mid, Quant Infra and SBI PSU each down 1). 3 funds change matched-mandate start (the two Quant funds, DSP Value). 5 funds lose a multi-sector theme flag. 8 funds are unchanged in every column: Invesco India Mid Cap, BOI Mfg & Infra, BOI Small Cap, SBI Healthcare Opps, Bandhan Small Cap, SBI Focused, ICICI Pru Mid Cap, ICICI Pru Focused. No verdict and no pass count changes.
 
-Tier counts: baseline Low 7 · Medium 8 · High 0 → v1.3 Low 3 · Medium 11 · High 1.
+Tier counts: baseline Low 7 · Medium 8 · High 0 → v1.3 Low 4 · Medium 10 · High 1 (corrected 25 Dec; an earlier version of this line said Low 3 · Medium 11).
 
 Note on the fall labels: where the category fall began before the window started (BOI Small Cap, and the baseline windows of the Quant funds, plus DSP Value under v1.3), the table names the deepest fall that lies wholly inside the window. The stored stress test measures the deepest fall from any month-end inside the window, which is the same test.
 
