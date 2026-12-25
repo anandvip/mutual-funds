@@ -1,3 +1,9 @@
+<style>
+.markdown-body table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.markdown-body table th:first-child,.markdown-body table td:first-child{position:sticky;left:0;z-index:1;background-color:#fff;border-right:2px solid #c6cbd1}
+.markdown-body table tr:nth-child(2n) td:first-child{background-color:#f6f8fa}
+</style>
+
 # Rulebook v1.3 sandbox study — baseline v1.2.2 vs v1.3 (25 Dec 2026)
 
 Research only, not investment advice. Sandbox only: no live file (rulebook.md, daily/*, panels/*, watchlist.md, data/ledger.csv, changes.md) and no routine was changed. Both v1.3 changes are **provisional** (tested on history only).
