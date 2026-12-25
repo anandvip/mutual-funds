@@ -15,7 +15,7 @@ Eight single-job layers narrow the 15 watchlist funds to a proposed five. **Noth
 | [where-losses-go](where-losses-go/) | Who gains when an investor loses, and who is paid either way | Learning note |
 | [guidance-tool](guidance-tool/) | Interactive page: loss explainer, growth range, costs, rebalancing check | Working tool, sample amounts |
 | [trail](trail/) | Dated log of what was asked, done, checked and left open | Add new entries at the top |
-| [data](data/) | The figures behind the pages, as CSV | Copied from the 25 Dec 2026 report |
+| [data](https://github.com/anandvip/mutual-funds/tree/vipul/learnings/data) | The figures behind the pages, as CSV | Copied from the 25 Dec 2026 report |
 
 ## Proposed five on 25 Dec 2026 data
 
