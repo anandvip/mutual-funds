@@ -143,4 +143,83 @@ A document titled "MF Rulebook v1.3.1 — Narrative & Merged Spec (v1.2.2 to v1.
 - New chapters are added as dated sections at the end, so the story stays in order.
 - The rules themselves live in the rulebook.
 
+## Continued narrative (25 Dec 2026)
+
+### **Continuation (25 Dec 2026 Evening): Cognitive Architecture, The Retail Edge, Cost of Capital Growth, and the Manager-NAV Thesis**
+
+Later on 25 Dec 2026, Vipul stepped back to examine two deeper layers of the study: first, why diligent long-format reports still lose non-financially literate readers; and second, the foundational philosophy that originally drove his rule-making. This session sharpened both the presentation layer for the Research & Docs Lead and the conceptual spine of the study.
+
+#### **A. Diagnosing the Reader Gap ("Fallback to Media Noise")**
+
+Vipul reviewed the daily reports and noted that while the quantitative work is thorough and diligent, long-format reports and dense tables overload working memory for non-financially literate readers. When attention drops, context does not simply disappear—the reader's mind fills the gap with preconceived opinions, biased media narratives, and market noise, leading them to conclude "this is meaningless / not for me."
+
+To close this gap without diluting analytical rigor or crossing compliance boundaries, the session established a **3-Layer Progressive Disclosure Architecture** for Research & Docs Lead's dashboard cards and "What to understand here" panels:
+
+- **Layer 1 — The 30-Second Signal Check (Top of Page, Zero Jargon):**
+  - A single status banner (`QUIET DAY: No guardrails crossed` vs. `SHIFT: [specific trigger, e.g., 3-week review, confidence tier move, or "on the line" event]`).
+  - A one-sentence plain-English story tied directly to the North Star, with zero acronyms.
+- **Layer 2 — Upgraded "What to Understand Here" (Max 3 Focused Blocks per Day, Never 8 Repetitive Sections):**
+  - **Noise vs. Guardrail:** Actively inoculates readers against headline bias (*"What market noise feels like today"* versus *"What the rulebook actually sees"*).
+  - **Eyes on One Number:** Guides the reader through a single figure from the day's tables in three short steps: *Where to look -> What to compare it against -> What that gap tells you*.
+  - **Driver Map & Survival Lens (Compliance-Safe):** Replaces pitch-like phrasing (never *"what makes this fund attractive"*) with an objective lens: *"What macro, policy, or flow variables keep this fund passing 3+ marks—and what specific factor (drawdown, governance hold, valuation stretch, or manager change) caps its confidence or could knock it off."*
+- **Layer 3 — The Audit Vault (Collapsed / Secondary View):**
+  - Preserves Fatail's full tables, shadow columns (Martin, Omega), replay logs, and raw ledgers intact for verification without intimidating first-time readers.
+
+**Behavioral & Retention Guardrails for Daily Presentation:**
+
+- **The Quiet-Day Protocol:** On days when no fund crosses a guardrail or review threshold, do not invent drama from routine daily NAV wiggles. Shrink Layers 1 and 2 to ~150-250 words and reinforce that *"nothing to do today"* is disciplined fat-tail behavior.
+- **Separate Daily Signals from Evergreen Learning:** Do not re-explain foundational concepts (how NAV works, what the 4 marks measure) inside every daily report. House evergreen lessons in `/cards/` Study Cards and link to at most one card per day.
+- **Inverted-Pyramid Ordering for Special Studies:** As observed in the 25 Dec v1.3 sandbox PDF (where plain-English takeaways sat on page 8 and the three high-clarity charts sat on pages 11-12), lead with the plain-English summary and visual charts first, and place verification scripts, clash matrices, and wide mobile-scroll tables in the Audit Vault below.
+- **Locked Metaphor Dictionary:** To build retention across weeks, use one consistent set of mental models instead of inventing new metaphors daily:
+  - *Daily NAV Volatility* = **Weather vs. Climate**
+  - *+/-0.01 Hysteresis Buffers ("on the line")* = **Thermostat Deadband**
+  - *3-Week Review Rule* = **Cooling-Off Bench / Yellow Card**
+  - *Fat-Tail Selection* = **Innings-Winning Sixes**
+  - *Verdict vs. Confidence Tier* = **Scoreboard vs. Weather-Tested Proof**
+
+#### **B. Distilling What the Rules Are Built to Do (Vipul's Core Construct)**
+
+Reviewing the full arc of the study surfaced two core principles that had guided Vipul's rule choices from the beginning:
+
+1. **Measuring the "Cost of Capital Growth" (Path, Not Just Destination):**
+   A headline return figure (such as 5-year CAGR) hides the journey required to earn it. By laying down each fund's actual **growth and loss cycles** side by side—via the *Growth vs loss* view, *Big years* table, and full-history drawdown checks—the study measures the true cost of capital growth. Showing the worst falls alongside the rare big winning years lets an investor judge whether the drawdown price is survivable before committing capital.
+2. **Fixing Performance to the Driver, Not the Car (The Manager-NAV Thesis):**
+   A mutual fund is a legal wrapper; the fund manager and team are the decision engine navigating the NAV through market cycles. Tying performance directly to the people who steered the fund via the **two-view split** (full fund history vs. matched-mandate manager period, never mixed) prevents buying a legacy scoreboard left behind by a departed manager.
+   - This thesis aligns directly with both AMC economics and Indian regulatory structure. Because AMC revenue scales with AUM (`NAV x units outstanding`), disciplined NAV navigation compounds both investor wealth and AMC franchise value, while poor drawdown control or governance shadows erode both.
+   - SEBI's updated **Skin-in-the-Game framework** (revised March 2025, codified in the March 2026 Master Circular) reinforces this alignment by requiring designated employees and fund managers earning above Rs 25 lakh to invest 10% to 22.5% of net gross CTC into the growth option of their managed schemes with a 3-year lock-in (alongside mandatory AMC skin-in-the-game of 0.03% to 0.13% of AUM). Because AMCs publish aggregate designated-employee holdings per scheme on exchange websites within 15 calendar days of each quarter-end, this disclosure becomes a clean, objective alignment signal candidate for our Driver Maps.
+
+#### **C. The "Retail Edge" Origin Thread (Why Human Research Beats Speed)**
+
+Connecting this study back to Vipul's broader *Investment Landscape* thesis clarified *why* the rulebook is structured as a patient, human-designed filter rather than a trading algorithm:
+
+- Institutions hold structural moats in **execution speed** (co-location moving toward nanosecond latency, direct tick-by-tick feeds) and **expensive data infrastructure** (Bloomberg terminals, six-figure satellite and credit-card panels). Retail investors cannot out-speed or out-spend those moats.
+- However, **millisecond tools solve for execution speed, never for insight.** Patient human research retains a durable edge in three areas, each directly encoded in `mf.vipulanand.in`:
+  1. **Designing the Parameters:** Encoding human survival logic (relative marks, full-history crash checks, hysteresis buffers, sandbox-before-live discipline) rather than relying on black boxes.
+  2. **Identifying Macro & Structural Shifts:** Using Driver Maps (economy, policy, investor flows, big-player signals) to understand *why* a theme or fund is structurally positioned to grow rather than merely extrapolating past numbers.
+  3. **Navigating Ambiguity:** Applying human judgment to qualitative risks that scripts cannot cleanly score—such as open SEBI governance holds, manager transitions, and valuation stretch—and routing every genuine judgment call back to Vipul with options.
+
+#### **D. Three v1.3 Sandbox Tensions Flagged for Resolution**
+
+Reviewing the 25 Dec v1.3 sandbox study highlighted three subtle tensions to settle before switching live daily runs to v1.3 and opening Stage 2:
+
+1. **Provisional "High" Tier on an Unfinished Rule:** Canara Robeco Infra became the sole High-confidence fund solely because multi-sector theme flags were lifted while Proposal C (valuation stretch) remains undefined. Labeling it "High" before Proposal C is finalized risks false certainty.
+2. **Dual Definition of "Current Manager":** Under the v1.3 sandbox, "current manager" means *longest-serving named manager* for the 5-year cap and stress test, but still means *lead manager* in Pillar D and the two-view table. These labels and calculations must either be aligned or explicitly separated (e.g., *Lead Tenure* vs. *Team Continuity*) to prevent audit and reader confusion.
+3. **The DSP Value Precedent for Stage 2:** Counting co-manager Kaivalya Nadkarni (since Oct 2024) moved DSP Value from Unverified/Low (#15) to Stress-Tested/Medium (#12), even though lead manager Abhishek Singh started in May 2026 (0.61y). Stage 2 must explicitly define whether a co-manager's stress history satisfies the "proven-manager gate."
+
+#### Lessons and open decisions, as updated in the continued narrative (25 Dec 2026 Evening)
+
+New lesson added to "Where the process course-corrected, and what was learned":
+
+- **Presentation order matters as much as math (25 Dec Evening).** Accurate, diligent long-format reports still fail if working-memory overload pushes non-financial readers back to media noise. Lesson: lead with plain-English signal checks and visual charts; collapse audit tables into the Audit Vault.
+
+Open decisions waiting on Vipul, as listed in the continued narrative:
+
+1. **Proposal C (the valuation test):** Decides when a fund's category or broad theme is "stretched" on price. v1.3's broad-theme flag (and Canara Robeco Infra's provisional High tier) depends on it.
+2. **The Quant governance hold:** Both Quant funds completed 4 weeks on 15 Dec but are held back until this is decided.
+3. **Switching live daily runs to v1.3:** The live rulebook page lists v1.3 as adopted on 24 Dec, while the 25 Dec daily report still scores with v1.2.2.
+4. **Stage 2 shortlist rules (Top 5 by March):** Including whether a Low-confidence fund can take a Top 5 slot, whether PSU and infrastructure count as one theme or two, and whether a co-manager's stress history satisfies the proven-manager gate (the DSP Value precedent).
+5. **The v1.3.1 candidate:** Waits for a second sandbox run before any of it counts.
+6. **Manager definition alignment & smaller open points:** Whether Pillar D manager tenure and the two-view table should follow the longest-serving manager or split explicitly into *Lead Tenure* vs. *Team Continuity*; Proposal B (numeric pillar cut-offs); writing down the rationale for choosing A(b) and D(c).
+7. **Cognitive-design sample review & Driver Map enhancement (added 25 Dec Evening):** Reviewing Research & Docs Lead's Sample A (Quiet Day) and Sample B (25 Dec v1.3 Shift Day) built on the 3-Layer Progressive Disclosure format; deciding whether to add quarterly SEBI Skin-in-the-Game disclosures to the Driver Maps.
+
 Related pages on the site: [The thinking behind the rules, v1.2.2](https://mf.vipulanand.in/method/narrative/v1.2.2/) and [v1.3](https://mf.vipulanand.in/method/narrative/v1.3/), plus the [v1.3 sandbox study](https://mf.vipulanand.in/rules-sandbox/2026-12-25-v1.3/).
