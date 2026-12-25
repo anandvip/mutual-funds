@@ -2,7 +2,7 @@
 
 Research only, not investment advice. Sandbox only: no live file (rulebook.md, daily/*, panels/*, watchlist.md, data/ledger.csv, changes.md) and no routine was changed. Both v1.3 changes are **provisional** (tested on history only).
 
-**Data:** the 25 Dec 2026 11 AM final run (`data/2026-12-25-metrics.json`; NAV 24 Dec for 14 funds, DSP Value NAV 23 Dec, late). Manager lists from `daily/2026-12-25.md` ("Fund managers and factsheet sources") and `research/managers-aum-2026-11-26.md`. The Quant co-manager dates were re-checked in the quant factsheet, December 2026 edition (30 Nov figures), and the DSP co-manager date in AMFI SSD_12170 (copies in `sources/`).
+**Data:** the 25 Dec 2026 11 AM final run (`data/2026-12-25-metrics.json`; NAV 24 Dec for 14 funds, DSP Value NAV 23 Dec, late). Manager lists from `daily/2026-12-25.md` ("Fund managers and factsheet sources") and `research/managers-aum-2026-11-26.md`. The Quant co-manager dates were re-checked in the quant factsheet, December 2026 edition (30 Nov figures), and the DSP co-manager date in AMFI SSD_12170 (source copies kept in the private research store, not in this repo).
 
 **Method check:** the copied `pillars_cut1225.py`, rerun on the 25 Dec NAV files, reproduces the stored `pillars.json` exactly (0 differences across 15 funds). The baseline ranks were rebuilt from the rulebook mechanics (pillar score, then pass count, then 5-year growth-to-fall ratio) and match the stored ranks exactly.
 
@@ -33,6 +33,8 @@ Baseline v1.2.2 reading: matched-mandate = the **lead** manager's start date onl
 No direct conflict found: v1.3 changes inputs to existing rules (the matched-mandate start and one driver flag), not the rules' logic.
 
 ## B. Baseline vs v1.3 — all 15 funds (25 Dec 11 AM final)
+
+*Wide table: scroll sideways on phone. The full table is also in `comparison_v13.csv`.*
 
 Dates are the matched-mandate start. "Fall" = the 10%+ category fall inside that window (category = the fund's SEBI category median).
 
@@ -114,9 +116,17 @@ The matched-mandate starts in the dated metrics files are the same on every run 
 | | Pillar D as currently scored | |
 
 ## Charts
-- `tier-shift-v13.png`: baseline tier vs v1.3 tier per fund, with matched-mandate years and rank moves.
-- `mandate-timeline-v13.png`: lead vs longest-serving manager start per fund, against the category falls of 10%+.
-- `driver-flags-v13.png`: driver flags before and after v1.3.
+**Tier shift:** baseline tier vs v1.3 tier per fund, with matched-mandate years and rank moves.
+
+![Tier shift, v1.2.2 vs v1.3](tier-shift-v13.png)
+
+**Manager timeline:** lead vs longest-serving manager start per fund, against the category falls of 10%+.
+
+![Matched-mandate timeline under v1.3](mandate-timeline-v13.png)
+
+**Driver flags:** flags before and after v1.3.
+
+![Driver flags before and after v1.3](driver-flags-v13.png)
 
 ## Data gaps and notes
 - No co-manager start date that decides a result is unverified. Quant dates were re-read in the December 2026 factsheet; DSP's in AMFI SSD_12170.
@@ -126,8 +136,9 @@ The matched-mandate starts in the dated metrics files are the same on every run 
 - Years are shown to 2 decimals from the run data; the daily report rounds to 1 decimal (e.g. ABSL PSU Equity 4.25y shown as 4.3y).
 
 ## Files
-- `compare_v13.py`: builds `comparison_v13.json` and `comparison_v13.csv` (baseline vs v1.3 for all 15 funds).
-- `catidx.py`: rebuilds the category median indexes (`cat_index.json`).
+- `compare_v13.py`: builds `comparison_v13.csv` (a JSON copy is kept in the private research store) (baseline vs v1.3 for all 15 funds).
+- `catidx.py`: rebuilds the category median indexes (output kept in the private research store).
 - `charts_v13.py`: draws the three charts.
-- `inputs/`: copies of the 25 Dec metrics, matched.json, pillars and scoring scripts, and the NAV files.
-- `sources/`: quant factsheet December 2026, AMFI SSD_12170 (DSP Value), AMFI SSD_2688 (Quant Infra).
+
+
+Published in this repo: README.md, the 3 charts, comparison_v13.csv and the 3 scripts. Raw NAV inputs, factsheet copies and JSON outputs stay in the private research store. The scripts expect those inputs to rerun.
