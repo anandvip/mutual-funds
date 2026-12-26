@@ -86,3 +86,97 @@ Rank #9 comes from pillar score; R. Srinivasan has run the entire 14.0-year dire
 
 **Credits:** Lead researcher Vipul Anand (farmer researcher), with the research and docs team.  
 *Research only, not investment advice · tendencies, not predictions.*
+
+---
+
+## Continued narrative (24–26 Dec 2026): from scoring to learning
+
+Research only. Never buy/sell advice. Public fund data only.
+
+This part picks up on Christmas Eve and runs to Saturday 26 Dec 2026 (Day 40). It records what was built, what was questioned, and how the thinking matured, so every person and tool working on the study starts from the same understanding.
+
+### 1. What happened, day by day
+
+**Thu 24 Dec (Christmas Eve)**
+- Vipul labelled rulebook v1.3 "adopted" on the rulebook page at 10:49 AM IST. Question A: a fund's matched-mandate history starts with the longest-serving manager still named on the fund. Proposal D: a multi-sector theme counts as single-sector concentration only if it is also valuation-stretched.
+- The daily runs kept scoring on v1.2.2, because the 20 Nov rule says a new rule must be sandbox-tested before it goes live.
+- Invesco India Mid Cap passed its 3-week drop review at 3/4.
+
+**Fri 25 Dec (Christmas, markets shut)**
+- Panel fix: three "What to understand here" panels were skipped by the publisher because their headings carried bold markers. The headings were cleaned, and the morning run now checks for this before saving.
+- Stage 2 rules drafted: to sieve a Top 5 by 31 Mar 2027 (Stage 3, a Top 3, follows after the financial year closes), six rules were proposed. They are an entry door, a governance gate, probation for funds passing on thin margins, a proven-manager gate, one fund per theme, and an overlap check. They are untested proposals.
+- The v1.3 sandbox: v1.3 was run against v1.2.2 on the same data. Four confidence tiers moved up (ABSL PSU, Invesco Infra and DSP Value from Low to Medium; Canara Robeco Infra from Medium to High), and four ranks shuffled. No mark, pass count or verdict changed, and replaying the 8 Dec drops and the 3- and 4-week clocks gave the same outcomes. The tier count was corrected after a recount: Low 4, Medium 10, High 1.
+- A partner tool wrote a v1.3.1 candidate. It was reviewed and some catches were valid, such as the DSP Value anomaly and the split definition of a manager. Three changes were untested and clash with existing rules. It is not adopted.
+- This narrative page was created, with the YouTube Short that started the study.
+
+**Sat 26 Dec (Day 40, markets shut)**
+- The daily report showed zero changes. Fourteen funds were on their Thu 24 Dec NAV, and DSP Value was late on 23 Dec. SBI Healthcare Opportunities held its all-time high NAV. Invesco India Mid Cap reaches 4-week handoff readiness on Thu 31 Dec.
+- Vipul then took the study apart from the reader's chair. That conversation is the heart of this section.
+
+### 2. The conversation of 26 Dec, step by step
+
+1. **Reading a table.** Vipul asked which column headings he was looking at, then how to eyeball them. His eye subtracted the worst fall from the yearly growth (CAGR) and read the result as money evaporating.
+2. **Two clocks.** CAGR repeats every year and compounds. The worst fall happens once and is temporary unless you sell at the bottom. Subtracting them mixes two different clocks.
+3. **The sharper version of his instinct.** Divide instead of subtract: yearly growth ÷ worst fall. That number has a name, the Calmar ratio. Over the same 5 years: Invesco India Mid Cap 21.0 ÷ 20.1 = 1.04, ABSL PSU Equity 24.0 ÷ 26.8 = 0.90, Invesco India Infra 16.8 ÷ 26.6 = 0.63.
+4. **"So it's a construct, a thought. What is the reality?"** Every ratio is a lens over one real thing, the daily NAV published by AMFI. The second reality is the rupees in the account on the day of selling. No lens shows the future.
+5. **"Then is choosing a waste of time? Does each fund have a nature?"** Yes, each has one. Its mandate decides what moves it: PSU funds follow government policy, infra funds follow capex budgets and interest rates, healthcare follows US approvals and the rupee, small and mid caps follow money flows, value funds follow sentiment turns, and focused funds follow the manager's picks.
+6. **"Who holds the leash? Is it all hunch?"** No single hand controls markets, and most big pulls (the Budget, RBI rates, SEBI orders) are public. Anyone claiming to know the winner is selling a hunch. That led to the core statement below.
+7. **The honest audit.** Asked whether the study actually works this way, the answer was: partly. It rules out bad choices and replaces mood with rules, but it does not yet limit damage from shared natures, and the reports read like forecasts. Eight clarity gaps were listed (see section 4).
+8. **"You are not learning from the daily exercise."** This was true. Each run recomputed and compared but carried no memory of lessons. That gap was owned, not explained away, and two things were built the same morning: a 40-day learning log and a living learnings document.
+9. **One prompt for every tool.** Vipul asked for a single brief that any partner tool can follow. He refined it himself (a quiet-day rule, MISSING instead of guessing, an [Inference] label, active and archived lessons), and five fixes were suggested so the tools don't quietly disagree.
+
+### 3. The core statement: what the math is for
+
+Math cannot predict the future. It does three jobs:
+1. **Rule out bad choices:** deep falls, slow recovery, unstable managers, governance trouble.
+2. **Replace mood with rules:** decide in advance what makes you add, hold or exit.
+3. **Limit damage from being wrong:** spread across funds of different nature.
+
+Every rule, table and chart in this study is now judged by whether it serves these three jobs. We cannot carve the market's path. We can carve our own: what we hold, how much, for how long, and when we review it.
+
+### 4. Gaps named on 26 Dec (still open)
+
+1. Verdicts don't yet say what they mean for the money (add, hold, trim, exit).
+2. The scoring windows (full history, 5 years) are not tied to the 3-year horizon.
+3. The Stage 2 Top 5 goal has no tested criteria yet.
+4. Nothing guards against funds sharing one nature. Six of 15 are PSU, infra or manufacturing funds, and the two PSU funds' daily moves correlate at 0.97.
+5. Funds that missed the March 2020 crash look calmer in ranked tables than they may be.
+6. Costs (expense ratio, exit load) are not scored.
+7. Which rulebook is live: v1.3 is labelled adopted, the runs score on v1.2.2, and v1.3.1 sits outside the store.
+8. Report sentences get copied forward and go stale while the numbers stay right.
+
+### 5. What 40 days of data taught (from the learning log)
+
+- **Verdicts were steady, and the shocks came from rule changes.** Pass counts moved only after the 3 Dec switch to the live Nifty line. None has changed since 5 Dec.
+- **The buffers worked.** BOI Mfg & Infra and SBI Focused have stayed just above the line for 16 runs without flipping.
+- **Each fund's nature showed.** From 16 Nov to 24 Dec, SBI Healthcare rose 12.0% while the Nifty proxy was flat, and it rose on 7 of the 13 days the Nifty fell. Quant Infra fell 8.8% and rose on none of those 13 days.
+- **Several funds are one bet.** The infra funds and the small/mid funds each correlate at about 0.90 among themselves. SBI Healthcare averages about 0.62 with the rest.
+- **Crash-free histories flatter.** DSP Value's worst fall is 16.5% and Bandhan Small Cap's is 18.1% from launch, while crash-tested funds fell 30.5% to 47.1%.
+- **On gain vs pain over the same 5 years,** SBI Healthcare leads the Calmar ratio at 1.32, and Invesco India Mid Cap is next at 1.05.
+- **40 days cannot test the goal.** There was no crash in the window; the worst Nifty day was −1.75% on 23 Nov.
+
+### 6. Maturity in the thought process
+
+- **From scoring to understanding.** The study began by asking "which fund passes?" It now asks "what does this teach about choosing, and what would I have had to sit through?"
+- **From prediction to preparation.** Ranks and growth tables can read like forecasts. The shift is to treat the past path as an experience to survive, not a promise to collect.
+- **From single funds to natures.** A fund is no longer judged alone. What drives it, and what it moves with, decides whether it adds strength or only repeats a bet already held.
+- **From instinct to sharper instinct.** The reader's own simple math, subtracting growth and fall, was kept and refined into Calmar, not dismissed. The study grows the reader instead of replacing his judgement.
+- **From churn to memory.** Daily runs used to start fresh. Lessons now live in a ledger with dates, evidence and a status that says whether each still holds, and are never deleted, only marked broken.
+- **From many tools to one brief.** Work is spread across several tools, so a single shared brief now states the purpose, the presentation rules and the honesty rules (MISSING, never a guess; [Inference] labels; nothing carried forward unchecked).
+- **From politeness to directness.** Gaps are named plainly and owned. "Partly" is an acceptable answer when it is the true one.
+
+### 7. The structure the system now has
+
+- **Rulebook:** the rules, each versioned with its date and reason. Changes go through a sandbox before going live.
+- **Daily run:** fresh public data, scored on the live rules, with NAV dates labelled and late funds marked.
+- **Living learnings document:** lessons ledger, open questions and change log, updated each day.
+- **Daily report:** opens with what changed, why, and what it means. Proposed next: a "What the data is teaching us" section and a learning corner with one idea and one question.
+- **Shared brief:** the same prompt for every partner tool, so they work from one understanding.
+- **This narrative:** the record of how and why the system took its shape.
+
+### 8. Waiting on Vipul
+
+- Whether to switch the daily runs to v1.3.
+- Whether to sandbox-test Stage 2 rules 1–5, and whether to run a three-way sandbox (v1.2.2, v1.3, v1.3.1).
+- Yes to the 9-point report format list, and which verdict labels the shared brief should use.
+- Whether the morning run should update the living learnings document daily, and whether to trim it to 10–15 active lessons.
