@@ -1,6 +1,6 @@
 # How the fat-tail mutual-fund study was built
 
-*A 39-day narrative record (17 Nov – 25 Dec 2026) for `mf.vipulanand.in`. Lead researcher: Vipul Anand, farmer researcher, with the research and docs team. Research only, not investment advice · tendencies, not predictions.*
+*A 40-day narrative record (17 Nov – 26 Dec 2026) for `mf.vipulanand.in`. Lead researcher: Vipul Anand, farmer researcher, with the research and docs team. Research only, not investment advice · tendencies, not predictions.*
 
 > **The North Star (never changes):** Find direct-plan growth equity funds that can multiply capital through rare big winning years, without ever taking a loss that knocks us out. Every rule change must serve this sentence.
 
@@ -8,7 +8,7 @@
 
 ## Layer 1 · The 30-Second Overview
 
-Over 39 days, one question—how to find equity funds capable of rare big winning years without taking a knock-out loss—grew from a short video into a tested rulebook, 15 tracked funds, and a simpler way to read daily numbers.
+Over 40 days, one question—how to find equity funds capable of rare big winning years without taking a knock-out loss—grew from a short video into a tested rulebook, 15 tracked funds, and a simpler way to read daily numbers.
 
 **Key turning points:**
 - **17 Nov:** 4 peer-relative marks, pass 3 of 4 (181 funds screened, 10 on Day-1 watchlist)
@@ -78,11 +78,14 @@ Rank #9 comes from pillar score; R. Srinivasan has run the entire 14.0-year dire
 **Open decisions waiting on Vipul Anand:**
 1. Proposal C (the valuation test) — controls v1.3's broad-theme flag and Canara Robeco Infra's provisional High tier.
 2. The Quant governance hold (both Quant funds completed 4 weeks on 15 Dec).
-3. Switching live daily runs from v1.2.2 to v1.3.
+3. Switching live daily runs from v1.2.2 to v1.3 (still waiting on 26 Dec: whether to switch the daily runs to v1.3).
 4. Stage 2 shortlist rules (Top 5 by March close, including Low-confidence eligibility, PSU+Infra theme grouping, and the DSP Value co-manager precedent).
 5. The v1.3.1 candidate (waits for a second sandbox run).
 6. Manager definition alignment (Lead Tenure vs Team Continuity), Proposal B, and written rationale for A(b) and D(c).
 7. Adding quarterly SEBI Skin-in-the-Game disclosures to Driver Maps, and continuing weekly Monday presentation iterations.
+8. Whether to sandbox-test Stage 2 rules 1–5, and whether to run a three-way sandbox (v1.2.2, v1.3, v1.3.1).
+9. Whether to say yes to the 9-point report format list, and which verdict labels the shared brief should use.
+10. Whether the morning run should update the living learnings document daily, and whether to trim it to 10–15 active lessons.
 
 **Credits:** Lead researcher Vipul Anand (farmer researcher), with the research and docs team.  
 *Research only, not investment advice · tendencies, not predictions.*
