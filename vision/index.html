@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Vision · Mutual funds</title>
+<style>
+:root{--ink:#1d2330;--mute:#5d6678;--line:#e3e6ec;--bg:#f7f8fa;--accent:#0072B2;--sand:#fbf3df}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);overflow-wrap:anywhere}
+main{max-width:820px;margin:auto;padding:16px 16px 32px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 16px;margin:0 0 14px;min-width:0;max-width:100%}
+.site-header{display:flex;justify-content:space-between;align-items:baseline;gap:4px 12px;flex-wrap:wrap;padding:4px 0 12px;margin-bottom:24px;border-bottom:1px solid var(--line)}
+.site-header a{color:inherit;text-decoration:none}
+.site-header .brand{font-weight:700;letter-spacing:.01em;padding:8px 0}
+.site-header nav{display:flex;flex-wrap:wrap;gap:0 14px;font-size:.9rem}
+.site-header nav a{color:var(--mute);padding:8px 0}
+.site-header nav a:hover{color:var(--ink)}
+h1,h2,h3,h4{line-height:1.25;margin:0 0 12px}
+h1{font-size:2rem;letter-spacing:-.02em}
+h2{font-size:1.5rem}
+h3{font-size:1.1rem}
+h4{font-size:.95rem;margin-bottom:8px}
+p{margin:0 0 14px}
+a{color:#005a8c}
+.muted{color:var(--mute);font-size:.9rem}
+.intro{color:var(--mute);margin-bottom:24px}
+.steps{padding-left:24px;margin:0 0 18px}
+.steps li{padding:10px 0;margin:0}
+.steps li+li{border-top:1px solid var(--line)}
+.steps ul{margin:8px 0 0;padding-left:20px}
+.steps ul li{padding:0;margin:4px 0;border:0}
+.guardrails{background:var(--sand);border-radius:10px;padding:14px 16px}
+.guardrails h3{font-size:1rem;margin-bottom:4px}
+.guardrails p{margin:0}
+dl{margin:0}
+dt{font-weight:600;margin-top:10px}
+dt:first-child{font-weight:700;margin-top:0}
+dd{margin:0;color:var(--mute);font-size:.95rem}
+.section-title{margin:30px 0 10px}
+label,.date-field label{display:block;font-size:.95rem;font-weight:600;margin-bottom:6px}
+textarea,input[type=date]{width:100%;min-width:0;max-width:100%;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid #b9c0cd;border-radius:8px;padding:10px 12px}
+textarea{resize:vertical;display:block;margin-bottom:16px}
+input[type=date]{min-height:46px;display:block;-webkit-appearance:none;appearance:none}
+.fields{display:flex;flex-wrap:wrap;gap:14px 24px;margin-bottom:16px}
+fieldset{border:0;padding:0;margin:0;min-width:0}
+legend{font-size:.95rem;font-weight:600;margin-bottom:6px;padding:0}
+.toggle{display:flex;gap:8px}
+.toggle label{position:relative;margin:0;cursor:pointer;font-weight:400}
+.toggle input{position:absolute;opacity:0;width:1px;height:1px}
+.toggle span{display:flex;align-items:center;justify-content:center;min-width:68px;min-height:46px;padding:8px 16px;border:1px solid #b9c0cd;border-radius:8px;background:#fff}
+.toggle input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff;font-weight:600}
+.toggle input:focus-visible+span{outline:3px solid var(--accent);outline-offset:2px}
+.date-field{flex:1 1 160px;min-width:0}
+button{font:inherit;font-weight:600;min-height:46px;padding:9px 22px;border:1px solid var(--ink);border-radius:8px;background:var(--ink);color:#fff;cursor:pointer}
+button.secondary{background:#fff;color:var(--ink)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.save-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.status{margin:0;color:var(--mute);font-size:.9rem;flex:1 1 150px}
+.history{border-top:1px solid var(--line);margin-top:18px;padding-top:14px}
+.history-list{list-style:none;margin:0;padding:0}
+.history-list li{background:var(--bg);border-radius:8px;padding:12px;margin:8px 0 0}
+.history-list .entry-answer{white-space:pre-wrap;overflow-wrap:anywhere;margin:0}
+.history-list .meta{color:var(--mute);font-size:.85rem;margin:0 0 4px}
+.empty{margin:0}
+.export{margin-top:24px}
+.export p{margin:10px 0 0;color:var(--mute);font-size:.85rem}
+@media(min-width:720px){
+ main{padding:24px 24px 48px}
+ .card{padding:24px 28px;margin-bottom:18px}
+ h1{font-size:2.4rem}
+ .date-field{flex:0 1 220px}
+}
+</style>
+</head>
+<body>
+<main>
+<header class="site-header">
+  <a class="brand" href="/">mutual-funds</a>
+  <nav aria-label="Main">
+    <a href="/" id="home-link">Home</a>
+  </nav>
+</header>
+
+<h1>Vision</h1>
+<p class="intro">Answer honestly, once you feel calm and grounded.</p>
+
+<section class="card" aria-labelledby="direction">
+  <h2 id="direction">The direction I'm heading</h2>
+  <p class="muted"><time datetime="2026-12-31">31 Dec 2026</time></p>
+  <p>Today the Calmar ratio already narrows 15 funds to 4 or 5 investable ones.</p>
+  <p><strong>My winner pattern:</strong> a fund that falls less than its benchmark when the market drops and stays near the top when it rises (low downside capture, high upside capture).</p>
+  <h3 style="margin-top:22px">Building toward</h3>
+  <ol class="steps">
+    <li><strong>🛡️ Resilient funds</strong>, flagged against each fund's own category index. They must also pass Calmar where Calmar is active.</li>
+    <li><strong>Lifecycle tags on every report row</strong>
+      <ul>
+        <li>🏛️ <strong>Mature:</strong> enough history, so Calmar and the storm gate apply.</li>
+        <li>🐣 <strong>Infant:</strong> short record, not scored.</li>
+        <li>🛡️ <strong>Resilient:</strong> combines with either, so 🐣🛡️ means early resilience.</li>
+      </ul>
+    </li>
+    <li><strong>A bench watchlist</strong> of funds launched in 2024–26, studying their philosophy from infancy. Update it monthly and grow it each year, so rebalancing always has a pool to draw from.</li>
+    <li><strong>Later:</strong> a study of older funds that started weak and turned strong after 4 to 5+ years, counting merged or closed funds too.</li>
+    <li><strong>Later still:</strong> a carousel of past report visuals, which can be filtered by these tags.</li>
+  </ol>
+  <div class="guardrails">
+    <h3>Guardrails</h3>
+    <p>Everything stays in shadow mode and changes no mark, rank or verdict. Every shadow gets a monthly keep, promote or retire review. No rule changes until I approve.</p>
+  </div>
+</section>
+
+<section class="card" aria-labelledby="words">
+  <h2 id="words" style="font-size:1.1rem">What these words mean</h2>
+  <dl>
+    <dt>Calmar ratio</dt><dd>Yearly growth after a 6.5% hurdle, divided by the worst fall.</dd>
+    <dt>Downside capture / upside capture</dt><dd>How much of the market's fall or rise the fund caught, measured against its own category.</dd>
+    <dt>Storm gate</dt><dd>Has the fund lived through a 10%+ fall in its category under its current manager?</dd>
+    <dt>Benchmark / category index</dt><dd>A market measure used as a comparison; here, each fund is compared with funds of its own type.</dd>
+    <dt>Lifecycle tags</dt><dd>Labels that show how long a fund has existed and whether it has shown resilience.</dd>
+    <dt>Bench watchlist</dt><dd>A list of funds to follow as possible future choices.</dd>
+    <dt>Rebalancing</dt><dd>Moving money between funds to adjust how much is held in each.</dd>
+    <dt>Shadow mode</dt><dd>An idea is shown for observation only and does not affect any result.</dd>
+    <dt>Carousel</dt><dd>A series of pictures you can move through one at a time.</dd>
+  </dl>
+</section>
+
+<h2 class="section-title">Sit with these</h2>
+<p class="muted">Each Save adds a new entry and keeps your earlier answers.</p>
+
+<section class="card question" data-q="0">
+  <h3 id="q0-title">1. Would I really put money into a 🐣 fund? If so, roughly what share of a rebalance?</h3>
+  <form novalidate>
+    <label for="q0-answer">My answer</label>
+    <textarea id="q0-answer" class="answer" rows="4" required></textarea>
+    <div class="fields">
+      <fieldset>
+        <legend>Felt calm?</legend>
+        <div class="toggle">
+          <label><input type="radio" name="q0-calm" value="Yes" required><span>Yes</span></label>
+          <label><input type="radio" name="q0-calm" value="No" required><span>No</span></label>
+        </div>
+      </fieldset>
+      <div class="date-field">
+        <label for="q0-date">Date</label>
+        <input id="q0-date" class="answer-date" type="date" required>
+      </div>
+    </div>
+    <div class="save-row"><button type="submit">Save</button><p class="status" role="status" aria-live="polite"></p></div>
+  </form>
+  <div class="history">
+    <h4>Saved answers</h4>
+    <ol class="history-list" aria-labelledby="q0-title"></ol>
+    <p class="empty muted">No saved answers yet.</p>
+  </div>
+</section>
+
+<section class="card question" data-q="1">
+  <h3 id="q1-title">2. What does &quot;long term&quot; mean for me in years?</h3>
+  <form novalidate>
+    <label for="q1-answer">My answer</label>
+    <textarea id="q1-answer" class="answer" rows="4" required></textarea>
+    <div class="fields">
+      <fieldset>
+        <legend>Felt calm?</legend>
+        <div class="toggle">
+          <label><input type="radio" name="q1-calm" value="Yes" required><span>Yes</span></label>
+          <label><input type="radio" name="q1-calm" value="No" required><span>No</span></label>
+        </div>
+      </fieldset>
+      <div class="date-field">
+        <label for="q1-date">Date</label>
+        <input id="q1-date" class="answer-date" type="date" required>
+      </div>
+    </div>
+    <div class="save-row"><button type="submit">Save</button><p class="status" role="status" aria-live="polite"></p></div>
+  </form>
+  <div class="history">
+    <h4>Saved answers</h4>
+    <ol class="history-list" aria-labelledby="q1-title"></ol>
+    <p class="empty muted">No saved answers yet.</p>
+  </div>
+</section>
+
+<section class="card question" data-q="2">
+  <h3 id="q2-title">3. Should 🛡️ ever change rankings, or stay a lens I look through?</h3>
+  <form novalidate>
+    <label for="q2-answer">My answer</label>
+    <textarea id="q2-answer" class="answer" rows="4" required></textarea>
+    <div class="fields">
+      <fieldset>
+        <legend>Felt calm?</legend>
+        <div class="toggle">
+          <label><input type="radio" name="q2-calm" value="Yes" required><span>Yes</span></label>
+          <label><input type="radio" name="q2-calm" value="No" required><span>No</span></label>
+        </div>
+      </fieldset>
+      <div class="date-field">
+        <label for="q2-date">Date</label>
+        <input id="q2-date" class="answer-date" type="date" required>
+      </div>
+    </div>
+    <div class="save-row"><button type="submit">Save</button><p class="status" role="status" aria-live="polite"></p></div>
+  </form>
+  <div class="history">
+    <h4>Saved answers</h4>
+    <ol class="history-list" aria-labelledby="q2-title"></ol>
+    <p class="empty muted">No saved answers yet.</p>
+  </div>
+</section>
+
+<div class="export">
+  <button type="button" id="export" class="secondary">Export (.md)</button>
+  <p>Your answers stay only on this device and browser.</p>
+  <p id="export-status" role="status" aria-live="polite" hidden></p>
+</div>
+<noscript><p>Turn on JavaScript to save and export your answers.</p></noscript>
+</main>
+<script>
+(() => {
+  "use strict";
+  const KEY = "mf-vision-sit-v1";
+  const sections = Array.from(document.querySelectorAll(".question"));
+  const questions = ["Would I really put money into a 🐣 fund? If so, roughly what share of a rebalance?","What does \"long term\" mean for me in years?","Should 🛡️ ever change rankings, or stay a lens I look through?"];
+  const months = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+
+  function today() {
+    const d = new Date();
+    return d.getFullYear() + "-" + String(d.getMonth()+1).padStart(2,"0") + "-" + String(d.getDate()).padStart(2,"0");
+  }
+  function formatDate(value) {
+    const p = value.split("-").map(Number);
+    return p[2] + " " + months[p[1]-1] + " " + p[0];
+  }
+  function load() {
+    const raw = localStorage.getItem(KEY);
+    if (raw === null) return { q0: [], q1: [], q2: [] };
+    const data = JSON.parse(raw);
+    if (!data || typeof data !== "object") throw new Error("Unreadable saved data");
+    for (let i = 0; i < questions.length; i++) {
+      if (!Array.isArray(data["q" + i])) throw new Error("Unreadable saved data");
+    }
+    return data;
+  }
+  function ordered(entries) {
+    return entries.map((entry, index) => ({entry, index}))
+      .sort((a,b) => b.entry.date.localeCompare(a.entry.date) || b.index - a.index)
+      .map(item => item.entry);
+  }
+  function fields(section) {
+    return {
+      answer: section.querySelector(".answer"),
+      date: section.querySelector(".answer-date"),
+      status: section.querySelector(".status"),
+      radios: Array.from(section.querySelectorAll('input[type="radio"]'))
+    };
+  }
+  function render(data) {
+    sections.forEach((section, i) => {
+      const list = section.querySelector(".history-list");
+      list.replaceChildren();
+      const entries = ordered(data["q" + i]);
+      entries.forEach(entry => {
+        const li = document.createElement("li");
+        const meta = document.createElement("p");
+        meta.className = "meta";
+        const time = document.createElement("time");
+        time.dateTime = entry.date;
+        time.textContent = formatDate(entry.date);
+        meta.append(time, document.createTextNode(" · Felt calm: " + entry.calm));
+        const body = document.createElement("p");
+        body.className = "entry-answer";
+        body.textContent = entry.answer;
+        li.append(meta, body);
+        list.append(li);
+      });
+      section.querySelector(".empty").hidden = entries.length > 0;
+    });
+  }
+
+  sections.forEach((section, i) => {
+    const form = section.querySelector("form");
+    const f = fields(section);
+    f.date.value = today();
+    form.addEventListener("submit", event => {
+      event.preventDefault();
+      const answer = f.answer.value.trim();
+      const calm = f.radios.find(r => r.checked);
+      if (!answer) { f.status.textContent = "Write an answer before saving."; f.answer.focus(); return; }
+      if (!calm) { f.status.textContent = "Choose Yes or No for Felt calm?"; f.radios[0].focus(); return; }
+      if (!f.date.value || !f.date.validity.valid) { f.status.textContent = "Choose a valid date."; f.date.focus(); return; }
+      let data;
+      try {
+        data = load();
+        data["q" + i].push({ answer: answer, calm: calm.value, date: f.date.value });
+        localStorage.setItem(KEY, JSON.stringify(data));
+      } catch (error) {
+        f.status.textContent = "Could not save in this browser. Your answer is still in the box.";
+        return;
+      }
+      render(data);
+      f.answer.value = "";
+      f.radios.forEach(r => { r.checked = false; });
+      f.date.value = today();
+      f.status.textContent = "Saved.";
+    });
+  });
+
+  document.getElementById("export").addEventListener("click", () => {
+    const status = document.getElementById("export-status");
+    status.hidden = true;
+    let data;
+    try {
+      data = load();
+    } catch (error) {
+      status.textContent = "Could not read saved answers in this browser.";
+      status.hidden = false;
+      return;
+    }
+    const lines = ["# Vision", ""];
+    questions.forEach((q, i) => {
+      lines.push("## " + (i + 1) + ". " + q, "");
+      const entries = ordered(data["q" + i]);
+      if (!entries.length) lines.push("No saved answers yet.", "");
+      entries.forEach(entry => {
+        lines.push("### " + formatDate(entry.date), "", "Felt calm: " + entry.calm, "", entry.answer, "");
+      });
+    });
+    const blob = new Blob([lines.join("\n")], {type:"text/markdown;charset=utf-8"});
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = "vision-" + today() + ".md";
+    document.body.append(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    const unsaved = sections.some(section => fields(section).answer.value.trim() !== "");
+    if (unsaved) {
+      status.textContent = "Exported saved answers. Answers not yet saved were left out.";
+      status.hidden = false;
+    }
+  });
+
+  try {
+    render(load());
+  } catch (error) {
+    sections.forEach(section => {
+      fields(section).status.textContent = "Could not read saved answers in this browser.";
+    });
+  }
+  window.addEventListener("storage", event => {
+    if (event.key === KEY || event.key === null) {
+      try { render(load()); } catch (error) { /* Keep the current view if storage cannot be read. */ }
+    }
+  });
+})();
+</script>
+</body>
+</html>
